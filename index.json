@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "generated": "2026-12-05T19:03:57+00:00",
+  "repo": "esaaraujo-lab/reborn-338-samples",
+  "index_url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/index.json",
+  "how_to_add": "Drop files in samples/<style>/<type>/, run python3 scripts/build_index.py, commit. The app reads index.json at runtime — no app deploy needed.",
+  "styles": {
+    "hard-techno": {
+      "one-shots": {
+        "count": 7,
+        "files": [
+          {
+            "file": "BD.wav",
+            "path": "samples/hard-techno/one-shots/BD.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/hard-techno/one-shots/BD.wav",
+            "size_bytes": 109538,
+            "kind": "audio",
+            "duration_s": 0.41,
+            "lane": "BD"
+          },
+          {
+            "file": "CC.wav",
+            "path": "samples/hard-techno/one-shots/CC.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/hard-techno/one-shots/CC.wav",
+            "size_bytes": 907302,
+            "kind": "audio",
+            "duration_s": 3.43,
+            "lane": "CC"
+          },
+          {
+            "file": "CH.wav",
+            "path": "samples/hard-techno/one-shots/CH.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/hard-techno/one-shots/CH.wav",
+            "size_bytes": 36720,
+            "kind": "audio",
+            "duration_s": 0.14,
+            "lane": "CH"
+          },
+          {
+            "file": "CP.wav",
+            "path": "samples/hard-techno/one-shots/CP.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/hard-techno/one-shots/CP.wav",
+            "size_bytes": 96960,
+            "kind": "audio",
+            "duration_s": 0.37,
+            "lane": "CP"
+          },
+          {
+            "file": "OH.wav",
+            "path": "samples/hard-techno/one-shots/OH.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/hard-techno/one-shots/OH.wav",
+            "size_bytes": 134766,
+            "kind": "audio",
+            "duration_s": 0.51,
+            "lane": "OH"
+          },
+          {
+            "file": "RC.wav",
+            "path": "samples/hard-techno/one-shots/RC.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/hard-techno/one-shots/RC.wav",
+            "size_bytes": 453702,
+            "kind": "audio",
+            "duration_s": 1.71,
+            "lane": "RC"
+          },
+          {
+            "file": "SD.wav",
+            "path": "samples/hard-techno/one-shots/SD.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/hard-techno/one-shots/SD.wav",
+            "size_bytes": 178264,
+            "kind": "audio",
+            "duration_s": 0.65,
+            "lane": "SD"
+          }
+        ]
+      }
+    }
+  }
+}
