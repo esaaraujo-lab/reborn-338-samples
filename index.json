@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-05T19:13:10+00:00",
+  "generated": "2026-12-05T19:16:49+00:00",
   "repo": "esaaraujo-lab/reborn-338-samples",
   "index_url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/index.json",
   "how_to_add": "Drop files in samples/<style>/<type>/, run python3 scripts/build_index.py, commit. The app reads index.json at runtime — no app deploy needed.",
