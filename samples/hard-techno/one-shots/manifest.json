@@ -1,0 +1,1084 @@
+{
+  "lanes": {
+    "142-bass-synth-loop-abyss-g-sharp-m": {
+      "key": "G#",
+      "mode": "minor"
+    },
+    "bass-embase-a-sharp": {
+      "key": "A#"
+    },
+    "bass-horizon-155bpm": {
+      "bpm": 155
+    },
+    "bass-wrektor-155bpm": {
+      "bpm": 155
+    },
+    "bass-002-d": {
+      "key": "D"
+    },
+    "bass-003-f-sharp": {
+      "key": "F#"
+    },
+    "bass-010-f-sharp": {
+      "key": "F#"
+    },
+    "bass-026-e": {
+      "key": "E"
+    },
+    "clap-dm-analog-hit": {
+      "key": "D",
+      "mode": "minor"
+    },
+    "chord-13-dmin": {
+      "key": "D",
+      "mode": "minor"
+    },
+    "chord-26-ebmin": {
+      "key": "Eb",
+      "mode": "minor"
+    },
+    "chord-43-cmin": {
+      "key": "C",
+      "mode": "minor"
+    },
+    "rustworks-hats-loops-08-160bpm": {
+      "bpm": 160
+    },
+    "rustworks-hats-loops-10-160bpm": {
+      "bpm": 160
+    },
+    "rustworks-percussion-loops-01-160bpm": {
+      "bpm": 160
+    },
+    "rustworks-percussion-loops-10-160bpm": {
+      "bpm": 160
+    },
+    "rustworks-percussion-loops-20-160bpm": {
+      "bpm": 160
+    },
+    "rustworks-percussion-loops-26-160bpm": {
+      "bpm": 160
+    },
+    "breakbeats-loops-1-155bpm": {
+      "bpm": 155
+    },
+    "hihats-loops-01-155bpm": {
+      "bpm": 155
+    },
+    "hihats-loops-05-155bpm": {
+      "bpm": 155
+    },
+    "hihats-loops-17-155bpm": {
+      "bpm": 155
+    },
+    "hihats-loops-29-155bpm": {
+      "bpm": 155
+    },
+    "percussion-loops-1-155bpm": {
+      "bpm": 155
+    },
+    "percussion-loops-22-155bpm": {
+      "bpm": 155
+    },
+    "percussion-loops-9-155bpm": {
+      "bpm": 155
+    },
+    "punchy-kick-g": {
+      "key": "G"
+    },
+    "a-sharp-kick-bombshock": {
+      "key": "A#"
+    },
+    "g-sharp-kick-herbik": {
+      "key": "G#"
+    },
+    "kick-1-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-104-(150-bpm)-xsyst-f-sharp": {
+      "bpm": 150,
+      "key": "F#"
+    },
+    "kick-11-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-115-(150-bpm)-xsyst-f-sharp": {
+      "bpm": 150,
+      "key": "F#"
+    },
+    "kick-120-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-126-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-131-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-137-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-142-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-148-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-153-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-159-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-164-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-17-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-175-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-180-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-186-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-191-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-197-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-201-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-207-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-212-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-218-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-223-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-229-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-234-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-24-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-245-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-250-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-256-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-261-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-267-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-272-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-278-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-283-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-289-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-294-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-3-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-304-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-31-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-315-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-320-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-326-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-331-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-337-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-342-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-348-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-353-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-359-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-364-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-37-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-375-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-380-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-386-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-391-(155-bpm)-xsyst-e": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kick-397-(155-bpm)-xsyst-g-sharp": {
+      "bpm": 155,
+      "key": "G#"
+    },
+    "kick-401-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-407-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-412-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-418-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-423-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-429-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-434-(155-bpm)-xsyst": {
+      "bpm": 155
+    },
+    "kick-44-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-445-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-450-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-456-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-461-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-467-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-472-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-478-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-483-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-489-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-494-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-5-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-504-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-51-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-515-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-520-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-526-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-531-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-537-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-542-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-548-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-553-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-559-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-564-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-57-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-575-(160-bpm)-xsyst-e": {
+      "bpm": 160,
+      "key": "E"
+    },
+    "kick-580-(160-bpm)-xsyst": {
+      "bpm": 160
+    },
+    "kick-6-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-65-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-70-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-76-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-81-(150-bpm)-xsyst-f-sharp": {
+      "bpm": 150,
+      "key": "F#"
+    },
+    "kick-87-(150-bpm)-xsyst-g": {
+      "bpm": 150,
+      "key": "G"
+    },
+    "kick-92-(150-bpm)-xsyst-e": {
+      "bpm": 150,
+      "key": "E"
+    },
+    "kick-98-(150-bpm)-xsyst": {
+      "bpm": 150
+    },
+    "kick-b": {
+      "key": "B"
+    },
+    "kick-f-sharp": {
+      "key": "F#"
+    },
+    "kick-a-sharp": {
+      "key": "A#"
+    },
+    "kick-d-sharp": {
+      "key": "D#"
+    },
+    "kick-f-sharp-02": {
+      "key": "F#"
+    },
+    "kick-chromeon-155bpm": {
+      "bpm": 155
+    },
+    "kick-hardstyle-kickstarter-155bpm": {
+      "bpm": 155
+    },
+    "kick-neo-industry-155bpm": {
+      "bpm": 155
+    },
+    "kick-rumble-kick-2-155bpm": {
+      "bpm": 155
+    },
+    "3-138-bpm-a": {
+      "bpm": 138
+    },
+    "kick-03-gm": {
+      "key": "G",
+      "mode": "minor"
+    },
+    "kick-09-abm": {
+      "key": "Ab",
+      "mode": "minor"
+    },
+    "kick-15-abm": {
+      "key": "Ab",
+      "mode": "minor"
+    },
+    "kick-loop-04-150bpm": {
+      "bpm": 150
+    },
+    "kick-loop-10-150bpm": {
+      "bpm": 150
+    },
+    "kick-loop-16-150bpm": {
+      "bpm": 150
+    },
+    "kick-loop-03-150bpm": {
+      "bpm": 150
+    },
+    "kick-loop-09-150bpm": {
+      "bpm": 150
+    },
+    "kick-loop-15-150bpm": {
+      "bpm": 150
+    },
+    "kick-loop-06-150bpm": {
+      "bpm": 150
+    },
+    "kick-loop-12-150bpm": {
+      "bpm": 150
+    },
+    "kick-loop-18-150bpm": {
+      "bpm": 150
+    },
+    "kick-loop-24-150bpm": {
+      "bpm": 150
+    },
+    "kick-loop-30-150bpm": {
+      "bpm": 150
+    },
+    "kick-loop-36-150bpm": {
+      "bpm": 150
+    },
+    "hardcore-fill-002-g-155bpm": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "hardcore-fill-008-a-sharp-155bpm": {
+      "bpm": 155,
+      "key": "A#"
+    },
+    "hardcore-fill-014-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "hardcore-fill-020-d-sharp-155bpm": {
+      "bpm": 155,
+      "key": "D#"
+    },
+    "hardcore-kick-004-f": {
+      "key": "F"
+    },
+    "hardcore-kick-010-g": {
+      "key": "G"
+    },
+    "hardcore-kick-016-f": {
+      "key": "F"
+    },
+    "kortex-gated-kick-008-a-sharp": {
+      "key": "A#"
+    },
+    "kortex-hardcore-kick-fill-006-g-155bpm": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "kortex-hardcore-kick-fill-012-f-sharp-160bpm": {
+      "bpm": 160,
+      "key": "F#"
+    },
+    "kortex-rawstyle-kick-004-f-sharp": {
+      "key": "F#"
+    },
+    "kortex-rawstyle-kick-010-g": {
+      "key": "G"
+    },
+    "kortex-rawstyle-kick-016-g-sharp": {
+      "key": "G#"
+    },
+    "kortex-rawstyle-kick-022-g": {
+      "key": "G"
+    },
+    "kortex-rawstyle-kick-028-a-sharp": {
+      "key": "A#"
+    },
+    "kortex-reverse-bass-kick-004-e": {
+      "key": "E"
+    },
+    "kortex-reverse-bass-kick-010-d-sharp": {
+      "key": "D#"
+    },
+    "kortex-reverse-bass-kick-016-a-sharp": {
+      "key": "A#"
+    },
+    "kortex-zaag-kick-002-g": {
+      "key": "G"
+    },
+    "kortex-zaag-kick-008-g-sharp": {
+      "key": "G#"
+    },
+    "osiris-kick-builder-gated-attack-014-f": {
+      "key": "F"
+    },
+    "osiris-kick-builder-gated-body-007-a-sharp": {
+      "key": "A#"
+    },
+    "osiris-kick-builder-gated-body-013-f": {
+      "key": "F"
+    },
+    "osiris-kick-builder-gated-tail-004-c-sharp": {
+      "key": "C#"
+    },
+    "osiris-kick-builder-raw-attack-005-f": {
+      "key": "F"
+    },
+    "osiris-kick-builder-raw-attack-011-f": {
+      "key": "F"
+    },
+    "osiris-kick-builder-raw-attack-017-f": {
+      "key": "F"
+    },
+    "osiris-kick-builder-raw-attack-023-f": {
+      "key": "F"
+    },
+    "osiris-kick-builder-raw-body-009-g-sharp": {
+      "key": "G#"
+    },
+    "osiris-kick-builder-raw-body-015-g": {
+      "key": "G"
+    },
+    "osiris-kick-builder-raw-body-021-g-sharp": {
+      "key": "G#"
+    },
+    "osiris-kick-builder-raw-tail-003-g-sharp": {
+      "key": "G#"
+    },
+    "osiris-kick-builder-raw-tail-008-g": {
+      "key": "G"
+    },
+    "osiris-kick-builder-raw-tail-014-f-sharp": {
+      "key": "F#"
+    },
+    "osiris-kick-builder-raw-tail-020-f-sharp": {
+      "key": "F#"
+    },
+    "hardstylekicksbuilder-fulltail-03-160bpm": {
+      "bpm": 160
+    },
+    "hardstylekicksbuilder-fulltail-09-160bpm": {
+      "bpm": 160
+    },
+    "hardstylekicksbuilder-fulltail-15-160bpm": {
+      "bpm": 160
+    },
+    "hardstylekicksbuilder-fulltail-21-160bpm": {
+      "bpm": 160
+    },
+    "hardstylekicksbuilder-kickpunch-02-160bpm": {
+      "bpm": 160
+    },
+    "hardstylekicksbuilder-kickpunch-08-160bpm": {
+      "bpm": 160
+    },
+    "hardstylekicksbuilder-kickpunch-14-160bpm": {
+      "bpm": 160
+    },
+    "hardstylekicksbuilder-kickpunch-20-160bpm": {
+      "bpm": 160
+    },
+    "hardstylekicksbuilder-tailcrunch-06-160bpm": {
+      "bpm": 160
+    },
+    "hardstylekicksbuilder-tailcrunch-12-160bpm": {
+      "bpm": 160
+    },
+    "hardstylekicksbuilder-tailcrunch-18-160bpm": {
+      "bpm": 160
+    },
+    "hardstylekicksbuilder-tailsub-06-160bpm": {
+      "bpm": 160
+    },
+    "hardstylekicksbuilder-tailsub-12-160bpm": {
+      "bpm": 160
+    },
+    "hardstylekicksbuilder-tailsub-18-160bpm": {
+      "bpm": 160
+    },
+    "hardstylekicks-15-160bpm": {
+      "bpm": 160
+    },
+    "hardstylekicks-20-160bpm": {
+      "bpm": 160
+    },
+    "hardstylekicks-6-160bpm": {
+      "bpm": 160
+    },
+    "bonus-rumblekicks-dynamic-loops-05-155bpm": {
+      "bpm": 155
+    },
+    "bonus-rumblekicks-dynamic-loops-11-155bpm": {
+      "bpm": 155
+    },
+    "bonus-rumblekicks-dynamic-loops-17-155bpm": {
+      "bpm": 155
+    },
+    "bonus-rumblekicks-dynamic-loops-23-155bpm": {
+      "bpm": 155
+    },
+    "hardstylekicks-loops-28-155bpm": {
+      "bpm": 155
+    },
+    "hardstylekicks-15-155bpm-g": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "hardstylekicks-20-155bpm-b": {
+      "bpm": 155,
+      "key": "B"
+    },
+    "hardstylekicks-26-155bpm": {
+      "bpm": 155
+    },
+    "hardstylekicks-31-155bpm": {
+      "bpm": 155
+    },
+    "hardstylekicks-37-155bpm": {
+      "bpm": 155
+    },
+    "hardstylekicks-42-155bpm": {
+      "bpm": 155
+    },
+    "hardstylekicks-48-155bpm": {
+      "bpm": 155
+    },
+    "hardstylekicks-7-155bpm-a": {
+      "bpm": 155
+    },
+    "rollingbasslines-loops-14-155bpm": {
+      "bpm": 155
+    },
+    "rollingbasslines-loops-1-155bpm": {
+      "bpm": 155
+    },
+    "rollingbasslines-loops-6-155bpm": {
+      "bpm": 155
+    },
+    "percussion-a-sharp-m-low-hit": {
+      "key": "A#",
+      "mode": "minor"
+    },
+    "perc-schranz-groove-2-155bpm": {
+      "bpm": 155
+    },
+    "perc-loop-02-150bpm": {
+      "bpm": 150
+    },
+    "perc-loop-10-150bpm": {
+      "bpm": 150
+    },
+    "perc-loop-18-150bpm": {
+      "bpm": 150
+    },
+    "perc-loop-07-150bpm": {
+      "bpm": 150
+    },
+    "perc-loop-15-150bpm": {
+      "bpm": 150
+    },
+    "stutter-percussion-fill-150bpm-13": {
+      "bpm": 150
+    },
+    "stutter-percussion-fill-150bpm-20": {
+      "bpm": 150
+    },
+    "ride-loop-03-150bpm": {
+      "bpm": 150
+    },
+    "ride-loop-07-150bpm": {
+      "bpm": 150
+    },
+    "kick-broken-experiment3-155bpm": {
+      "bpm": 155
+    },
+    "snare-01-abm": {
+      "key": "Ab",
+      "mode": "minor"
+    },
+    "snare-03-dm": {
+      "key": "D",
+      "mode": "minor"
+    },
+    "snare-05-gbm": {
+      "key": "Gb",
+      "mode": "minor"
+    },
+    "snare-07-abm": {
+      "key": "Ab",
+      "mode": "minor"
+    },
+    "snare-loop-02-150bpm": {
+      "bpm": 150
+    },
+    "snare-loop-04-150bpm": {
+      "bpm": 150
+    },
+    "snare-loop-06-150bpm": {
+      "bpm": 150
+    },
+    "snare-loop-02-150bpm-02": {
+      "bpm": 150
+    },
+    "snare-loop-04-150bpm-02": {
+      "bpm": 150
+    },
+    "snare-loop-06-150bpm-02": {
+      "bpm": 150
+    },
+    "snare-loop-08-150bpm": {
+      "bpm": 150
+    },
+    "snare-loop-10-150bpm": {
+      "bpm": 150
+    },
+    "snare-loop-12-150bpm": {
+      "bpm": 150
+    },
+    "snare-loop-14-150bpm": {
+      "bpm": 150
+    },
+    "kortex-snare-build-002-155bpm": {
+      "bpm": 155
+    },
+    "kortex-snare-build-004-155bpm": {
+      "bpm": 155
+    },
+    "kortex-snare-build-006-155bpm": {
+      "bpm": 155
+    },
+    "kortex-snare-build-008-155bpm": {
+      "bpm": 155
+    },
+    "kortex-snare-build-010-155bpm": {
+      "bpm": 155
+    },
+    "kortex-snare-build-012-155bpm": {
+      "bpm": 155
+    },
+    "kortex-snare-build-014-155bpm": {
+      "bpm": 155
+    },
+    "kortex-snare-build-016-155bpm": {
+      "bpm": 155
+    },
+    "kortex-snare-build-018-155bpm": {
+      "bpm": 155
+    },
+    "kortex-snare-build-020-155bpm": {
+      "bpm": 155
+    },
+    "stab-001-g": {
+      "key": "G"
+    },
+    "stab-002-g": {
+      "key": "G"
+    },
+    "stab-003-g": {
+      "key": "G"
+    },
+    "stab-004-g": {
+      "key": "G"
+    },
+    "stab-005-g": {
+      "key": "G"
+    },
+    "stab-006-g": {
+      "key": "G"
+    },
+    "stab-007-g": {
+      "key": "G"
+    },
+    "stab-008-g": {
+      "key": "G"
+    },
+    "stab-009-g": {
+      "key": "G"
+    },
+    "stab-028-f": {
+      "key": "F"
+    },
+    "stab-029-f": {
+      "key": "F"
+    },
+    "stab-030-f": {
+      "key": "F"
+    },
+    "stab-031-f": {
+      "key": "F"
+    },
+    "stab-032-f": {
+      "key": "F"
+    },
+    "stab-033-f": {
+      "key": "F"
+    },
+    "stab-034-f": {
+      "key": "F"
+    },
+    "stab-035-f": {
+      "key": "F"
+    },
+    "stab-036-f": {
+      "key": "F"
+    },
+    "stab-037-f": {
+      "key": "F"
+    },
+    "stab-038-f": {
+      "key": "F"
+    },
+    "stab-039-f": {
+      "key": "F"
+    },
+    "stab-040-f": {
+      "key": "F"
+    },
+    "stab-041-f": {
+      "key": "F"
+    },
+    "stab-042-f": {
+      "key": "F"
+    },
+    "stab-043-e": {
+      "key": "E"
+    },
+    "stab-044-e": {
+      "key": "E"
+    },
+    "stab-045-e": {
+      "key": "E"
+    },
+    "stab-046-e": {
+      "key": "E"
+    },
+    "stab-047-e": {
+      "key": "E"
+    },
+    "stab-048-e": {
+      "key": "E"
+    },
+    "stab-049-e": {
+      "key": "E"
+    },
+    "stab-050-e": {
+      "key": "E"
+    },
+    "stab-051-e": {
+      "key": "E"
+    },
+    "stab-052-e": {
+      "key": "E"
+    },
+    "stab-053-e": {
+      "key": "E"
+    },
+    "stab-054-e": {
+      "key": "E"
+    },
+    "stab-055-a-sharp": {
+      "key": "A#"
+    },
+    "stab-056-a-sharp": {
+      "key": "A#"
+    },
+    "stab-057-b": {
+      "key": "B"
+    },
+    "stab-058-a-sharp": {
+      "key": "A#"
+    },
+    "stab-059-c-sharp": {
+      "key": "C#"
+    },
+    "stab-060-c": {
+      "key": "C"
+    },
+    "stab-061-a-sharp": {
+      "key": "A#"
+    },
+    "stab-062-c-sharp": {
+      "key": "C#"
+    },
+    "kortex-stab-002-e": {
+      "key": "E"
+    },
+    "synth-dm-melodic-hit": {
+      "key": "D",
+      "mode": "minor"
+    },
+    "synth-e": {
+      "key": "E"
+    },
+    "synth-d-sharp": {
+      "key": "D#"
+    },
+    "synth-c": {
+      "key": "C"
+    },
+    "synth-cm": {
+      "key": "C",
+      "mode": "minor"
+    },
+    "synth-01-gm": {
+      "key": "G",
+      "mode": "minor"
+    },
+    "synth-stab-10-e": {
+      "key": "E"
+    },
+    "synth-023-b": {
+      "key": "B"
+    },
+    "synth-048-b": {
+      "key": "B"
+    },
+    "synth-073-c-sharp": {
+      "key": "C#"
+    },
+    "synth-098-d-sharp": {
+      "key": "D#"
+    },
+    "kortex-synth-020-e": {
+      "key": "E"
+    },
+    "kortex-synth-045-g-sharp": {
+      "key": "G#"
+    },
+    "kortex-synth-070-f": {
+      "key": "F"
+    },
+    "synth-lead-06-c-stp-kis": {
+      "key": "C"
+    },
+    "f-sharp-150bpm": {
+      "bpm": 150,
+      "key": "F#"
+    },
+    "002-e-150bpm": {
+      "bpm": 150,
+      "key": "E"
+    },
+    "003-e-150bpm": {
+      "bpm": 150,
+      "key": "E"
+    },
+    "004-f-150bpm": {
+      "bpm": 150,
+      "key": "F"
+    },
+    "005-f-sharp-150bpm": {
+      "bpm": 150,
+      "key": "F#"
+    },
+    "006-f-150bpm": {
+      "bpm": 150,
+      "key": "F"
+    },
+    "007-a-sharp-150bpm": {
+      "bpm": 150,
+      "key": "A#"
+    },
+    "008-f-150bpm": {
+      "bpm": 150,
+      "key": "F"
+    },
+    "009-f-150bpm": {
+      "bpm": 150,
+      "key": "F"
+    },
+    "010-f-150bpm": {
+      "bpm": 150,
+      "key": "F"
+    },
+    "011-g-150bpm": {
+      "bpm": 150,
+      "key": "G"
+    },
+    "012-g-150bpm": {
+      "bpm": 150,
+      "key": "G"
+    },
+    "013-g-sharp-150bpm": {
+      "bpm": 150,
+      "key": "G#"
+    },
+    "014-g-150bpm": {
+      "bpm": 150,
+      "key": "G"
+    },
+    "015-b-150bpm": {
+      "bpm": 150,
+      "key": "B"
+    },
+    "016-c-sharp-150bpm": {
+      "bpm": 150,
+      "key": "C#"
+    },
+    "017-c-sharp-150bpm": {
+      "bpm": 150,
+      "key": "C#"
+    },
+    "018-d-sharp-150bpm": {
+      "bpm": 150,
+      "key": "D#"
+    },
+    "019-e-150bpm": {
+      "bpm": 150,
+      "key": "E"
+    },
+    "020-d-150bpm": {
+      "bpm": 150,
+      "key": "D"
+    },
+    "021-e-150bpm": {
+      "bpm": 150,
+      "key": "E"
+    },
+    "022-e-150bpm": {
+      "bpm": 150,
+      "key": "E"
+    },
+    "023-f-150bpm": {
+      "bpm": 150,
+      "key": "F"
+    },
+    "024-f-150bpm": {
+      "bpm": 150,
+      "key": "F"
+    },
+    "025-b-150bpm": {
+      "bpm": 150,
+      "key": "B"
+    }
+  }
+}
