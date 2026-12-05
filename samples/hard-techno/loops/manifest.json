@@ -1,1 +1,381 @@
-{"created":"2026-12-05","format":"WAV stereo 16-bit 44.1 kHz, 160 BPM","lanes":{"synth-loop-01-dry":{"bpm":160,"key":"F","lane":"synth-loop-01","mode":"phrygian","variant":"dry"},"synth-loop-01-wet":{"bpm":160,"key":"F","lane":"synth-loop-01","mode":"phrygian","variant":"wet"},"synth-loop-02-dry":{"bpm":160,"key":"D#","lane":"synth-loop-02","variant":"dry"},"synth-loop-02-wet":{"bpm":160,"key":"D#","lane":"synth-loop-02","variant":"wet"},"synth-loop-03-dry":{"bpm":160,"key":"D#","lane":"synth-loop-03","mode":"phrygian","variant":"dry"},"synth-loop-03-wet":{"bpm":160,"key":"D#","lane":"synth-loop-03","mode":"phrygian","variant":"wet"},"synth-loop-04-dry":{"bpm":160,"key":"F#","lane":"synth-loop-04","mode":"minor","variant":"dry"},"synth-loop-04-wet":{"bpm":160,"key":"F#","lane":"synth-loop-04","mode":"minor","variant":"wet"},"synth-loop-05-dry":{"bpm":160,"key":"E","lane":"synth-loop-05","variant":"dry"},"synth-loop-05-wet":{"bpm":160,"key":"E","lane":"synth-loop-05","variant":"wet"},"synth-loop-06-dry":{"bpm":160,"key":"A","lane":"synth-loop-06","mode":"major","variant":"dry"},"synth-loop-06-wet":{"bpm":160,"key":"A","lane":"synth-loop-06","mode":"major","variant":"wet"},"synth-loop-07-dry":{"bpm":160,"key":"A","lane":"synth-loop-07","mode":"minor","variant":"dry"},"synth-loop-07-wet":{"bpm":160,"key":"A","lane":"synth-loop-07","mode":"minor","variant":"wet"},"synth-loop-08-dry":{"bpm":160,"key":"A#","lane":"synth-loop-08","mode":"minor","variant":"dry"},"synth-loop-08-wet":{"bpm":160,"key":"A#","lane":"synth-loop-08","mode":"minor","variant":"wet"},"synth-loop-09-dry":{"bpm":160,"key":"E","lane":"synth-loop-09","variant":"dry"},"synth-loop-09-wet":{"bpm":160,"key":"E","lane":"synth-loop-09","variant":"wet"},"synth-loop-10-dry":{"bpm":160,"key":"F","lane":"synth-loop-10","mode":"minor","variant":"dry"},"synth-loop-10-wet":{"bpm":160,"key":"F","lane":"synth-loop-10","mode":"minor","variant":"wet"},"synth-loop-11-dry":{"bpm":160,"key":"D#","lane":"synth-loop-11","mode":"minor","variant":"dry"},"synth-loop-11-wet":{"bpm":160,"key":"D#","lane":"synth-loop-11","mode":"minor","variant":"wet"},"synth-loop-12-dry":{"bpm":160,"key":"E","lane":"synth-loop-12","variant":"dry"},"synth-loop-12-wet":{"bpm":160,"key":"E","lane":"synth-loop-12","variant":"wet"},"synth-loop-13-dry":{"bpm":160,"key":"D#","lane":"synth-loop-13","mode":"phrygian","variant":"dry"},"synth-loop-13-wet":{"bpm":160,"key":"D#","lane":"synth-loop-13","mode":"phrygian","variant":"wet"}},"name":"synth-loops","source":"author's Hard Techno sample library (Google Drive)","title":"Synth loops — wet + dry, 160 BPM"}
+{
+  "created": "2026-12-05",
+  "format": "WAV stereo 16-bit 44.1 kHz, 160 BPM",
+  "lanes": {
+    "synth-loop-01-dry": {
+      "bpm": 160,
+      "key": "F",
+      "lane": "synth-loop-01",
+      "mode": "phrygian",
+      "variant": "dry"
+    },
+    "synth-loop-01-wet": {
+      "bpm": 160,
+      "key": "F",
+      "lane": "synth-loop-01",
+      "mode": "phrygian",
+      "variant": "wet"
+    },
+    "synth-loop-02-dry": {
+      "bpm": 160,
+      "key": "D#",
+      "lane": "synth-loop-02",
+      "variant": "dry"
+    },
+    "synth-loop-02-wet": {
+      "bpm": 160,
+      "key": "D#",
+      "lane": "synth-loop-02",
+      "variant": "wet"
+    },
+    "synth-loop-03-dry": {
+      "bpm": 160,
+      "key": "D#",
+      "lane": "synth-loop-03",
+      "mode": "phrygian",
+      "variant": "dry"
+    },
+    "synth-loop-03-wet": {
+      "bpm": 160,
+      "key": "D#",
+      "lane": "synth-loop-03",
+      "mode": "phrygian",
+      "variant": "wet"
+    },
+    "synth-loop-04-dry": {
+      "bpm": 160,
+      "key": "F#",
+      "lane": "synth-loop-04",
+      "mode": "minor",
+      "variant": "dry"
+    },
+    "synth-loop-04-wet": {
+      "bpm": 160,
+      "key": "F#",
+      "lane": "synth-loop-04",
+      "mode": "minor",
+      "variant": "wet"
+    },
+    "synth-loop-05-dry": {
+      "bpm": 160,
+      "key": "E",
+      "lane": "synth-loop-05",
+      "variant": "dry"
+    },
+    "synth-loop-05-wet": {
+      "bpm": 160,
+      "key": "E",
+      "lane": "synth-loop-05",
+      "variant": "wet"
+    },
+    "synth-loop-06-dry": {
+      "bpm": 160,
+      "key": "A",
+      "lane": "synth-loop-06",
+      "mode": "major",
+      "variant": "dry"
+    },
+    "synth-loop-06-wet": {
+      "bpm": 160,
+      "key": "A",
+      "lane": "synth-loop-06",
+      "mode": "major",
+      "variant": "wet"
+    },
+    "synth-loop-07-dry": {
+      "bpm": 160,
+      "key": "A",
+      "lane": "synth-loop-07",
+      "mode": "minor",
+      "variant": "dry"
+    },
+    "synth-loop-07-wet": {
+      "bpm": 160,
+      "key": "A",
+      "lane": "synth-loop-07",
+      "mode": "minor",
+      "variant": "wet"
+    },
+    "synth-loop-08-dry": {
+      "bpm": 160,
+      "key": "A#",
+      "lane": "synth-loop-08",
+      "mode": "minor",
+      "variant": "dry"
+    },
+    "synth-loop-08-wet": {
+      "bpm": 160,
+      "key": "A#",
+      "lane": "synth-loop-08",
+      "mode": "minor",
+      "variant": "wet"
+    },
+    "synth-loop-09-dry": {
+      "bpm": 160,
+      "key": "E",
+      "lane": "synth-loop-09",
+      "variant": "dry"
+    },
+    "synth-loop-09-wet": {
+      "bpm": 160,
+      "key": "E",
+      "lane": "synth-loop-09",
+      "variant": "wet"
+    },
+    "synth-loop-10-dry": {
+      "bpm": 160,
+      "key": "F",
+      "lane": "synth-loop-10",
+      "mode": "minor",
+      "variant": "dry"
+    },
+    "synth-loop-10-wet": {
+      "bpm": 160,
+      "key": "F",
+      "lane": "synth-loop-10",
+      "mode": "minor",
+      "variant": "wet"
+    },
+    "synth-loop-11-dry": {
+      "bpm": 160,
+      "key": "D#",
+      "lane": "synth-loop-11",
+      "mode": "minor",
+      "variant": "dry"
+    },
+    "synth-loop-11-wet": {
+      "bpm": 160,
+      "key": "D#",
+      "lane": "synth-loop-11",
+      "mode": "minor",
+      "variant": "wet"
+    },
+    "synth-loop-12-dry": {
+      "bpm": 160,
+      "key": "E",
+      "lane": "synth-loop-12",
+      "variant": "dry"
+    },
+    "synth-loop-12-wet": {
+      "bpm": 160,
+      "key": "E",
+      "lane": "synth-loop-12",
+      "variant": "wet"
+    },
+    "synth-loop-13-dry": {
+      "bpm": 160,
+      "key": "D#",
+      "lane": "synth-loop-13",
+      "mode": "phrygian",
+      "variant": "dry"
+    },
+    "synth-loop-13-wet": {
+      "bpm": 160,
+      "key": "D#",
+      "lane": "synth-loop-13",
+      "mode": "phrygian",
+      "variant": "wet"
+    },
+    "bass-loop-140bpm-040": {
+      "bpm": 140
+    },
+    "rumble-bass-loop-150bpm-8": {
+      "bpm": 150
+    },
+    "rumble-bass-loop-150bpm-1": {
+      "bpm": 150
+    },
+    "rumble-bass-loop-150bpm-10": {
+      "bpm": 150
+    },
+    "rumble-bass-loop-150bpm-11": {
+      "bpm": 150
+    },
+    "bass-loop-018-emin-150bpm": {
+      "bpm": 150,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-rumble-bass-loop-030-155bpm": {
+      "bpm": 155
+    },
+    "bass-140bpm033": {
+      "bpm": 140
+    },
+    "schranz-rumbles-155bpm-11": {
+      "bpm": 155
+    },
+    "psybass-loops-17-155bpm-g-sharp": {
+      "bpm": 155,
+      "key": "G#"
+    },
+    "rumblekicks-loops-47-155bpm": {
+      "bpm": 155
+    },
+    "bonus-loop-150bpm-9": {
+      "bpm": 150
+    },
+    "beat-loop-146-bpm-1": {
+      "bpm": 146
+    },
+    "beat-loop-146-bpm-10": {
+      "bpm": 146
+    },
+    "top-loop-146-bpm-02": {
+      "bpm": 146
+    },
+    "beat-loop-03d-150bpm-am": {
+      "bpm": 150
+    },
+    "beat-loop-10a-150bpm": {
+      "bpm": 150
+    },
+    "beat-loop-05c-155bpm": {
+      "bpm": 155
+    },
+    "top-loop-010-150bpm": {
+      "bpm": 150
+    },
+    "top-loop-082-150bpm": {
+      "bpm": 150
+    },
+    "beat-loop-150bpm-1": {
+      "bpm": 150
+    },
+    "kick-loop-140-bpm-1": {
+      "bpm": 140
+    },
+    "kick-loop-014-150bpm": {
+      "bpm": 150
+    },
+    "kortex-rumble-kick-loop-053-160bpm": {
+      "bpm": 160
+    },
+    "rumble-kicks-loops-155bpm-10": {
+      "bpm": 155
+    },
+    "distorted-kick-layer-loop-155bpm-33": {
+      "bpm": 155
+    },
+    "fx-kickfx-loops-32-155bpm": {
+      "bpm": 155
+    },
+    "lead-loop-01-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-020-gmin-150bpm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-015-amin-155bpm": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-054-emin-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "arp-loop-01-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "loop-146-bpm-1": {
+      "bpm": 146
+    },
+    "chord-loop-20-150bpm-cmin": {
+      "bpm": 150,
+      "key": "C",
+      "mode": "minor"
+    },
+    "kortex-schranz-drive-loop-037-155bpm": {
+      "bpm": 155
+    },
+    "perc-loop-140-bpm-72": {
+      "bpm": 140
+    },
+    "percussive-140bpm-8": {
+      "bpm": 140
+    },
+    "perc-loop-075-150bpm": {
+      "bpm": 150
+    },
+    "driving-top-&-perc-loop-150bpm-1": {
+      "bpm": 150
+    },
+    "driving-top-&-perc-loop-150bpm-10": {
+      "bpm": 150
+    },
+    "driving-top-&-perc-loop-150bpm-11": {
+      "bpm": 150
+    },
+    "percussion-loop-150bpm-9": {
+      "bpm": 150
+    },
+    "kortex-ride-loop-011-155bpm": {
+      "bpm": 155
+    },
+    "rides-&-cymbal-loop-150bpm-1": {
+      "bpm": 150
+    },
+    "kortex-screech-loop-007-g-sharp-155bpm": {
+      "bpm": 155,
+      "key": "G#"
+    },
+    "screech-loops-10-155bpm-d-sharp": {
+      "bpm": 155,
+      "key": "D#"
+    },
+    "150-syn-loop-36-f": {
+      "key": "F"
+    },
+    "bonus-synth-loop-150bpm-17": {
+      "bpm": 150
+    },
+    "modular-bonus-loop-150bpm-1": {
+      "bpm": 150
+    },
+    "petduosynth-loop-146-bpm-01-mod": {
+      "bpm": 146
+    },
+    "petduosynth-loop-146-bpm-02": {
+      "bpm": 146
+    },
+    "petduosynth-loop-146-bpm-16": {
+      "bpm": 146
+    },
+    "synth-loop-17-150bpm-ebmin": {
+      "bpm": 150,
+      "key": "Eb",
+      "mode": "minor"
+    },
+    "synth-loop-52-155bpm-c": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "140bpm02": {
+      "bpm": 140
+    },
+    "synth-loopsi-13-160bpm-d-sharp-phrygian": {
+      "bpm": 160
+    },
+    "voice-loop-08-150bpm-ab": {
+      "bpm": 150,
+      "key": "Ab"
+    },
+    "vocal-loop-005-150bpm": {
+      "bpm": 150
+    },
+    "vocal-rhythm-loop-150bpm-28": {
+      "bpm": 150
+    }
+  },
+  "name": "synth-loops",
+  "source": "author's Hard Techno sample library (Google Drive)",
+  "title": "Synth loops — wet + dry, 160 BPM"
+}

@@ -16,6 +16,29 @@ samples/
 ```
 
 No pack names anywhere — folders and files are named by style and type only.
+File names are cleaned from the originals (pack prefix and generic words
+removed, key/BPM kept when the original had it, e.g. `kick-01.wav`,
+`snare-vresh.wav`, `bass-loop-150bpm-8.wav`).
+
+## Contents — hard-techno (2026-12-05)
+
+| Type | Files | Size |
+|---|---|---|
+| one-shots | 2,075 | ~640 MB |
+| loops | 116 | ~190 MB |
+| midi | 1,514 | 0.6 MB |
+| **Total** | **3,705** | **~830 MB** |
+
+- **one-shots**: starter kit (7 lanes) + curated drums from the library —
+  kicks (744), snares (270), claps (299), hats (193), rides (86),
+  toms (122), rimshots (19), percussion (157), plus bass / synth /
+  screech / stab / fx shots. **Toms and rimshots are in the repo now** —
+  the sampler's LT/MT/HT/RS lanes can be filled.
+- **loops**: 13 synth loops wet+dry (160 BPM, key/mode in the manifest) +
+  90 more loops spread across synth / bass / drum / kick / perc / vocal /
+  lead loops.
+- **midi**: all 1,501 MIDIs from the library + the 13 Purgatory synth-loop
+  MIDIs (paired to the loops by key/mode, not by number).
 
 ## The master index — no app deploy needed
 
@@ -33,8 +56,27 @@ folders on its next fetch — no new Reborn deploy. (A GitHub Action also
 regenerates `index.json` on every push, so a forgotten re-run is fixed
 automatically.)
 
-## Kits
+## What was left out — and why
 
-| Kit | Lanes | Status |
-|---|---|---|
-| [hard-techno / one-shots](samples/hard-techno/one-shots/) | 7 / 11 | LT, MT, HT, RS empty — no tom/rimshot one-shots in the library yet |
+The full "Hard Techno" library on Google Drive is **32,090 files / 39.68 GB**
+(1,950 folders, inventoried 2026-12-05 — see `inventory.json` in the
+author's workspace, not in this repo). GitHub repos should stay under ~1 GB,
+so this repo holds a curated slice, in this priority order: one-shots first,
+then loops, then MIDIs. Left out (still on Drive, nothing deleted):
+
+- **Remaining one-shots** (~8,100 files): kicks, snares, claps, hats and
+  percussion beyond the caps above — the caps take an even spread across
+  packs, so every pack is represented.
+- **Remaining loops** (~8,500 files): the loop pool is ~17 GB; only 90
+  more loops fit after the one-shots.
+- **Vocal shots / vocal words / DMVT words** (~500 files): skipped this
+  round for budget; same for most **preset renders** (379 files / 428 MB —
+  rendered synth one-shots) — the `synths/` folder is empty for now.
+- **Dry variants of loops** (379 files / 822 MB): only the wet versions
+  were uploaded (except the 13 Purgatory loops, which have wet+dry).
+- **Stems** (252 files / 1.6 GB): full song parts, not one-shots or loops.
+- **Celtic / world-folk folder** (96 files / 177 MB): not hard techno.
+- **Previews, templates, tutorials, presets, docs** (3,856 files): not
+  samples.
+- **macOS `._` files** (322) and **1 empty file**: metadata / broken files.
+- **Duplicates** (same name + size in more than one pack): kept once.
