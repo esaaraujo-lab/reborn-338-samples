@@ -1,1 +1,3752 @@
-{"created":"2026-12-05","format":"Standard MIDI, 160 BPM — paired to the synth loops by key/mode, not by number","lanes":{"synth-loop-01":{"bpm":160,"key":"F","lane":"synth-loop-01","mode":"phrygian"},"synth-loop-02":{"bpm":160,"key":"D#","lane":"synth-loop-02"},"synth-loop-03":{"bpm":160,"key":"D#","lane":"synth-loop-03","mode":"phrygian"},"synth-loop-04":{"bpm":160,"key":"F#","lane":"synth-loop-04","mode":"minor"},"synth-loop-05":{"bpm":160,"key":"E","lane":"synth-loop-05"},"synth-loop-06":{"bpm":160,"key":"A","lane":"synth-loop-06","mode":"major"},"synth-loop-07":{"bpm":160,"key":"A","lane":"synth-loop-07","mode":"minor"},"synth-loop-08":{"bpm":160,"key":"A#","lane":"synth-loop-08","mode":"minor"},"synth-loop-09":{"bpm":160,"key":"E","lane":"synth-loop-09"},"synth-loop-10":{"bpm":160,"key":"F","lane":"synth-loop-10","mode":"minor"},"synth-loop-11":{"bpm":160,"key":"D#","lane":"synth-loop-11","mode":"minor"},"synth-loop-12":{"bpm":160,"key":"E","lane":"synth-loop-12"},"synth-loop-13":{"bpm":160,"key":"D#","lane":"synth-loop-13","mode":"phrygian"}},"name":"synth-loops-midi","source":"author's Hard Techno sample library (Google Drive)","title":"Synth loops as MIDI — 160 BPM"}
+{
+  "created": "2026-12-05",
+  "format": "Standard MIDI, 160 BPM — paired to the synth loops by key/mode, not by number",
+  "lanes": {
+    "synth-loop-01": {
+      "bpm": 160,
+      "key": "F",
+      "lane": "synth-loop-01",
+      "mode": "phrygian"
+    },
+    "synth-loop-02": {
+      "bpm": 160,
+      "key": "D#",
+      "lane": "synth-loop-02"
+    },
+    "synth-loop-03": {
+      "bpm": 160,
+      "key": "D#",
+      "lane": "synth-loop-03",
+      "mode": "phrygian"
+    },
+    "synth-loop-04": {
+      "bpm": 160,
+      "key": "F#",
+      "lane": "synth-loop-04",
+      "mode": "minor"
+    },
+    "synth-loop-05": {
+      "bpm": 160,
+      "key": "E",
+      "lane": "synth-loop-05"
+    },
+    "synth-loop-06": {
+      "bpm": 160,
+      "key": "A",
+      "lane": "synth-loop-06",
+      "mode": "major"
+    },
+    "synth-loop-07": {
+      "bpm": 160,
+      "key": "A",
+      "lane": "synth-loop-07",
+      "mode": "minor"
+    },
+    "synth-loop-08": {
+      "bpm": 160,
+      "key": "A#",
+      "lane": "synth-loop-08",
+      "mode": "minor"
+    },
+    "synth-loop-09": {
+      "bpm": 160,
+      "key": "E",
+      "lane": "synth-loop-09"
+    },
+    "synth-loop-10": {
+      "bpm": 160,
+      "key": "F",
+      "lane": "synth-loop-10",
+      "mode": "minor"
+    },
+    "synth-loop-11": {
+      "bpm": 160,
+      "key": "D#",
+      "lane": "synth-loop-11",
+      "mode": "minor"
+    },
+    "synth-loop-12": {
+      "bpm": 160,
+      "key": "E",
+      "lane": "synth-loop-12"
+    },
+    "synth-loop-13": {
+      "bpm": 160,
+      "key": "D#",
+      "lane": "synth-loop-13",
+      "mode": "phrygian"
+    },
+    "loop-a-sharp": {
+      "key": "A#"
+    },
+    "150-a-sharp": {
+      "key": "A#"
+    },
+    "loop-c": {
+      "key": "C"
+    },
+    "150-a-sharp-02": {
+      "key": "A#"
+    },
+    "loop-d-sharp": {
+      "key": "D#"
+    },
+    "150-a-sharp-03": {
+      "key": "A#"
+    },
+    "loop-d-sharp-m": {
+      "key": "D#",
+      "mode": "minor"
+    },
+    "loop-em": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "loop-em-02": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "loop-f-sharp": {
+      "key": "F#"
+    },
+    "150-b": {
+      "key": "B"
+    },
+    "loop-g-sharp": {
+      "key": "G#"
+    },
+    "150-c-sharp": {
+      "key": "C#"
+    },
+    "arp-loop-a-sharp-m": {
+      "key": "A#",
+      "mode": "minor"
+    },
+    "150-c": {
+      "key": "C"
+    },
+    "arp-loop-gm": {
+      "key": "G",
+      "mode": "minor"
+    },
+    "150-c-02": {
+      "key": "C"
+    },
+    "150-d-sharp": {
+      "key": "D#"
+    },
+    "150-d-sharp-02": {
+      "key": "D#"
+    },
+    "arp-loop-c-sharp-m": {
+      "key": "C#",
+      "mode": "minor"
+    },
+    "150-d": {
+      "key": "D"
+    },
+    "arp-loop-c-sharp-m-02": {
+      "key": "C#",
+      "mode": "minor"
+    },
+    "150-d-02": {
+      "key": "D"
+    },
+    "arp-loop-fm-04": {
+      "key": "F",
+      "mode": "minor"
+    },
+    "150-d-03": {
+      "key": "D"
+    },
+    "arp-loop-c-sharp-m-03": {
+      "key": "C#",
+      "mode": "minor"
+    },
+    "150-d-04": {
+      "key": "D"
+    },
+    "arp-loop-d-sharp-m": {
+      "key": "D#",
+      "mode": "minor"
+    },
+    "150-e": {
+      "key": "E"
+    },
+    "arp-loop-dm": {
+      "key": "D",
+      "mode": "minor"
+    },
+    "150-em": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "arp-loop-em": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "150-f-sharp": {
+      "key": "F#"
+    },
+    "arp-loop-fm": {
+      "key": "F",
+      "mode": "minor"
+    },
+    "150-f-sharp-02": {
+      "key": "F#"
+    },
+    "arp-loop-fm-02": {
+      "key": "F",
+      "mode": "minor"
+    },
+    "150-f": {
+      "key": "F"
+    },
+    "arp-loop-fm-03": {
+      "key": "F",
+      "mode": "minor"
+    },
+    "150-f-02": {
+      "key": "F"
+    },
+    "lead-g-sharp-m": {
+      "key": "G#",
+      "mode": "minor"
+    },
+    "150-f-03": {
+      "key": "F"
+    },
+    "lead-gm": {
+      "key": "G",
+      "mode": "minor"
+    },
+    "150-f-04": {
+      "key": "F"
+    },
+    "lead-a-sharp-m": {
+      "key": "A#",
+      "mode": "minor"
+    },
+    "150-g-sharp": {
+      "key": "G#"
+    },
+    "150-g-sharp-02": {
+      "key": "G#"
+    },
+    "150-c-sharp-02": {
+      "key": "C#"
+    },
+    "lead-cm": {
+      "key": "C",
+      "mode": "minor"
+    },
+    "lead-cm-02": {
+      "key": "C",
+      "mode": "minor"
+    },
+    "2barpredropfill-synthonly-g-(ternary)-155": {
+      "key": "G"
+    },
+    "303-01-c-148-stp-kis": {
+      "key": "C"
+    },
+    "303-02-em-155-stp-kis": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "303-03-em-155-stp-kis": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "303-04-f-sharp-m-152-stp-kis": {
+      "key": "F#",
+      "mode": "minor"
+    },
+    "lead-em": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "lead-em-02": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "bass-01-g-phrygian-midi": {
+      "key": "G"
+    },
+    "bass-02-c-sharp-phrygian-midi": {
+      "key": "C#"
+    },
+    "bass-04-g-sharp-minor-midi": {
+      "key": "G#"
+    },
+    "bass-06-g-minor-midi": {
+      "key": "G"
+    },
+    "bass-07-d-minor-midi": {
+      "key": "D"
+    },
+    "bass-09-g-sharp-phrygian-midi": {
+      "key": "G#"
+    },
+    "bass-10-b-phrygian-midi": {
+      "key": "B"
+    },
+    "bass-11-d-phrygian-midi": {
+      "key": "D"
+    },
+    "bass-12-b-dorian-midi": {
+      "key": "B"
+    },
+    "bass-13-d-minor-midi": {
+      "key": "D"
+    },
+    "bass-14-b-dorian-midi": {
+      "key": "B"
+    },
+    "bass-15-d-sharp-lydian-midi": {
+      "key": "D#"
+    },
+    "bass-16-c-phrygian-midi": {
+      "key": "C"
+    },
+    "bass-17-c-sharp-phrygian-midi": {
+      "key": "C#"
+    },
+    "bass-18-f-sharp-minor-midi": {
+      "key": "F#"
+    },
+    "bass-19-d-minor-midi": {
+      "key": "D"
+    },
+    "bass-20-c-minor-midi": {
+      "key": "C"
+    },
+    "bass-21-b-minor-midi": {
+      "key": "B"
+    },
+    "bass-23-a-sharp-minor-midi": {
+      "key": "A#"
+    },
+    "bass-24-a-sharp-minor-midi": {
+      "key": "A#"
+    },
+    "bass-25-a-sharp-minor-midi": {
+      "key": "A#"
+    },
+    "bass-27-f-phrygian-midi": {
+      "key": "F"
+    },
+    "bass-28-b-phrygian-midi": {
+      "key": "B"
+    },
+    "lead-01-g-phrygian-midi": {
+      "key": "G"
+    },
+    "lead-02-c-sharp-phrygian-midi": {
+      "key": "C#"
+    },
+    "lead-04-g-sharp-minor-midi": {
+      "key": "G#"
+    },
+    "lead-06-g-minor-midi": {
+      "key": "G"
+    },
+    "lead-07-d-minor-midi": {
+      "key": "D"
+    },
+    "lead-09-g-sharp-phrygian-midi": {
+      "key": "G#"
+    },
+    "lead-10-b-phrygian-midi": {
+      "key": "B"
+    },
+    "lead-11-d-phrygian-midi": {
+      "key": "D"
+    },
+    "lead-12-b-dorian-midi": {
+      "key": "B"
+    },
+    "lead-13-d-minor-midi": {
+      "key": "D"
+    },
+    "lead-14-b-dorian-midi": {
+      "key": "B"
+    },
+    "lead-15-d-sharp-lydian-midi": {
+      "key": "D#"
+    },
+    "lead-16-c-phrygian-midi": {
+      "key": "C"
+    },
+    "lead-17-c-sharp-phrygian-midi": {
+      "key": "C#"
+    },
+    "lead-18-f-sharp-minor-midi": {
+      "key": "F#"
+    },
+    "lead-19-d-minor-midi": {
+      "key": "D"
+    },
+    "lead-20-c-minor-midi": {
+      "key": "C"
+    },
+    "lead-21-b-minor-midi": {
+      "key": "B"
+    },
+    "lead-23-a-sharp-minor-midi": {
+      "key": "A#"
+    },
+    "lead-24-a-sharp-minor-midi": {
+      "key": "A#"
+    },
+    "lead-25-a-sharp-minor-midi": {
+      "key": "A#"
+    },
+    "lead-27-f-phrygian-midi": {
+      "key": "F"
+    },
+    "lead-28-b-phrygian-midi": {
+      "key": "B"
+    },
+    "pad-01-g-phrygian-midi": {
+      "key": "G"
+    },
+    "pad-02-c-sharp-phrygian-midi": {
+      "key": "C#"
+    },
+    "pad-04-g-sharp-minor-midi": {
+      "key": "G#"
+    },
+    "pad-06-g-minor-midi": {
+      "key": "G"
+    },
+    "pad-07-d-minor-midi": {
+      "key": "D"
+    },
+    "pad-09-g-sharp-phrygian-midi": {
+      "key": "G#"
+    },
+    "pad-10-b-phrygian-midi": {
+      "key": "B"
+    },
+    "pad-11-d-phrygian-midi": {
+      "key": "D"
+    },
+    "pad-12-b-dorian-midi": {
+      "key": "B"
+    },
+    "pad-13-d-minor-midi": {
+      "key": "D"
+    },
+    "pad-14-b-dorian-midi": {
+      "key": "B"
+    },
+    "pad-15-d-sharp-lydian-midi": {
+      "key": "D#"
+    },
+    "pad-16-c-phrygian-midi": {
+      "key": "C"
+    },
+    "pad-17-c-sharp-phrygian-midi": {
+      "key": "C#"
+    },
+    "pad-18-f-sharp-minor-midi": {
+      "key": "F#"
+    },
+    "pad-19-d-minor-midi": {
+      "key": "D"
+    },
+    "pad-20-c-minor-midi": {
+      "key": "C"
+    },
+    "pad-21-b-minor-midi": {
+      "key": "B"
+    },
+    "pad-23-a-sharp-minor-midi": {
+      "key": "A#"
+    },
+    "pad-24-a-sharp-minor-midi": {
+      "key": "A#"
+    },
+    "pad-25-a-sharp-minor-midi": {
+      "key": "A#"
+    },
+    "pad-27-f-phrygian-midi": {
+      "key": "F"
+    },
+    "pad-28-b-phrygian-midi": {
+      "key": "B"
+    },
+    "running-bass-01-e-phrygian-midi": {
+      "key": "E"
+    },
+    "running-bass-02-f-sharp-phrygian-midi": {
+      "key": "F#"
+    },
+    "running-bass-03-f-sharp-phrygian-midi": {
+      "key": "F#"
+    },
+    "running-bass-04-e-phrygian-midi": {
+      "key": "E"
+    },
+    "running-bass-05-d-sharp-phrygian-midi": {
+      "key": "D#"
+    },
+    "running-bass-07-a-sharp-phyrgian-midi": {
+      "key": "A#"
+    },
+    "running-bass-08-g-phyrgian-dominant-midi": {
+      "key": "G"
+    },
+    "running-bass-09-a-sharp-phyrgian-midi": {
+      "key": "A#"
+    },
+    "running-bass-10-g-sharp-phyrgian-midi": {
+      "key": "G#"
+    },
+    "running-bass-11-d-locrian-midi": {
+      "key": "D"
+    },
+    "running-bass-12-g-phrygian-midi": {
+      "key": "G"
+    },
+    "running-bass-13-a-sharp-locrian-midi": {
+      "key": "A#"
+    },
+    "running-bass-15-g-sharp-locrian-midi": {
+      "key": "G#"
+    },
+    "running-bass-16-b-locrian-midi": {
+      "key": "B"
+    },
+    "running-bass-17-a-sharp-locrian-midi": {
+      "key": "A#"
+    },
+    "running-bass-18-g-sharp-phrygian-midi": {
+      "key": "G#"
+    },
+    "running-bass-19-f-sharp-phrygian-midi": {
+      "key": "F#"
+    },
+    "running-bass-20-f-sharp-phrygian-dominant-midi": {
+      "key": "F#"
+    },
+    "running-bass-22-c-minor-midi": {
+      "key": "C"
+    },
+    "running-bass-24-f-sharp-minor-midi": {
+      "key": "F#"
+    },
+    "running-bass-25-g-minor-midi": {
+      "key": "G"
+    },
+    "running-bass-26-b-minor-midi": {
+      "key": "B"
+    },
+    "running-bass-27-b-minor-midi": {
+      "key": "B"
+    },
+    "running-bass-28-a-sharp-minor-midi": {
+      "key": "A#"
+    },
+    "running-lead-01-e-phrygian-midi": {
+      "key": "E"
+    },
+    "running-lead-02-f-sharp-phrygian-midi": {
+      "key": "F#"
+    },
+    "running-lead-04-e-phrygian-midi": {
+      "key": "E"
+    },
+    "running-lead-05-d-sharp-phrygian-midi": {
+      "key": "D#"
+    },
+    "running-lead-07-a-sharp-phrygian-midi": {
+      "key": "A#"
+    },
+    "running-lead-08-g-phrygian-dominant-midi": {
+      "key": "G"
+    },
+    "running-lead-09-a-sharp-phrygian-midi": {
+      "key": "A#"
+    },
+    "running-lead-10-g-sharp-phrygian-midi": {
+      "key": "G#"
+    },
+    "running-lead-11-d-locrian-midi": {
+      "key": "D"
+    },
+    "running-lead-12-g-phrygian-midi": {
+      "key": "G"
+    },
+    "running-lead-13-a-sharp-locrian-midi": {
+      "key": "A#"
+    },
+    "running-lead-15-g-sharp-locrian-midi": {
+      "key": "G#"
+    },
+    "running-lead-16-b-locrian-midi": {
+      "key": "B"
+    },
+    "running-lead-17-a-sharp-locrian-midi": {
+      "key": "A#"
+    },
+    "running-lead-18-g-sharp-phrygian-midi": {
+      "key": "G#"
+    },
+    "running-lead-19-f-sharp-phrygian-midi": {
+      "key": "F#"
+    },
+    "running-lead-20-f-sharp-phrygian-dominant-midi": {
+      "key": "F#"
+    },
+    "running-lead-22-c-minor-midi": {
+      "key": "C"
+    },
+    "running-lead-24-f-sharp-minor-midi": {
+      "key": "F#"
+    },
+    "running-lead-25-g-minor-midi": {
+      "key": "G"
+    },
+    "running-lead-26-b-minor-midi": {
+      "key": "B"
+    },
+    "running-lead-27-b-minor-midi": {
+      "key": "B"
+    },
+    "running-lead-28-a-sharp-minor-midi": {
+      "key": "A#"
+    },
+    "arp-loop-01-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "arp-loop-02-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "arp-loop-03-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "arp-loop-04-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "arp-loop-05-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "arp-loop-06-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "arp-loop-07-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "arp-loop-08-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "arp-loop-09-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "arp-loop-10-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-01-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-02-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-03-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-04-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-05-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-06-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-07-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-08-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-09-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-10-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-11-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-12-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-13-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-14-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-15-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-16-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-17-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-18-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-19-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "lead-loop-20-150bpm-gm": {
+      "bpm": 150,
+      "key": "G",
+      "mode": "minor"
+    },
+    "melodicpdf1-synthonly-d-sharp-155": {
+      "key": "D#"
+    },
+    "dark-industrial-synth-midi-11-b-phrygian": {
+      "key": "B"
+    },
+    "dark-industrial-synth-midi-12-c-locrian-b6": {
+      "key": "C"
+    },
+    "dark-industrial-synth-midi-13-c-locrian": {
+      "key": "C"
+    },
+    "dark-industrial-synth-midi-14-f-phrygian": {
+      "key": "F"
+    },
+    "dark-industrial-synth-midi-15-f-sharp-locrian": {
+      "key": "F#"
+    },
+    "dark-industrial-synth-midi-16-c-locrian": {
+      "key": "C"
+    },
+    "dark-industrial-synth-midi-17-f-phrygian-b4": {
+      "key": "F"
+    },
+    "dark-industrial-synth-midi-18-f-sharp-phrygian-dominant": {
+      "key": "F#"
+    },
+    "dark-industrial-synth-midi-19-d-locrian-sharp-3": {
+      "key": "D"
+    },
+    "dark-industrial-synth-midi-2-g-locrian": {
+      "key": "G"
+    },
+    "dark-industrial-synth-midi-20-g-phrygian-dominant": {
+      "key": "G"
+    },
+    "dark-industrial-synth-midi-21-a-sharp-phrygian": {
+      "key": "A#"
+    },
+    "dark-industrial-synth-midi-22-c-harmonic-minor-b4": {
+      "key": "C"
+    },
+    "dark-industrial-synth-midi-23-g-phrygian-dominant": {
+      "key": "G"
+    },
+    "dark-industrial-synth-midi-24-f-sharp-double-harmonic-sharp-4": {
+      "key": "F#"
+    },
+    "dark-industrial-synth-midi-25-d-sharp-locrian-b6": {
+      "key": "D#"
+    },
+    "dark-industrial-synth-midi-26-g-locrian": {
+      "key": "G"
+    },
+    "dark-industrial-synth-midi-27-d-phrygian-dominant": {
+      "key": "D"
+    },
+    "dark-industrial-synth-midi-28-g-sharp-phrygian-dominant": {
+      "key": "G#"
+    },
+    "dark-industrial-synth-midi-29-c-sharp-locrian-sharp-6-(natural-6)": {
+      "key": "C#"
+    },
+    "dark-industrial-synth-midi-30-f-phrygian-dominant": {
+      "key": "F"
+    },
+    "dark-industrial-synth-midi-31-e-locrian": {
+      "key": "E"
+    },
+    "dark-industrial-synth-midi-32-c-sharp-locrian": {
+      "key": "C#"
+    },
+    "dark-industrial-synth-midi-33-f-sharp-phrygian-dominant": {
+      "key": "F#"
+    },
+    "dark-industrial-synth-midi-34-e-locrian-sharp-6-(natural-6)": {
+      "key": "E"
+    },
+    "dark-industrial-synth-midi-35-e-locrian": {
+      "key": "E"
+    },
+    "dark-industrial-synth-midi-36-d-phrygian-dominant": {
+      "key": "D"
+    },
+    "dark-industrial-synth-midi-37-g-phrygian-dominant": {
+      "key": "G"
+    },
+    "dark-industrial-synth-midi-38-d-phrygian": {
+      "key": "D"
+    },
+    "dark-industrial-synth-midi-39-g-phrygian-dominant": {
+      "key": "G"
+    },
+    "dark-industrial-synth-midi-4-c-locrian": {
+      "key": "C"
+    },
+    "dark-industrial-synth-midi-40-c-phrygian": {
+      "key": "C"
+    },
+    "dark-industrial-synth-midi-5-g-locrian": {
+      "key": "G"
+    },
+    "dark-industrial-synth-midi-7-f-locrian": {
+      "key": "F"
+    },
+    "dark-industrial-synth-midi-8-f-phrygian": {
+      "key": "F"
+    },
+    "dark-industrial-synth-midi-9-g-sharp-phrygian-dominant": {
+      "key": "G#"
+    },
+    "driving-&-running-bassline-midi-1-g-locrian": {
+      "key": "G"
+    },
+    "driving-&-running-bassline-midi-10-e-locrian-b3-b4": {
+      "key": "E"
+    },
+    "driving-&-running-bassline-midi-11-f-sharp-phrygian": {
+      "key": "F#"
+    },
+    "driving-&-running-bassline-midi-12-d-phrygian": {
+      "key": "D"
+    },
+    "driving-&-running-bassline-midi-13-e-phrygian-b4": {
+      "key": "E"
+    },
+    "driving-&-running-bassline-midi-14-f-sharp-phrygian": {
+      "key": "F#"
+    },
+    "driving-&-running-bassline-midi-15-e-locrian": {
+      "key": "E"
+    },
+    "driving-&-running-bassline-midi-16-f-phrygian": {
+      "key": "F"
+    },
+    "driving-&-running-bassline-midi-17-d-locrian": {
+      "key": "D"
+    },
+    "driving-&-running-bassline-midi-18-g-phrygian": {
+      "key": "G"
+    },
+    "driving-&-running-bassline-midi-19-e-phrygian": {
+      "key": "E"
+    },
+    "driving-&-running-bassline-midi-2-d-sharp-phrygian-b7": {
+      "key": "D#"
+    },
+    "driving-&-running-bassline-midi-20-g-sharp-phrygian": {
+      "key": "G#"
+    },
+    "driving-&-running-bassline-midi-3-a-sharp-phrygian": {
+      "key": "A#"
+    },
+    "driving-&-running-bassline-midi-4-g-sharp-locrian": {
+      "key": "G#"
+    },
+    "driving-&-running-bassline-midi-5-d-sharp-locrian": {
+      "key": "D#"
+    },
+    "driving-&-running-bassline-midi-6-e-sharp-locrian": {
+      "key": "E#"
+    },
+    "driving-&-running-bassline-midi-7-d-locrian": {
+      "key": "D"
+    },
+    "driving-&-running-bassline-midi-8-g-sharp-phrygian": {
+      "key": "G#"
+    },
+    "driving-&-running-bassline-midi-9-f-phrygian": {
+      "key": "F"
+    },
+    "reese-bassline-midi-10-c-sharp-phrygian": {
+      "key": "C#"
+    },
+    "reese-bassline-midi-11-g-phrygian-b4": {
+      "key": "G"
+    },
+    "reese-bassline-midi-12-d-sharp-locrian": {
+      "key": "D#"
+    },
+    "reese-bassline-midi-13-d-phrygian-dominant": {
+      "key": "D"
+    },
+    "reese-bassline-midi-14-d-phrygian": {
+      "key": "D"
+    },
+    "reese-bassline-midi-15-d-sharp-locrian": {
+      "key": "D#"
+    },
+    "reese-bassline-midi-16-d-phrygian": {
+      "key": "D"
+    },
+    "reese-bassline-midi-17-d-phrygian": {
+      "key": "D"
+    },
+    "reese-bassline-midi-18-a-sharp-phrygian": {
+      "key": "A#"
+    },
+    "reese-bassline-midi-19-a-sharp-locrian": {
+      "key": "A#"
+    },
+    "reese-bassline-midi-2-b-phrygian": {
+      "key": "B"
+    },
+    "reese-bassline-midi-20-a-sharp-double-harmonic-major": {
+      "key": "A#"
+    },
+    "reese-bassline-midi-3-f-lydian": {
+      "key": "F"
+    },
+    "reese-bassline-midi-5-c-phrygian": {
+      "key": "C"
+    },
+    "reese-bassline-midi-6-f-minor": {
+      "key": "F"
+    },
+    "reese-bassline-midi-7-b-phrygian": {
+      "key": "B"
+    },
+    "reese-bassline-midi-9-g-phrygian": {
+      "key": "G"
+    },
+    "bonus-midi-01-gbmin": {
+      "key": "Gb",
+      "mode": "minor"
+    },
+    "bonus-midi-02-amin": {
+      "key": "A",
+      "mode": "minor"
+    },
+    "bonus-midi-03-gmin": {
+      "key": "G",
+      "mode": "minor"
+    },
+    "bonus-midi-04-cmin": {
+      "key": "C",
+      "mode": "minor"
+    },
+    "bonus-midi-05-abmin": {
+      "key": "Ab",
+      "mode": "minor"
+    },
+    "bonus-midi-06-dmin": {
+      "key": "D",
+      "mode": "minor"
+    },
+    "bonus-midi-07-cmin": {
+      "key": "C",
+      "mode": "minor"
+    },
+    "bonus-midi-08-cmin": {
+      "key": "C",
+      "mode": "minor"
+    },
+    "bonus-midi-09-gmin": {
+      "key": "G",
+      "mode": "minor"
+    },
+    "bonus-midi-10-fmaj": {
+      "key": "F",
+      "mode": "major"
+    },
+    "bonus-midi-11-gmin": {
+      "key": "G",
+      "mode": "minor"
+    },
+    "bonus-midi-12-gmin": {
+      "key": "G",
+      "mode": "minor"
+    },
+    "bonus-midi-13-cmaj": {
+      "key": "C",
+      "mode": "major"
+    },
+    "bonus-midi-14-cmaj": {
+      "key": "C",
+      "mode": "major"
+    },
+    "bonus-midi-15-cmaj": {
+      "key": "C",
+      "mode": "major"
+    },
+    "bonus-midi-16-fmin": {
+      "key": "F",
+      "mode": "minor"
+    },
+    "bonus-midi-17-bbmaj": {
+      "key": "Bb",
+      "mode": "major"
+    },
+    "bonus-midi-18-fmaj": {
+      "key": "F",
+      "mode": "major"
+    },
+    "bonus-midi-19-fmaj": {
+      "key": "F",
+      "mode": "major"
+    },
+    "bonus-midi-20-cmaj": {
+      "key": "C",
+      "mode": "major"
+    },
+    "bonus-midi-21-dmin": {
+      "key": "D",
+      "mode": "minor"
+    },
+    "bonus-midi-22-amin": {
+      "key": "A",
+      "mode": "minor"
+    },
+    "bonus-midi-23-gbmin": {
+      "key": "Gb",
+      "mode": "minor"
+    },
+    "bonus-midi-24-amin": {
+      "key": "A",
+      "mode": "minor"
+    },
+    "bonus-midi-25-amin": {
+      "key": "A",
+      "mode": "minor"
+    },
+    "bonus-midi-26-dmin": {
+      "key": "D",
+      "mode": "minor"
+    },
+    "bonus-midi-27-ebmin": {
+      "key": "Eb",
+      "mode": "minor"
+    },
+    "bonus-midi-28-emaj": {
+      "key": "E",
+      "mode": "major"
+    },
+    "bonus-midi-29-abmin": {
+      "key": "Ab",
+      "mode": "minor"
+    },
+    "bonus-midi-30-emin": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "synth-loop-01-155bpm-c": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "synth-loop-02-155bpm-c": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "synth-loop-03-155bpm-c": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "synth-loop-04-155bpm-c": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "synth-loop-05-155bpm-c": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "synth-loop-06-155bpm-c": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "synth-loop-07-155bpm-c": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "synth-loop-08-155bpm-c": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "synth-loop-09-155bpm-c": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "synth-loop-10-155bpm-c": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "synth-loop-11-155bpm-c-sharp": {
+      "bpm": 155,
+      "key": "C#"
+    },
+    "synth-loop-12-155bpm-c-sharp": {
+      "bpm": 155,
+      "key": "C#"
+    },
+    "synth-loop-13-155bpm-c-sharp": {
+      "bpm": 155,
+      "key": "C#"
+    },
+    "synth-loop-14-155bpm-c-sharp": {
+      "bpm": 155,
+      "key": "C#"
+    },
+    "synth-loop-15-155bpm-c-sharp": {
+      "bpm": 155,
+      "key": "C#"
+    },
+    "synth-loop-16-155bpm-c-sharp": {
+      "bpm": 155,
+      "key": "C#"
+    },
+    "synth-loop-17-155bpm-c-sharp": {
+      "bpm": 155,
+      "key": "C#"
+    },
+    "synth-loop-18-155bpm-c-sharp": {
+      "bpm": 155,
+      "key": "C#"
+    },
+    "synth-loop-19-155bpm-c-sharp": {
+      "bpm": 155,
+      "key": "C#"
+    },
+    "synth-loop-20-155bpm-d": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "synth-loop-21-155bpm-d": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "synth-loop-22-155bpm-d": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "synth-loop-23-155bpm-d": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "synth-loop-24-155bpm-d": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "synth-loop-25-155bpm-d": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "synth-loop-26-155bpm-d": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "synth-loop-27-155bpm-d": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "synth-loop-28-155bpm-d": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "synth-loop-29-155bpm-d": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "synth-loop-30-155bpm-d": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "synth-loop-31-155bpm-d-sharp": {
+      "bpm": 155,
+      "key": "D#"
+    },
+    "synth-loop-32-155bpm-d-sharp": {
+      "bpm": 155,
+      "key": "D#"
+    },
+    "synth-loop-33-155bpm-d-sharp": {
+      "bpm": 155,
+      "key": "D#"
+    },
+    "synth-loop-34-155bpm-d-sharp": {
+      "bpm": 155,
+      "key": "D#"
+    },
+    "synth-loop-35-155bpm-d-sharp": {
+      "bpm": 155,
+      "key": "D#"
+    },
+    "synth-loop-36-155bpm-d-sharp": {
+      "bpm": 155,
+      "key": "D#"
+    },
+    "synth-loop-37-155bpm-d-sharp": {
+      "bpm": 155,
+      "key": "D#"
+    },
+    "synth-loop-38-155bpm-d-sharp": {
+      "bpm": 155,
+      "key": "D#"
+    },
+    "synth-loop-39-155bpm-d-sharp": {
+      "bpm": 155,
+      "key": "D#"
+    },
+    "synth-loop-40-155bpm-d-sharp": {
+      "bpm": 155,
+      "key": "D#"
+    },
+    "synth-loop-41-155bpm-e": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "synth-loop-42-155bpm-e": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "synth-loop-43-155bpm-e": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "synth-loop-44-155bpm-e": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "synth-loop-45-155bpm-e": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "synth-loop-46-155bpm-e": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "synth-loop-47-155bpm-e": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "synth-loop-48-155bpm-e": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "synth-loop-49-155bpm-e": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "synth-loop-50-155bpm-e": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "synth-loop-51-155bpm-c": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "synth-loop-52-155bpm-c": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "synth-loop-53-155bpm-c": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "synth-loop-54-155bpm-c": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "kortex-acid-loop-001-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-acid-loop-002-fmin-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-acid-loop-003-d-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "D#",
+      "mode": "minor"
+    },
+    "kortex-acid-loop-004-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-acid-loop-005-amin-155bpm": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "kortex-acid-loop-006-amin-155bpm": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "kortex-acid-loop-007-f-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "F#",
+      "mode": "minor"
+    },
+    "kortex-acid-loop-008-a-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "A#",
+      "mode": "minor"
+    },
+    "kortex-acid-loop-009-f-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "F#",
+      "mode": "minor"
+    },
+    "kortex-acid-loop-010-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-acid-loop-011-emin-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-acid-loop-012-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-acid-loop-013-fmin-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-acid-loop-014-f-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "F#",
+      "mode": "minor"
+    },
+    "kortex-acid-loop-015-d-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "D#",
+      "mode": "minor"
+    },
+    "kortex-acid-loop-016-emin-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-acid-loop-017-fmin-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-acid-loop-018-f-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "F#",
+      "mode": "minor"
+    },
+    "kortex-acid-loop-019-f-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "F#",
+      "mode": "minor"
+    },
+    "kortex-acid-loop-020-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-drop-001-screech-1-c-155bpm": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "kortex-drop-001-screech-2-c-155bpm": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "kortex-drop-001-screech-3-c-155bpm": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "kortex-drop-002-arp-emin-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-drop-002-lead-1-emin-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-drop-002-reese-bass-emin-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-drop-003-screech-1-d-155bpm": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "kortex-drop-003-screech-2-d-155bpm": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "kortex-drop-003-screech-3-d-155bpm": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "kortex-drop-003-screech-4-d-155bpm": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "kortex-drop-004-screech-1-c-sharp-155bpm": {
+      "bpm": 155,
+      "key": "C#"
+    },
+    "kortex-drop-004-screech-2-c-sharp-155bpm": {
+      "bpm": 155,
+      "key": "C#"
+    },
+    "kortex-drop-004-screech-3-c-sharp-155bpm": {
+      "bpm": 155,
+      "key": "C#"
+    },
+    "kortex-drop-005-acid-lead-f-sharp-m-155bpm": {
+      "bpm": 155,
+      "key": "F#",
+      "mode": "minor"
+    },
+    "kortex-drop-005-screech-f-sharp-m-155bpm": {
+      "bpm": 155,
+      "key": "F#",
+      "mode": "minor"
+    },
+    "kortex-drop-005-stab-f-sharp-m-155bpm": {
+      "bpm": 155,
+      "key": "F#",
+      "mode": "minor"
+    },
+    "kortex-drop-006-screech-1-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-drop-006-screech-2-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-drop-006-screech-3-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-drop-007-arp-em-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-drop-007-lead-1-em-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-drop-007-lead-2-em-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-drop-007-reese-bass-em-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-drop-008-screech-1-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-008-screech-2-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-008-screech-3-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-009-screech-1-emin-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-drop-009-screech-2-emin-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-drop-009-stab-emin-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-drop-010-screech-1-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-010-screech-2-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-010-screech-3-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-011-screech-1-d-155bpm": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "kortex-drop-011-screech-2-d-155bpm": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "kortex-drop-011-screech-3-d-155bpm": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "kortex-drop-012-psy-bass-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-012-screech-1-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-012-screech-2-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-012-screech-3-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-013-psy-bass-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-drop-013-screech-1-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-drop-013-screech-2-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-drop-013-screech-3-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-drop-014-psy-bass-g-155bpm": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "kortex-drop-014-screech-1-g-155bpm": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "kortex-drop-014-screech-2-g-155bpm": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "kortex-drop-015-reverse-bass-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-015-screech-1-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-015-screech-2-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-016-psy-bass-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-drop-016-screech-1-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-drop-016-screech-2-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-drop-016-screech-3-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-drop-017-reverse-bass-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-drop-017-screech-1-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-drop-017-screech-2-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-drop-018-screech-1-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-018-screech-2-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-018-screech-3-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-019-screech-1-c-155bpm": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "kortex-drop-019-screech-2-c-155bpm": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "kortex-drop-019-screech-3-c-155bpm": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "kortex-drop-019-screech-4-c-155bpm": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "kortex-drop-020-screech-1-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-drop-020-screech-2-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-drop-020-screech-3-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-drop-021-screech-1-d-155bpm": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "kortex-drop-021-screech-1-d-155bpm-dry": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "kortex-drop-021-screech-2-d-155bpm": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "kortex-drop-022-screech-1-c-155bpm": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "kortex-drop-022-screech-2-c-155bpm": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "kortex-drop-022-screech-3-c-155bpm": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "kortex-drop-023-screech-1-a-sharp-155bpm": {
+      "bpm": 155,
+      "key": "A#"
+    },
+    "kortex-drop-023-screech-2-a-sharp-155bpm": {
+      "bpm": 155,
+      "key": "A#"
+    },
+    "kortex-drop-023-screech-3-a-sharp-155bpm": {
+      "bpm": 155,
+      "key": "A#"
+    },
+    "kortex-drop-024-screech-1-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-024-screech-2-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-024-stab-1-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-025-screech-1-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-drop-025-screech-2-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-drop-025-screech-3-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-drop-026-bass-1-b-155bpm": {
+      "bpm": 155,
+      "key": "B"
+    },
+    "kortex-drop-026-screech-1-b-155bpm": {
+      "bpm": 155,
+      "key": "B"
+    },
+    "kortex-drop-027-screech-1-f-sharp-155bpm": {
+      "bpm": 155,
+      "key": "F#"
+    },
+    "kortex-drop-027-screech-2-f-sharp-155bpm": {
+      "bpm": 155,
+      "key": "F#"
+    },
+    "kortex-drop-027-screech-3-f-sharp-155bpm": {
+      "bpm": 155,
+      "key": "F#"
+    },
+    "kortex-drop-028-lead-1-a-sharp-155bpm": {
+      "bpm": 155,
+      "key": "A#"
+    },
+    "kortex-drop-028-screech-1-a-sharp-155bpm": {
+      "bpm": 155,
+      "key": "A#"
+    },
+    "kortex-drop-028-screech-2-a-sharp-155bpm": {
+      "bpm": 155,
+      "key": "A#"
+    },
+    "kortex-drop-029-screech-1-a-155bpm": {
+      "bpm": 155
+    },
+    "kortex-drop-029-screech-2-a-155bpm": {
+      "bpm": 155
+    },
+    "kortex-drop-029-screech-3-a-155bpm": {
+      "bpm": 155
+    },
+    "kortex-drop-030-bass-1-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-drop-030-lead-1-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-drop-030-screech-1-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-drop-031-bass-1-d-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "D#",
+      "mode": "minor"
+    },
+    "kortex-drop-031-lead-1-d-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "D#",
+      "mode": "minor"
+    },
+    "kortex-drop-031-screech-1-d-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "D#",
+      "mode": "minor"
+    },
+    "kortex-drop-032-bass-1-b-155bpm": {
+      "bpm": 155,
+      "key": "B"
+    },
+    "kortex-drop-032-screech-1-b-155bpm": {
+      "bpm": 155,
+      "key": "B"
+    },
+    "kortex-drop-032-screech-2-b-155bpm": {
+      "bpm": 155,
+      "key": "B"
+    },
+    "kortex-drop-033-screech-1-g-155bpm": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "kortex-drop-033-screech-2-g-155bpm": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "kortex-drop-033-screech-3-g-155bpm": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "kortex-drop-034-acid-1-g-sharp-155bpm": {
+      "bpm": 155,
+      "key": "G#"
+    },
+    "kortex-drop-034-screech-1-g-sharp-155bpm": {
+      "bpm": 155,
+      "key": "G#"
+    },
+    "kortex-drop-034-stab-1-g-sharp-155bpm": {
+      "bpm": 155,
+      "key": "G#"
+    },
+    "kortex-drop-035-bass-1-amin-155bpm": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "kortex-drop-035-screech-1-amin-155bpm": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "kortex-drop-035-screech-2-amin-155bpm": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "kortex-drop-036-screech-1-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-036-screech-2-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-036-screech-3-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-drop-037-screech-1-g-155bpm": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "kortex-drop-037-screech-2-g-155bpm": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "kortex-drop-037-screech-3-g-155bpm": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "kortex-drop-038-screech-1-c-sharp-155bpm": {
+      "bpm": 155,
+      "key": "C#"
+    },
+    "kortex-drop-038-screech-2-c-sharp-155bpm": {
+      "bpm": 155,
+      "key": "C#"
+    },
+    "kortex-drop-038-screech-3-c-sharp-155bpm": {
+      "bpm": 155,
+      "key": "C#"
+    },
+    "kortex-drop-039-screech-1-g-sharp-155bpm": {
+      "bpm": 155,
+      "key": "G#"
+    },
+    "kortex-drop-039-screech-2-g-sharp-155bpm": {
+      "bpm": 155,
+      "key": "G#"
+    },
+    "kortex-drop-039-screech-3-g-sharp-155bpm": {
+      "bpm": 155,
+      "key": "G#"
+    },
+    "kortex-drop-040-screech-1-f-sharp-155bpm": {
+      "bpm": 155,
+      "key": "F#"
+    },
+    "kortex-drop-040-screech-2-f-sharp-155bpm": {
+      "bpm": 155,
+      "key": "F#"
+    },
+    "kortex-drop-040-screech-3-f-sharp-155bpm": {
+      "bpm": 155,
+      "key": "F#"
+    },
+    "kortex-lead-loop-001-c-sharp-m-155bpm": {
+      "bpm": 155,
+      "key": "C#",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-002-gm-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-003-dm-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-004-am-155bpm": {
+      "bpm": 155
+    },
+    "kortex-lead-loop-005-fm-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-006-dm-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-007-dm-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-008-dm-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-009-gm-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-010-gm-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-011-em-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-012-am-155bpm": {
+      "bpm": 155
+    },
+    "kortex-lead-loop-013-fm-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-014-em-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-015-fm-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-016-am-155bpm": {
+      "bpm": 155
+    },
+    "kortex-lead-loop-017-em-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-018-c-sharp-m-155bpm": {
+      "bpm": 155,
+      "key": "C#",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-019-fm-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-020-dm-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-021-amin-155bpm": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-022-a-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "A#",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-023-g-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "G#",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-024-fmin-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-025-c-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "C#",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-026-d-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "D#",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-027-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-028-cmin-155bpm": {
+      "bpm": 155,
+      "key": "C",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-029-fmin-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-030-cmaj-155bpm": {
+      "bpm": 155,
+      "key": "C",
+      "mode": "major"
+    },
+    "kortex-lead-loop-031-dmaj-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "major"
+    },
+    "kortex-lead-loop-032-d-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "D#",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-033-bmin-155bpm": {
+      "bpm": 155,
+      "key": "B",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-034-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-035-f-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "F#",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-036-emin-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-037-dmin-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-038-cmin-155bpm": {
+      "bpm": 155,
+      "key": "C",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-039-a-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "A#",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-040-f-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "F#",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-041-bmin-155bpm": {
+      "bpm": 155,
+      "key": "B",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-042-emin-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-lead-loop-043-amin-155bpm": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-001-amin-155bpm": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-002-dmin-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-003-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-004-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-005-dmin-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-006-fmin-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-007-g-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "G#",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-008-emin-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-009-amin-155bpm": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-010-c-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "C#",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-011-f-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "F#",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-012-g-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "G#",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-013-emin-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-014-d-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "D#",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-015-dmin-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-016-a-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "A#",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-017-amin-155bpm": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-018-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-019-bmin-155bpm": {
+      "bpm": 155,
+      "key": "B",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-020-cmin-155bpm": {
+      "bpm": 155,
+      "key": "C",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-021-amin-155bpm": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-021-g-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "G#",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-022-amin-155bpm": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-023-emin-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-024-g-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "G#",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-025-a-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "A#",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-026-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-027-dmin-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-028-cmin-155bpm": {
+      "bpm": 155,
+      "key": "C",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-029-fmin-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-melody-loop-030-bmin-155bpm": {
+      "bpm": 155,
+      "key": "B",
+      "mode": "minor"
+    },
+    "kortex-pad-loop-001-amin-155bpm": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "kortex-pad-loop-002-a-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "A#",
+      "mode": "minor"
+    },
+    "kortex-pad-loop-003-d-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "D#",
+      "mode": "minor"
+    },
+    "kortex-pad-loop-004-bmin-155bpm": {
+      "bpm": 155,
+      "key": "B",
+      "mode": "minor"
+    },
+    "kortex-pad-loop-005-cmin-155bpm": {
+      "bpm": 155,
+      "key": "C",
+      "mode": "minor"
+    },
+    "kortex-pad-loop-006-dmin-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-pad-loop-007-fmin-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-pad-loop-008-f-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "F#",
+      "mode": "minor"
+    },
+    "kortex-pad-loop-009-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-pad-loop-010-g-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "G#",
+      "mode": "minor"
+    },
+    "kortex-pad-loop-011-emin-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-psy-bass-loop-001-g-sharp-155bpm": {
+      "bpm": 155,
+      "key": "G#"
+    },
+    "kortex-psy-bass-loop-002-f-sharp-155bpm": {
+      "bpm": 155,
+      "key": "F#"
+    },
+    "kortex-psy-bass-loop-003-g-155bpm": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "kortex-psy-bass-loop-004-g-sharp-155bpm": {
+      "bpm": 155,
+      "key": "G#"
+    },
+    "kortex-psy-bass-loop-005-d-sharp-155bpm": {
+      "bpm": 155,
+      "key": "D#"
+    },
+    "kortex-psy-bass-loop-006-g-155bpm": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "kortex-psy-bass-loop-007-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-psy-bass-loop-008-a-155bpm": {
+      "bpm": 155
+    },
+    "kortex-psy-bass-loop-009-g-155bpm": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "kortex-psy-bass-loop-010-d-155bpm": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "kortex-psy-bass-loop-011-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-psy-bass-loop-012-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-psy-bass-loop-013-g-sharp-155bpm": {
+      "bpm": 155,
+      "key": "G#"
+    },
+    "kortex-reese-bass-loop-001-em-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-002-f-sharp-m-155bpm": {
+      "bpm": 155,
+      "key": "F#",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-003-gm-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-004-gm-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-005-fm-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-006-em-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-007-f-sharp-m-155bpm": {
+      "bpm": 155,
+      "key": "F#",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-008-d-sharp-m-155bpm": {
+      "bpm": 155,
+      "key": "D#",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-009-em-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-010-d-sharp-m-155bpm": {
+      "bpm": 155,
+      "key": "D#",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-011-amin-155bpm": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-012-amin-155bpm": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-013-a-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "A#",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-014-bmin-155bpm": {
+      "bpm": 155,
+      "key": "B",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-015-cmin-155bpm": {
+      "bpm": 155,
+      "key": "C",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-016-cmin-155bpm": {
+      "bpm": 155,
+      "key": "C",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-017-c-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "C#",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-018-dmin-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-019-dmin-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-020-d-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "D#",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-021-d-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "D#",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-022-emin-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-023-emin-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-024-fmin-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-025-f-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "F#",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-026-f-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "F#",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-027-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-028-gmin-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-029-g-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "G#",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-030-g-sharp-min-155bpm": {
+      "bpm": 155,
+      "key": "G#",
+      "mode": "minor"
+    },
+    "kortex-reese-bass-loop-031-em-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-screech-loop-001-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-screech-loop-002-fm-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-screech-loop-003-d-155bpm": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "kortex-screech-loop-004-e-155bpm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "kortex-screech-loop-005-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-screech-loop-006-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-screech-loop-007-g-sharp-155bpm": {
+      "bpm": 155,
+      "key": "G#"
+    },
+    "kortex-screech-loop-008-dm-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-screech-loop-009-g-sharp-155bpm": {
+      "bpm": 155,
+      "key": "G#"
+    },
+    "kortex-screech-loop-010-g-sharp-155bpm": {
+      "bpm": 155,
+      "key": "G#"
+    },
+    "kortex-screech-loop-011-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-screech-loop-012-f-sharp-155bpm": {
+      "bpm": 155,
+      "key": "F#"
+    },
+    "kortex-screech-loop-013-g-sharp-155bpm": {
+      "bpm": 155,
+      "key": "G#"
+    },
+    "kortex-screech-loop-014-am-155bpm": {
+      "bpm": 155
+    },
+    "kortex-screech-loop-015-dm-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-screech-loop-016-dm-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-screech-loop-017-f-155bpm": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "kortex-screech-loop-018-d-155bpm": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "kortex-screech-loop-019-g-155bpm": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "kortex-screech-loop-020-d-155bpm": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "kortex-screech-loop-021-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-022-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-023-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-024-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-025-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-026-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-027-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-028-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-029-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-030-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-031-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-032-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-033-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-034-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-035-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-036-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-037-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-038-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-039-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-040-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-041-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-042-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-043-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-044-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-045-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-046-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-screech-loop-047-x-160bpm": {
+      "bpm": 160
+    },
+    "kortex-stab-loop-001-am-155bpm": {
+      "bpm": 155
+    },
+    "kortex-stab-loop-002-em-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-stab-loop-003-fm-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-stab-loop-004-fm-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-stab-loop-005-em-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-stab-loop-006-fm-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-stab-loop-007-dm-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-stab-loop-008-gm-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-stab-loop-009-fm-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-stab-loop-010-fm-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "kortex-stab-loop-011-cm-155bpm": {
+      "bpm": 155,
+      "key": "C",
+      "mode": "minor"
+    },
+    "kortex-stab-loop-012-dm-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-stab-loop-013-g-sharp-m-155bpm": {
+      "bpm": 155,
+      "key": "G#",
+      "mode": "minor"
+    },
+    "kortex-stab-loop-014-gm-155bpm": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "kortex-stab-loop-015-em-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-stab-loop-016-f-sharp-m-155bpm": {
+      "bpm": 155,
+      "key": "F#",
+      "mode": "minor"
+    },
+    "kortex-stab-loop-017-dm-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-stab-loop-018-dm-155bpm": {
+      "bpm": 155,
+      "key": "D",
+      "mode": "minor"
+    },
+    "kortex-stab-loop-019-em-155bpm": {
+      "bpm": 155,
+      "key": "E",
+      "mode": "minor"
+    },
+    "kortex-stab-loop-020-fm-155bpm": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "snaremelodicfill-syntyonly-d-155": {
+      "key": "D"
+    },
+    "synthdropfill-synthyonly-a-sharp-155": {
+      "key": "A#"
+    },
+    "synthpredroprise-synthonly-b-155": {
+      "key": "B"
+    },
+    "c-01": {
+      "key": "C"
+    },
+    "c-02": {
+      "key": "C"
+    },
+    "c-03": {
+      "key": "C"
+    },
+    "c-04": {
+      "key": "C"
+    },
+    "c-05": {
+      "key": "C"
+    },
+    "c-06": {
+      "key": "C"
+    },
+    "c-07": {
+      "key": "C"
+    },
+    "c-08": {
+      "key": "C"
+    },
+    "c-09": {
+      "key": "C"
+    },
+    "c-10": {
+      "key": "C"
+    },
+    "c-11": {
+      "key": "C"
+    },
+    "c-12": {
+      "key": "C"
+    },
+    "arp-c-01": {
+      "key": "C"
+    },
+    "arp-c-02": {
+      "key": "C"
+    },
+    "arp-c-03": {
+      "key": "C"
+    },
+    "arp-c-04": {
+      "key": "C"
+    },
+    "arp-c-05": {
+      "key": "C"
+    },
+    "arp-c-06": {
+      "key": "C"
+    },
+    "arp-c-07": {
+      "key": "C"
+    },
+    "arp-c-08": {
+      "key": "C"
+    },
+    "arp-c-09": {
+      "key": "C"
+    },
+    "arp-c-10": {
+      "key": "C"
+    },
+    "arp-c-11": {
+      "key": "C"
+    },
+    "arp-c-12": {
+      "key": "C"
+    },
+    "chord-c-01": {
+      "key": "C"
+    },
+    "chord-c-02": {
+      "key": "C"
+    },
+    "chord-c-03": {
+      "key": "C"
+    },
+    "chord-c-04": {
+      "key": "C"
+    },
+    "chord-c-05": {
+      "key": "C"
+    },
+    "chord-c-06": {
+      "key": "C"
+    },
+    "chord-c-07": {
+      "key": "C"
+    },
+    "chord-c-08": {
+      "key": "C"
+    },
+    "chord-c-09": {
+      "key": "C"
+    },
+    "chord-c-10": {
+      "key": "C"
+    },
+    "chord-c-11": {
+      "key": "C"
+    },
+    "chord-c-12": {
+      "key": "C"
+    },
+    "lead-c-01": {
+      "key": "C"
+    },
+    "lead-c-02": {
+      "key": "C"
+    },
+    "lead-c-03": {
+      "key": "C"
+    },
+    "lead-c-04": {
+      "key": "C"
+    },
+    "lead-c-05": {
+      "key": "C"
+    },
+    "lead-c-06": {
+      "key": "C"
+    },
+    "lead-c-07": {
+      "key": "C"
+    },
+    "lead-c-08": {
+      "key": "C"
+    },
+    "lead-c-09": {
+      "key": "C"
+    },
+    "lead-c-10": {
+      "key": "C"
+    },
+    "lead-c-11": {
+      "key": "C"
+    },
+    "lead-c-12": {
+      "key": "C"
+    },
+    "screech-c-01": {
+      "key": "C"
+    },
+    "screech-c-02": {
+      "key": "C"
+    },
+    "screech-c-03": {
+      "key": "C"
+    },
+    "screech-c-04": {
+      "key": "C"
+    },
+    "screech-c-05": {
+      "key": "C"
+    },
+    "screech-c-06": {
+      "key": "C"
+    },
+    "screech-c-07": {
+      "key": "C"
+    },
+    "screech-c-08": {
+      "key": "C"
+    },
+    "screech-c-09": {
+      "key": "C"
+    },
+    "screech-c-10": {
+      "key": "C"
+    },
+    "screech-c-11": {
+      "key": "C"
+    },
+    "screech-c-12": {
+      "key": "C"
+    },
+    "screech-midi-10-d-sharp": {
+      "key": "D#"
+    },
+    "screech-midi-11-d": {
+      "key": "D"
+    },
+    "screech-midi-12-g-sharp": {
+      "key": "G#"
+    },
+    "screech-midi-1-fminor": {
+      "key": "F",
+      "mode": "minor"
+    },
+    "screech-midi-3-g": {
+      "key": "G"
+    },
+    "screech-midi-5-d": {
+      "key": "D"
+    },
+    "screech-midi-6-f-sharp": {
+      "key": "F#"
+    },
+    "screech-midi-7-e": {
+      "key": "E"
+    },
+    "synth-midi-10-fminor": {
+      "key": "F",
+      "mode": "minor"
+    },
+    "synth-midi-11-160bpm-e": {
+      "bpm": 160,
+      "key": "E"
+    },
+    "synth-midi-12-160bpm-d-sharp-phrygian": {
+      "bpm": 160
+    },
+    "synth-midi-13-160bpm-d-sharp-minor": {
+      "bpm": 160,
+      "key": "D#",
+      "mode": "minor"
+    },
+    "synth-midi-2-d-sharp": {
+      "key": "D#"
+    },
+    "synth-midi-4-f-sharp-minor": {
+      "key": "F#",
+      "mode": "minor"
+    },
+    "synth-midi-5-e": {
+      "key": "E"
+    },
+    "synth-midi-7-aminor": {
+      "key": "A",
+      "mode": "minor"
+    },
+    "synth-midi-8-a-sharp-minor": {
+      "key": "A#",
+      "mode": "minor"
+    },
+    "synth-midi-9-e": {
+      "key": "E"
+    },
+    "screech-midi-10-155bpm-d-sharp": {
+      "bpm": 155,
+      "key": "D#"
+    },
+    "screech-midi-11-155bpm-d": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "screech-midi-12-155bpm-a-sharp": {
+      "bpm": 155,
+      "key": "A#"
+    },
+    "screech-midi-13-155bpm-f-sharp": {
+      "bpm": 155,
+      "key": "F#"
+    },
+    "screech-midi-14-155bpm-e": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "screech-midi-15-155bpm-c-sharp": {
+      "bpm": 155,
+      "key": "C#"
+    },
+    "screech-midi-16-155bpm-f-sharp": {
+      "bpm": 155,
+      "key": "F#"
+    },
+    "screech-midi-17-155bpm-a-sharp": {
+      "bpm": 155,
+      "key": "A#"
+    },
+    "screech-midi-18-155bpm-f-sharp-major": {
+      "bpm": 155
+    },
+    "screech-midi-19-155bpm-g": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "screech-midi-1-155bpm-f": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "screech-midi-20-155bpm-a": {
+      "bpm": 155
+    },
+    "screech-midi-21-155bpm-e": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "screech-midi-22-155bpm-gphrygian": {
+      "bpm": 155
+    },
+    "screech-midi-23-155bpm-d-sharp-minor": {
+      "bpm": 155,
+      "key": "D#",
+      "mode": "minor"
+    },
+    "screech-midi-24-155bpm-f-sharp": {
+      "bpm": 155,
+      "key": "F#"
+    },
+    "screech-midi-25-155bpm-cminor": {
+      "bpm": 155,
+      "key": "C",
+      "mode": "minor"
+    },
+    "screech-midi-26-155bpm-c": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "screech-midi-27-155bpm-a": {
+      "bpm": 155
+    },
+    "screech-midi-28-155bpm-a-sharp": {
+      "bpm": 155,
+      "key": "A#"
+    },
+    "screech-midi-29-155bpm-b": {
+      "bpm": 155,
+      "key": "B"
+    },
+    "screech-midi-2-155bpm-c-sharp": {
+      "bpm": 155,
+      "key": "C#"
+    },
+    "screech-midi-30-155bpm-d": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "screech-midi-31-155bpm-fminor": {
+      "bpm": 155,
+      "key": "F",
+      "mode": "minor"
+    },
+    "screech-midi-32-155bpm-e": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "screech-midi-33-155bpm-c": {
+      "bpm": 155,
+      "key": "C"
+    },
+    "screech-midi-34-155bpm-gphrygian": {
+      "bpm": 155
+    },
+    "screech-midi-35-155bpm-a-sharp": {
+      "bpm": 155,
+      "key": "A#"
+    },
+    "screech-midi-36-155bpm-d": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "screech-midi-37-155bpm-g": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "screech-midi-38-155bpm-a": {
+      "bpm": 155
+    },
+    "screech-midi-39-155bpm-a-sharp": {
+      "bpm": 155,
+      "key": "A#"
+    },
+    "screech-midi-3-155bpm-g-sharp-major": {
+      "bpm": 155
+    },
+    "screech-midi-40-155bpm-g": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "screech-midi-41-155bpm-g-sharp": {
+      "bpm": 155,
+      "key": "G#"
+    },
+    "screech-midi-42-155bpm-b": {
+      "bpm": 155,
+      "key": "B"
+    },
+    "screech-midi-43-155bpm-d-sharp": {
+      "bpm": 155,
+      "key": "D#"
+    },
+    "screech-midi-44-155bpm-d": {
+      "bpm": 155,
+      "key": "D"
+    },
+    "screech-midi-45-155bpm-a-sharp": {
+      "bpm": 155,
+      "key": "A#"
+    },
+    "screech-midi-46-155bpm-e": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "screech-midi-47-155bpm-e-dry": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "screech-midi-48-155bpm-g-sharp": {
+      "bpm": 155,
+      "key": "G#"
+    },
+    "screech-midi-49-155bpm-f": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "screech-midi-4-155bpm-e": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "screech-midi-50-155bpm-g-sharp": {
+      "bpm": 155,
+      "key": "G#"
+    },
+    "screech-midi-5-155bpm-f-dry": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "screech-midi-6-155bpm-a": {
+      "bpm": 155
+    },
+    "screech-midi-7-155bpm-f-sharp-major": {
+      "bpm": 155
+    },
+    "screech-midi-8-155bpm-g": {
+      "bpm": 155,
+      "key": "G"
+    },
+    "screech-midi-9-155bpm-cphrygian": {
+      "bpm": 155
+    },
+    "synthlead-midi-10-155bpm-aphrygian-throathoover": {
+      "bpm": 155
+    },
+    "synthlead-midi-11-155bpm-e-alarm": {
+      "bpm": 155,
+      "key": "E"
+    },
+    "synthlead-midi-12-155bpm-d-sharp-phrygian-mangler": {
+      "bpm": 155
+    },
+    "synthlead-midi-13-155bpm-ephrygian-night": {
+      "bpm": 155
+    },
+    "synthlead-midi-14-155bpm-g-sharp-phrygian-ravepluck": {
+      "bpm": 155
+    },
+    "synthlead-midi-15-155bpm-bphrygian-pyramid": {
+      "bpm": 155
+    },
+    "synthlead-midi-16-155bpm-f-fukced": {
+      "bpm": 155,
+      "key": "F"
+    },
+    "synthlead-midi-17-155bpm-dphrygian-screeched": {
+      "bpm": 155
+    },
+    "synthlead-midi-18-155bpm-aminor-evolution": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "synthlead-midi-19-155bpm-a-sharp-phrygian-madfm": {
+      "bpm": 155
+    },
+    "synthlead-midi-1-155bpm-aminor-acidpill": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "synthlead-midi-20-155bpm-d-sharp-phrygian-killstreak": {
+      "bpm": 155
+    },
+    "synthlead-midi-21-155bpm-bphrygian-ravystabby": {
+      "bpm": 155
+    },
+    "synthlead-midi-23-155bpm-ephrygian-heist": {
+      "bpm": 155
+    },
+    "synthlead-midi-24-155bpm-fphrygian-butcher": {
+      "bpm": 155
+    },
+    "synthlead-midi-25-155bpm-aminor-reesin": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "synthlead-midi-2-155bpm-fphrygian-cyborg": {
+      "bpm": 155
+    },
+    "synthlead-midi-3-155bpm-d-sharp-major-dancefloor": {
+      "bpm": 155
+    },
+    "synthlead-midi-4-155bpm-aminor-dark": {
+      "bpm": 155,
+      "key": "A",
+      "mode": "minor"
+    },
+    "synthlead-midi-5-155bpm-fmajor-flashbang": {
+      "bpm": 155
+    },
+    "synthlead-midi-6-155bpm-dphrygiandominant-getem": {
+      "bpm": 155
+    },
+    "synthlead-midi-7-155bpm-d-sharp-phrygian-eternalum": {
+      "bpm": 155
+    },
+    "synthlead-midi-9-155bpm-gminor-kill": {
+      "bpm": 155,
+      "key": "G",
+      "mode": "minor"
+    },
+    "synthmelody-midi-10-f": {
+      "key": "F"
+    },
+    "synthmelody-midi-11-f-sharp-minor": {
+      "key": "F#",
+      "mode": "minor"
+    },
+    "synthmelody-midi-12-f-sharp": {
+      "key": "F#"
+    },
+    "synthmelody-midi-14-g": {
+      "key": "G"
+    },
+    "synthmelody-midi-15-e": {
+      "key": "E"
+    },
+    "synthmelody-midi-16-c-sharp": {
+      "key": "C#"
+    },
+    "synthmelody-midi-17-b": {
+      "key": "B"
+    },
+    "synthmelody-midi-18-e": {
+      "key": "E"
+    },
+    "synthmelody-midi-19-g-sharp": {
+      "key": "G#"
+    },
+    "synthmelody-midi-1-f-sharp-minor": {
+      "key": "F#",
+      "mode": "minor"
+    },
+    "synthmelody-midi-20-f-sharp": {
+      "key": "F#"
+    },
+    "synthmelody-midi-21-d": {
+      "key": "D"
+    },
+    "synthmelody-midi-22-e": {
+      "key": "E"
+    },
+    "synthmelody-midi-23-a-sharp": {
+      "key": "A#"
+    },
+    "synthmelody-midi-24-c": {
+      "key": "C"
+    },
+    "synthmelody-midi-25-d": {
+      "key": "D"
+    },
+    "synthmelody-midi-2-dminor": {
+      "key": "D",
+      "mode": "minor"
+    },
+    "synthmelody-midi-3-gminor": {
+      "key": "G",
+      "mode": "minor"
+    },
+    "synthmelody-midi-4-d-sharp-minor": {
+      "key": "D#",
+      "mode": "minor"
+    },
+    "synthmelody-midi-5-g-sharp": {
+      "key": "G#"
+    },
+    "synthmelody-midi-6-e": {
+      "key": "E"
+    },
+    "synthmelody-midi-7-d-sharp-minor": {
+      "key": "D#",
+      "mode": "minor"
+    },
+    "synthmelody-midi-8-c": {
+      "key": "C"
+    },
+    "synthmelody-midi-9-c": {
+      "key": "C"
+    },
+    "150-c-sharp-m-pad-synth": {
+      "key": "C#",
+      "mode": "minor"
+    },
+    "150-d-lead-synth-1": {
+      "key": "D"
+    },
+    "150-d-lead-synth-2": {
+      "key": "D"
+    },
+    "150-d-tech-syn-bass": {
+      "key": "D"
+    },
+    "150-e-acid-synth": {
+      "key": "E"
+    },
+    "150-e-tech-syn-bass": {
+      "key": "E"
+    },
+    "150-em-lead-synth-1": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "150-em-lead-synth-2": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "150-fm-soft-synth": {
+      "key": "F",
+      "mode": "minor"
+    },
+    "150-g-sharp-tech-syn-bass": {
+      "key": "G#"
+    },
+    "150-g-tech-syn-bass-1": {
+      "key": "G"
+    },
+    "150-g-tech-syn-bass-2": {
+      "key": "G"
+    },
+    "150-gm-lead-synth": {
+      "key": "G",
+      "mode": "minor"
+    },
+    "155-c-sharp-tech-syn-bass": {
+      "key": "C#"
+    },
+    "155-d-sharp-tech-syn-bass": {
+      "key": "D#"
+    },
+    "155-d-tech-syn-bass": {
+      "key": "D"
+    },
+    "155-dm-lead-synth-1": {
+      "key": "D",
+      "mode": "minor"
+    },
+    "155-dm-lead-synth-2": {
+      "key": "D",
+      "mode": "minor"
+    },
+    "155-dm-soft-synth": {
+      "key": "D",
+      "mode": "minor"
+    },
+    "155-e-lead-synth": {
+      "key": "E"
+    },
+    "155-e-tech-syn-bass-1": {
+      "key": "E"
+    },
+    "155-e-tech-syn-bass-3": {
+      "key": "E"
+    },
+    "155-em-acid-synth": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "155-em-lead-synth-1": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "155-em-lead-synth-2": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "155-em-lead-synth-4": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "155-em-wobbly-synth": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "155-f-sharp-tech-syn-bass": {
+      "key": "F#"
+    },
+    "155-f-lead-synth-1": {
+      "key": "F"
+    },
+    "155-f-lead-synth-2": {
+      "key": "F"
+    },
+    "155-f-tech-syn-bass-1": {
+      "key": "F"
+    },
+    "155-f-tech-syn-bass-2": {
+      "key": "F"
+    },
+    "155-fm-dark-synth": {
+      "key": "F",
+      "mode": "minor"
+    },
+    "155-fm-drone-synth": {
+      "key": "F",
+      "mode": "minor"
+    },
+    "155-fm-lead-synth-1": {
+      "key": "F",
+      "mode": "minor"
+    },
+    "155-fm-lead-synth-2": {
+      "key": "F",
+      "mode": "minor"
+    },
+    "155-fm-lead-synth-3": {
+      "key": "F",
+      "mode": "minor"
+    },
+    "155-g-sharp-m-lead-synth": {
+      "key": "G#",
+      "mode": "minor"
+    },
+    "155-g-lead-synth-1": {
+      "key": "G"
+    },
+    "155-g-lead-synth-2": {
+      "key": "G"
+    },
+    "155-g-tech-syn-bass-1": {
+      "key": "G"
+    },
+    "155-gm-acid-synth": {
+      "key": "G",
+      "mode": "minor"
+    },
+    "155-gm-lead-synth-1": {
+      "key": "G",
+      "mode": "minor"
+    },
+    "155-gm-lead-synth-3": {
+      "key": "G",
+      "mode": "minor"
+    },
+    "155-gm-lead-synth-4": {
+      "key": "G",
+      "mode": "minor"
+    },
+    "155-gm-lead-synth-5": {
+      "key": "G",
+      "mode": "minor"
+    },
+    "155-gm-pad-synth": {
+      "key": "G",
+      "mode": "minor"
+    },
+    "155-gm-stab-synth": {
+      "key": "G",
+      "mode": "minor"
+    },
+    "160-c-sharp-lead-synth-1": {
+      "key": "C#"
+    },
+    "160-c-sharp-lead-synth-2": {
+      "key": "C#"
+    },
+    "160-d-sharp-tech-syn-bass": {
+      "key": "D#"
+    },
+    "160-d-tech-syn-bass": {
+      "key": "D"
+    },
+    "160-dm-lead-synth": {
+      "key": "D",
+      "mode": "minor"
+    },
+    "160-dm-soft-synth": {
+      "key": "D",
+      "mode": "minor"
+    },
+    "160-e-tech-syn-bass": {
+      "key": "E"
+    },
+    "160-em-pad-synth": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "160-f-tech-syn-bass": {
+      "key": "F"
+    },
+    "160-g-lead-synth": {
+      "key": "G"
+    },
+    "160-g-tech-syn-bass": {
+      "key": "G"
+    },
+    "synth-01-g-150-stp-kis": {
+      "key": "G"
+    },
+    "synth-02-cm-148-stp-kis": {
+      "key": "C",
+      "mode": "minor"
+    },
+    "synth-03-c-148-stp-kis": {
+      "key": "C"
+    },
+    "synth-bass-01-g-150-stp-kis": {
+      "key": "G"
+    },
+    "synth-bass-02-f-sharp-152-stp-kis": {
+      "key": "F#"
+    },
+    "synth-bass-03-f-sharp-152-stp-kis": {
+      "key": "F#"
+    },
+    "synth-bass-04-c-148-stp-kis": {
+      "key": "C"
+    },
+    "synth-bass-05-e-155-stp-kis": {
+      "key": "E"
+    },
+    "synth-bass-06-e-155-stp-kis": {
+      "key": "E"
+    },
+    "synth-bass-07-g-150-stp-kis": {
+      "key": "G"
+    },
+    "synth-bass-08-f-sharp-152-stp-kis": {
+      "key": "F#"
+    },
+    "synth-bass-09-c-148-stp-kis": {
+      "key": "C"
+    },
+    "synth-lead-01-gm-150-stp-kis": {
+      "key": "G",
+      "mode": "minor"
+    },
+    "synth-lead-02-f-sharp-152-stp-kis": {
+      "key": "F#"
+    },
+    "synth-lead-03-f-sharp-152-stp-kis": {
+      "key": "F#"
+    },
+    "synth-lead-04-f-sharp-m-152-stp-kis": {
+      "key": "F#",
+      "mode": "minor"
+    },
+    "synth-lead-05-f-sharp-152-stp-kis": {
+      "key": "F#"
+    },
+    "synth-lead-06-e-155-stp-kis": {
+      "key": "E"
+    },
+    "synth-lead-07-e-155-stp-kis": {
+      "key": "E"
+    },
+    "synth-lead-08-e-155-stp-kis": {
+      "key": "E"
+    },
+    "synth-lead-09-em-155-stp-kis": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "synth-lead-10-em-155-stp-kis": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "synth-lead-11-f-sharp-152-stp-kis": {
+      "key": "F#"
+    },
+    "synth-lead-12-em-155-stp-kis": {
+      "key": "E",
+      "mode": "minor"
+    },
+    "synth-lead-13-cm-148-stp-kis": {
+      "key": "C",
+      "mode": "minor"
+    },
+    "synth-lead-16-cm-148-stp-kis": {
+      "key": "C",
+      "mode": "minor"
+    },
+    "synth-lead-17-gm-150-stp-kis": {
+      "key": "G",
+      "mode": "minor"
+    },
+    "synth-lead-18-f-sharp-m-152-stp-kis": {
+      "key": "F#",
+      "mode": "minor"
+    },
+    "synth-pluck-01-e-155-stp-kis": {
+      "key": "E"
+    },
+    "synth-pluck-02-cm-148-stp-kis": {
+      "key": "C",
+      "mode": "minor"
+    }
+  },
+  "name": "synth-loops-midi",
+  "source": "author's Hard Techno sample library (Google Drive)",
+  "title": "Synth loops as MIDI — 160 BPM"
+}
