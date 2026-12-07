@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-07T02:11:42+00:00",
+  "generated": "2026-12-07T02:45:29+00:00",
   "repo": "esaaraujo-lab/reborn-338-samples",
   "index_url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/index.json",
   "how_to_add": "Drop files in samples/<style>/<type>/, run python3 scripts/build_index.py, commit. The app reads index.json at runtime — no app deploy needed.",
@@ -106,6 +106,324 @@
             "size_bytes": 25670,
             "kind": "audio",
             "duration_s": 0.1,
+            "lane": "SD"
+          }
+        ]
+      }
+    },
+    "acid": {
+      "one-shots": {
+        "count": 11,
+        "files": [
+          {
+            "file": "BD.wav",
+            "path": "samples/acid/one-shots/BD.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/acid/one-shots/BD.wav",
+            "size_bytes": 64196,
+            "kind": "audio",
+            "duration_s": 0.24,
+            "lane": "BD"
+          },
+          {
+            "file": "CC.wav",
+            "path": "samples/acid/one-shots/CC.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/acid/one-shots/CC.wav",
+            "size_bytes": 292952,
+            "kind": "audio",
+            "duration_s": 1.11,
+            "lane": "CC"
+          },
+          {
+            "file": "CH.wav",
+            "path": "samples/acid/one-shots/CH.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/acid/one-shots/CH.wav",
+            "size_bytes": 27188,
+            "kind": "audio",
+            "duration_s": 0.1,
+            "lane": "CH"
+          },
+          {
+            "file": "CP.wav",
+            "path": "samples/acid/one-shots/CP.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/acid/one-shots/CP.wav",
+            "size_bytes": 53732,
+            "kind": "audio",
+            "duration_s": 0.2,
+            "lane": "CP"
+          },
+          {
+            "file": "HT.wav",
+            "path": "samples/acid/one-shots/HT.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/acid/one-shots/HT.wav",
+            "size_bytes": 217730,
+            "kind": "audio",
+            "duration_s": 0.56,
+            "lane": "HT"
+          },
+          {
+            "file": "LT.wav",
+            "path": "samples/acid/one-shots/LT.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/acid/one-shots/LT.wav",
+            "size_bytes": 674762,
+            "kind": "audio",
+            "duration_s": 2.29,
+            "lane": "LT"
+          },
+          {
+            "file": "MT.wav",
+            "path": "samples/acid/one-shots/MT.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/acid/one-shots/MT.wav",
+            "size_bytes": 382622,
+            "kind": "audio",
+            "duration_s": 1.18,
+            "lane": "MT"
+          },
+          {
+            "file": "OH.wav",
+            "path": "samples/acid/one-shots/OH.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/acid/one-shots/OH.wav",
+            "size_bytes": 53474,
+            "kind": "audio",
+            "duration_s": 0.2,
+            "lane": "OH"
+          },
+          {
+            "file": "RC.wav",
+            "path": "samples/acid/one-shots/RC.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/acid/one-shots/RC.wav",
+            "size_bytes": 76592,
+            "kind": "audio",
+            "duration_s": 0.29,
+            "lane": "RC"
+          },
+          {
+            "file": "RS.wav",
+            "path": "samples/acid/one-shots/RS.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/acid/one-shots/RS.wav",
+            "size_bytes": 78752,
+            "kind": "audio",
+            "duration_s": 0.28,
+            "lane": "RS"
+          },
+          {
+            "file": "SD.wav",
+            "path": "samples/acid/one-shots/SD.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/acid/one-shots/SD.wav",
+            "size_bytes": 50162,
+            "kind": "audio",
+            "duration_s": 0.19,
+            "lane": "SD"
+          }
+        ]
+      }
+    },
+    "drum-and-bass": {
+      "one-shots": {
+        "count": 11,
+        "files": [
+          {
+            "file": "BD.wav",
+            "path": "samples/drum-and-bass/one-shots/BD.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/drum-and-bass/one-shots/BD.wav",
+            "size_bytes": 106718,
+            "kind": "audio",
+            "duration_s": 0.4,
+            "lane": "BD"
+          },
+          {
+            "file": "CC.wav",
+            "path": "samples/drum-and-bass/one-shots/CC.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/drum-and-bass/one-shots/CC.wav",
+            "size_bytes": 345530,
+            "kind": "audio",
+            "duration_s": 1.31,
+            "lane": "CC"
+          },
+          {
+            "file": "CH.wav",
+            "path": "samples/drum-and-bass/one-shots/CH.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/drum-and-bass/one-shots/CH.wav",
+            "size_bytes": 28008,
+            "kind": "audio",
+            "duration_s": 0.1,
+            "lane": "CH"
+          },
+          {
+            "file": "CP.wav",
+            "path": "samples/drum-and-bass/one-shots/CP.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/drum-and-bass/one-shots/CP.wav",
+            "size_bytes": 52996,
+            "kind": "audio",
+            "duration_s": 0.2,
+            "lane": "CP"
+          },
+          {
+            "file": "HT.wav",
+            "path": "samples/drum-and-bass/one-shots/HT.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/drum-and-bass/one-shots/HT.wav",
+            "size_bytes": 45524,
+            "kind": "audio",
+            "duration_s": 0.17,
+            "lane": "HT"
+          },
+          {
+            "file": "LT.wav",
+            "path": "samples/drum-and-bass/one-shots/LT.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/drum-and-bass/one-shots/LT.wav",
+            "size_bytes": 356768,
+            "kind": "audio",
+            "duration_s": 1.35,
+            "lane": "LT"
+          },
+          {
+            "file": "MT.wav",
+            "path": "samples/drum-and-bass/one-shots/MT.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/drum-and-bass/one-shots/MT.wav",
+            "size_bytes": 119924,
+            "kind": "audio",
+            "duration_s": 0.45,
+            "lane": "MT"
+          },
+          {
+            "file": "OH.wav",
+            "path": "samples/drum-and-bass/one-shots/OH.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/drum-and-bass/one-shots/OH.wav",
+            "size_bytes": 60662,
+            "kind": "audio",
+            "duration_s": 0.23,
+            "lane": "OH"
+          },
+          {
+            "file": "RC.wav",
+            "path": "samples/drum-and-bass/one-shots/RC.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/drum-and-bass/one-shots/RC.wav",
+            "size_bytes": 89708,
+            "kind": "audio",
+            "duration_s": 0.34,
+            "lane": "RC"
+          },
+          {
+            "file": "RS.wav",
+            "path": "samples/drum-and-bass/one-shots/RS.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/drum-and-bass/one-shots/RS.wav",
+            "size_bytes": 34238,
+            "kind": "audio",
+            "duration_s": 0.13,
+            "lane": "RS"
+          },
+          {
+            "file": "SD.wav",
+            "path": "samples/drum-and-bass/one-shots/SD.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/drum-and-bass/one-shots/SD.wav",
+            "size_bytes": 45152,
+            "kind": "audio",
+            "duration_s": 0.17,
+            "lane": "SD"
+          }
+        ]
+      }
+    },
+    "electro": {
+      "one-shots": {
+        "count": 11,
+        "files": [
+          {
+            "file": "BD.wav",
+            "path": "samples/electro/one-shots/BD.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/electro/one-shots/BD.wav",
+            "size_bytes": 105920,
+            "kind": "audio",
+            "duration_s": 0.4,
+            "lane": "BD"
+          },
+          {
+            "file": "CC.wav",
+            "path": "samples/electro/one-shots/CC.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/electro/one-shots/CC.wav",
+            "size_bytes": 423436,
+            "kind": "audio",
+            "duration_s": 1.6,
+            "lane": "CC"
+          },
+          {
+            "file": "CH.wav",
+            "path": "samples/electro/one-shots/CH.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/electro/one-shots/CH.wav",
+            "size_bytes": 26546,
+            "kind": "audio",
+            "duration_s": 0.1,
+            "lane": "CH"
+          },
+          {
+            "file": "CP.wav",
+            "path": "samples/electro/one-shots/CP.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/electro/one-shots/CP.wav",
+            "size_bytes": 126118,
+            "kind": "audio",
+            "duration_s": 0.48,
+            "lane": "CP"
+          },
+          {
+            "file": "HT.wav",
+            "path": "samples/electro/one-shots/HT.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/electro/one-shots/HT.wav",
+            "size_bytes": 235712,
+            "kind": "audio",
+            "duration_s": 0.63,
+            "lane": "HT"
+          },
+          {
+            "file": "LT.wav",
+            "path": "samples/electro/one-shots/LT.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/electro/one-shots/LT.wav",
+            "size_bytes": 567158,
+            "kind": "audio",
+            "duration_s": 1.88,
+            "lane": "LT"
+          },
+          {
+            "file": "MT.wav",
+            "path": "samples/electro/one-shots/MT.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/electro/one-shots/MT.wav",
+            "size_bytes": 247178,
+            "kind": "audio",
+            "duration_s": 0.67,
+            "lane": "MT"
+          },
+          {
+            "file": "OH.wav",
+            "path": "samples/electro/one-shots/OH.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/electro/one-shots/OH.wav",
+            "size_bytes": 148994,
+            "kind": "audio",
+            "duration_s": 0.56,
+            "lane": "OH"
+          },
+          {
+            "file": "RC.wav",
+            "path": "samples/electro/one-shots/RC.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/electro/one-shots/RC.wav",
+            "size_bytes": 264676,
+            "kind": "audio",
+            "duration_s": 1.0,
+            "lane": "RC"
+          },
+          {
+            "file": "RS.wav",
+            "path": "samples/electro/one-shots/RS.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/electro/one-shots/RS.wav",
+            "size_bytes": 15080,
+            "kind": "audio",
+            "duration_s": 0.06,
+            "lane": "RS"
+          },
+          {
+            "file": "SD.wav",
+            "path": "samples/electro/one-shots/SD.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/electro/one-shots/SD.wav",
+            "size_bytes": 105926,
+            "kind": "audio",
+            "duration_s": 0.4,
             "lane": "SD"
           }
         ]
@@ -14659,7 +14977,7 @@
         ]
       },
       "one-shots": {
-        "count": 2079,
+        "count": 2081,
         "files": [
           {
             "file": "(-triplet).wav",
@@ -18615,6 +18933,14 @@
             "size_bytes": 470444,
             "kind": "audio",
             "duration_s": 1.78
+          },
+          {
+            "file": "f9-808-rimshot.wav",
+            "path": "samples/hard-techno/one-shots/f9-808-rimshot.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/hard-techno/one-shots/f9-808-rimshot.wav",
+            "size_bytes": 78752,
+            "kind": "audio",
+            "duration_s": 0.28
           },
           {
             "file": "fantastic-snare.wav",
@@ -27009,6 +27335,14 @@
             "duration_s": 1.87
           },
           {
+            "file": "rimshot-drive-001.wav",
+            "path": "samples/hard-techno/one-shots/rimshot-drive-001.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/hard-techno/one-shots/rimshot-drive-001.wav",
+            "size_bytes": 15080,
+            "kind": "audio",
+            "duration_s": 0.06
+          },
+          {
             "file": "robotlazerimpact.wav",
             "path": "samples/hard-techno/one-shots/robotlazerimpact.wav",
             "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/hard-techno/one-shots/robotlazerimpact.wav",
@@ -31303,6 +31637,112 @@
             "size_bytes": 310982,
             "kind": "audio",
             "duration_s": 1.76
+          }
+        ]
+      }
+    },
+    "house": {
+      "one-shots": {
+        "count": 11,
+        "files": [
+          {
+            "file": "BD.wav",
+            "path": "samples/house/one-shots/BD.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/house/one-shots/BD.wav",
+            "size_bytes": 105916,
+            "kind": "audio",
+            "duration_s": 0.4,
+            "lane": "BD"
+          },
+          {
+            "file": "CC.wav",
+            "path": "samples/house/one-shots/CC.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/house/one-shots/CC.wav",
+            "size_bytes": 846796,
+            "kind": "audio",
+            "duration_s": 3.2,
+            "lane": "CC"
+          },
+          {
+            "file": "CH.wav",
+            "path": "samples/house/one-shots/CH.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/house/one-shots/CH.wav",
+            "size_bytes": 36050,
+            "kind": "audio",
+            "duration_s": 0.14,
+            "lane": "CH"
+          },
+          {
+            "file": "CP.wav",
+            "path": "samples/house/one-shots/CP.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/house/one-shots/CP.wav",
+            "size_bytes": 126076,
+            "kind": "audio",
+            "duration_s": 0.48,
+            "lane": "CP"
+          },
+          {
+            "file": "HT.wav",
+            "path": "samples/house/one-shots/HT.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/house/one-shots/HT.wav",
+            "size_bytes": 242396,
+            "kind": "audio",
+            "duration_s": 0.65,
+            "lane": "HT"
+          },
+          {
+            "file": "LT.wav",
+            "path": "samples/house/one-shots/LT.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/house/one-shots/LT.wav",
+            "size_bytes": 550592,
+            "kind": "audio",
+            "duration_s": 1.82,
+            "lane": "LT"
+          },
+          {
+            "file": "MT.wav",
+            "path": "samples/house/one-shots/MT.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/house/one-shots/MT.wav",
+            "size_bytes": 504968,
+            "kind": "audio",
+            "duration_s": 1.64,
+            "lane": "MT"
+          },
+          {
+            "file": "OH.wav",
+            "path": "samples/house/one-shots/OH.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/house/one-shots/OH.wav",
+            "size_bytes": 252968,
+            "kind": "audio",
+            "duration_s": 0.96,
+            "lane": "OH"
+          },
+          {
+            "file": "RC.wav",
+            "path": "samples/house/one-shots/RC.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/house/one-shots/RC.wav",
+            "size_bytes": 889390,
+            "kind": "audio",
+            "duration_s": 3.1,
+            "lane": "RC"
+          },
+          {
+            "file": "RS.wav",
+            "path": "samples/house/one-shots/RS.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/house/one-shots/RS.wav",
+            "size_bytes": 617576,
+            "kind": "audio",
+            "duration_s": 2.33,
+            "lane": "RS"
+          },
+          {
+            "file": "SD.wav",
+            "path": "samples/house/one-shots/SD.wav",
+            "url": "https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/samples/house/one-shots/SD.wav",
+            "size_bytes": 105916,
+            "kind": "audio",
+            "duration_s": 0.4,
+            "lane": "SD"
           }
         ]
       }

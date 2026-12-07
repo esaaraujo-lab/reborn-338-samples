@@ -1,0 +1,66 @@
+{
+  "created": "2026-12-06",
+  "default_kit": false,
+  "empty_lanes": {},
+  "format": "WAV stereo 24-bit 44.1 kHz \u2014 loads directly in the sampler",
+  "lanes": {
+    "BD": {
+      "duration_s": 0.4,
+      "file": "BD.wav",
+      "lane": "BD"
+    },
+    "CC": {
+      "duration_s": 3.2,
+      "file": "CC.wav",
+      "lane": "CC"
+    },
+    "CH": {
+      "duration_s": 0.14,
+      "file": "CH.wav",
+      "lane": "CH"
+    },
+    "CP": {
+      "duration_s": 0.48,
+      "file": "CP.wav",
+      "lane": "CP"
+    },
+    "HT": {
+      "duration_s": 0.65,
+      "file": "HT.wav",
+      "lane": "HT"
+    },
+    "LT": {
+      "duration_s": 1.82,
+      "file": "LT.wav",
+      "lane": "LT"
+    },
+    "MT": {
+      "duration_s": 1.64,
+      "file": "MT.wav",
+      "lane": "MT"
+    },
+    "OH": {
+      "duration_s": 0.96,
+      "file": "OH.wav",
+      "lane": "OH"
+    },
+    "RC": {
+      "duration_s": 3.1,
+      "file": "RC.wav",
+      "lane": "RC"
+    },
+    "RS": {
+      "duration_s": 2.33,
+      "file": "RS.wav",
+      "lane": "RS"
+    },
+    "SD": {
+      "duration_s": 0.4,
+      "file": "SD.wav",
+      "lane": "SD"
+    }
+  },
+  "name": "kit-house",
+  "source": "author's Hard Techno sample library (Google Drive) \u2014 warm groovy selection for house",
+  "title": "House \u2014 3-M4T1C sampler"
+}
