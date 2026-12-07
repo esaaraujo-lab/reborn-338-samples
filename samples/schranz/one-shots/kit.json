@@ -1,0 +1,66 @@
+{
+  "created": "2026-12-06",
+  "default_kit": false,
+  "empty_lanes": {},
+  "format": "WAV stereo 24-bit 44.1 kHz \u2014 loads directly in the sampler",
+  "lanes": {
+    "BD": {
+      "duration_s": 0.67,
+      "file": "BD.wav",
+      "lane": "BD"
+    },
+    "CC": {
+      "duration_s": 1.6,
+      "file": "CC.wav",
+      "lane": "CC"
+    },
+    "CH": {
+      "duration_s": 0.14,
+      "file": "CH.wav",
+      "lane": "CH"
+    },
+    "CP": {
+      "duration_s": 1.0,
+      "file": "CP.wav",
+      "lane": "CP"
+    },
+    "HT": {
+      "duration_s": 0.54,
+      "file": "HT.wav",
+      "lane": "HT"
+    },
+    "LT": {
+      "duration_s": 2.49,
+      "file": "LT.wav",
+      "lane": "LT"
+    },
+    "MT": {
+      "duration_s": 0.67,
+      "file": "MT.wav",
+      "lane": "MT"
+    },
+    "OH": {
+      "duration_s": 0.54,
+      "file": "OH.wav",
+      "lane": "OH"
+    },
+    "RC": {
+      "duration_s": 0.95,
+      "file": "RC.wav",
+      "lane": "RC"
+    },
+    "RS": {
+      "duration_s": 2.47,
+      "file": "RS.wav",
+      "lane": "RS"
+    },
+    "SD": {
+      "duration_s": 0.39,
+      "file": "SD.wav",
+      "lane": "SD"
+    }
+  },
+  "name": "kit-schranz",
+  "source": "author's Hard Techno sample library (Google Drive) \u2014 hardest/aggressive selection",
+  "title": "Schranz \u2014 3-M4T1C sampler"
+}
