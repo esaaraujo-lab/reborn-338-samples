@@ -80,3 +80,36 @@ then loops, then MIDIs. Left out (still on Drive, nothing deleted):
   samples.
 - **macOS `._` files** (322) and **1 empty file**: metadata / broken files.
 - **Duplicates** (same name + size in more than one pack): kept once.
+
+<!-- kits:start -->
+## 707 kit library — harmonic kits on the Camelot wheel
+
+`kits/` holds **48 complete RBR 707 kits** (Techno 6, Hard Techno 6, Schranz 6, Hardgroove 6, Acid 6, House 6, Electro 6, Drum and Bass 6), each with
+11 lanes (BD SD LT MT HT RS CP CH OH CC RC) plus alt sounds (BD2 SD2 RS2 CP2)
+as pure AIFF 16-bit stereo 44.1 kHz, generated from the one-shot pool above by
+`tools/707-kits/build_library.py` in the Reborn 338 repo.
+
+Every kit is declared in the **Camelot wheel** (the circle-of-fifths
+adaptation used by Mixed In Key / Rekordbox / Serato / Traktor / VirtualDJ:
+8A = A minor, 8B = C major) and distributed over the whole wheel
+(1A×3, 1B×1, 2A×3, 2B×1, 3A×3, 3B×1, 4A×3, 4B×1, 5A×3, 5B×1, 6A×3, 6B×1, 7A×3, 7B×1, 8A×3, 8B×1, 9A×3, 9B×1, 10A×3, 10B×1, 11A×3, 11B×1, 12A×3, 12B×1 — minor keys predominate, as techno/hard/DnB live there).
+The kit root is the tonic of its Camelot key: the kick is tuned to the root,
+toms to the octave/third/fifth above it, and snare/rim/clap bodies to
+compatible degrees — same key, ±1 on the wheel, or relative major/minor — so
+the kit sounds harmonic with a 303 line in that key. Each sample was analyzed
+individually (fundamental, nearest note, deviation in cents, periodicity
+confidence; hats/cymbals are inharmonic and record `null` plus centroid) and
+fine-tuned by resampling when within ~120 cents of its target.
+
+The app fetches the kit index at runtime — no app deploy needed:
+
+```
+https://raw.githubusercontent.com/esaaraujo-lab/reborn-338-samples/main/kits/index.json
+```
+
+`kits/index.json` records per kit: id, name (style + Camelot, e.g.
+"Hard Techno 8A 01"), style, bpm, camelot, root note/Hz; and per lane: file,
+sha256, size, note, Hz, cents, camelot, tune_cents applied, centroid,
+confidence, source, credit and license. `kits/analysis.json` is the full
+sample-by-sample analysis cache the kits were built from.
+<!-- kits:end -->
