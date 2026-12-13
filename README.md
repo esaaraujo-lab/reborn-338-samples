@@ -84,7 +84,7 @@ then loops, then MIDIs. Left out (still on Drive, nothing deleted):
 <!-- kits:start -->
 ## 707 kit library — harmonic kits on the Camelot wheel
 
-`kits/` holds **48 complete RBR 707 kits** (Techno 6, Hard Techno 6, Schranz 6, Hardgroove 6, Acid 6, House 6, Electro 6, Drum and Bass 6), each with
+`kits/` holds **96 complete RBR 707 kits** (Techno 6, Hard Techno 6, Schranz 6, Hardgroove 6, Acid 6, House 6, Electro 6, Drum and Bass 6, Deep House 6, Tech House 6, Minimal 6, Trance 6, Breakbeat 6, Jungle 6, Industrial 6, Hardcore 6), each with
 11 lanes (BD SD LT MT HT RS CP CH OH CC RC) plus alt sounds (BD2 SD2 RS2 CP2)
 as pure AIFF 16-bit stereo 44.1 kHz, generated from the one-shot pool above by
 `tools/707-kits/build_library.py` in the Reborn 338 repo.
@@ -92,7 +92,7 @@ as pure AIFF 16-bit stereo 44.1 kHz, generated from the one-shot pool above by
 Every kit is declared in the **Camelot wheel** (the circle-of-fifths
 adaptation used by Mixed In Key / Rekordbox / Serato / Traktor / VirtualDJ:
 8A = A minor, 8B = C major) and distributed over the whole wheel
-(1A×3, 1B×1, 2A×3, 2B×1, 3A×3, 3B×1, 4A×3, 4B×1, 5A×3, 5B×1, 6A×3, 6B×1, 7A×3, 7B×1, 8A×3, 8B×1, 9A×3, 9B×1, 10A×3, 10B×1, 11A×3, 11B×1, 12A×3, 12B×1 — minor keys predominate, as techno/hard/DnB live there).
+(1A×6, 1B×2, 2A×6, 2B×2, 3A×6, 3B×2, 4A×6, 4B×2, 5A×6, 5B×2, 6A×6, 6B×2, 7A×6, 7B×2, 8A×6, 8B×2, 9A×6, 9B×2, 10A×6, 10B×2, 11A×6, 11B×2, 12A×6, 12B×2 — minor keys predominate, as techno/hard/DnB live there).
 The kit root is the tonic of its Camelot key: the kick is tuned to the root,
 toms to the octave/third/fifth above it, and snare/rim/clap bodies to
 compatible degrees — same key, ±1 on the wheel, or relative major/minor — so
