@@ -124,3 +124,15 @@ sha256, size, note, Hz, cents, camelot, tune_cents applied, centroid,
 confidence, source, credit and license. `kits/analysis.json` is the full
 sample-by-sample analysis cache the kits were built from.
 <!-- kits:end -->
+
+## Mastering presets — live index (2026-12-14)
+
+`mastering/index.json` lists the mastering presets the app downloads by
+itself (same pattern as the 707 kits): each entry carries the file
+(`mastering/presets/<id>.json`), its SHA-256 and size. A new preset is a
+new JSON file plus one index entry — every installed app lists it on the
+next opening, no program change. The preset applied to a song is saved
+inside the `.rbs` (MBUS chunk values + name), so the song sounds the
+same offline; this index is only the catalog. The 14 style presets are
+generated from the app's embedded table
+(`cargo run -p orb-engine --example mastering_presets_json`).
