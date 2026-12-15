@@ -1,4 +1,39 @@
 {
+  "calibration": {
+    "lufs_club_target": -7,
+    "measured": {
+      "bands_med": {
+        "air_6k_20k": 0.011,
+        "hi_2k_6k": 0.019,
+        "low_60_250": 0.575,
+        "mid_250_2k": 0.159,
+        "sub_20_60": 0.143
+      },
+      "bpm_med": 140.0,
+      "camelot_top": [
+        [
+          "5A",
+          9
+        ],
+        [
+          "8B",
+          6
+        ],
+        [
+          "6B",
+          2
+        ]
+      ],
+      "centroid_med": 424,
+      "corr_med": 0.99,
+      "crest_med": 10.79,
+      "lufs_med": -9.02,
+      "n": 29,
+      "plr_med": 10.23,
+      "true_peak_med": 1.04
+    },
+    "method": "censo rb-songs/rb-mods + amostra renderizada estratificada por estilo (14/12/2026)"
+  },
   "format": "reborn-mastering-preset",
   "id": "techno",
   "master_bus": {
@@ -22,11 +57,11 @@
     "glue_threshold_db": -12.0,
     "img_bypass": false,
     "img_mono_hz": 130.0,
-    "img_width": 1.0700000524520874,
+    "img_width": 1.07,
     "lim_bypass": false,
-    "lim_ceiling_club_db": -0.4000000059604645,
+    "lim_ceiling_club_db": -0.4,
     "lim_ceiling_stream_db": -1.0,
-    "lim_input_db": 0.0,
+    "lim_input_db": 2.0,
     "lim_release_ms": 100.0,
     "lim_target": "Club",
     "lim_true_peak": true,
@@ -52,7 +87,7 @@
     "mb_xover_low_hz": 120.0,
     "preset": "Techno",
     "sat_bypass": false,
-    "sat_drive_db": 3.200000047683716,
+    "sat_drive_db": 3.2,
     "sat_mix": 0.44999998807907104
   },
   "name": "Techno",

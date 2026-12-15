@@ -1,118 +1,310 @@
 {
   "format": "reborn-mastering-preset-index",
+  "version": 1,
   "presets": [
     {
-      "file": "mastering/presets/hard-techno.json",
-      "id": "hard-techno",
-      "name": "Hard Techno",
-      "sha256": "b23991a51066bf7bd975d33f554df69fd481611ee80d859ab0b9653d3e66ac50",
-      "size": 1390,
-      "style": "hard-techno"
-    },
-    {
-      "file": "mastering/presets/techno.json",
-      "id": "techno",
-      "name": "Techno",
-      "sha256": "db1aa1e34b05893d55e622316c0f51bc586c90abb3cb12b54809fcb0a2b57f92",
-      "size": 1386,
-      "style": "techno"
-    },
-    {
-      "file": "mastering/presets/drum-and-bass.json",
-      "id": "drum-and-bass",
-      "name": "Drum and Bass",
-      "sha256": "6e55524716309095b161d31d75cc7b92454e0a5853bae3f7648f0354c0636b09",
-      "size": 1382,
-      "style": "drum-and-bass"
-    },
-    {
-      "file": "mastering/presets/house.json",
-      "id": "house",
-      "name": "House",
-      "sha256": "a6ce6aae9911e0c580e9bd4e4b89d7625246290f3ca70862a2fe69a6fc30232e",
-      "size": 1351,
-      "style": "house"
-    },
-    {
-      "file": "mastering/presets/acid.json",
       "id": "acid",
       "name": "Acid",
-      "sha256": "12f9a214ae36dca52580566dc6f7c1a7d92bd771e2f1f29c62409301d7bae7a8",
-      "size": 1348,
-      "style": "acid"
+      "style": "acid",
+      "file": "mastering/presets/acid.json",
+      "sha256": "53ddd296006f963cd8e62cb19f193eab912d773c08ea0e974d9b82d8b2700370",
+      "size": 2053
     },
     {
-      "file": "mastering/presets/hardstyle.json",
-      "id": "hardstyle",
-      "name": "Hardstyle",
-      "sha256": "242d54b2a4d317c4f4a14b5164f664feff2f414159c0c695b761cdd6414fce95",
-      "size": 1366,
-      "style": "hardstyle"
+      "id": "acoustic-jazz",
+      "name": "Acoustic / Jazz",
+      "style": "acoustic-jazz",
+      "file": "mastering/presets/acoustic-jazz.json",
+      "sha256": "fa8fc164710adda440d139f925a6b7bc9ca157e3ac85089c5ef4adcec607d4fc",
+      "size": 2089
     },
     {
-      "file": "mastering/presets/trance.json",
-      "id": "trance",
-      "name": "Trance",
-      "sha256": "365e9e209387ef3904d5a5352c8fd7559a5865d59996507e0b3ffe4d5652a359",
-      "size": 1355,
-      "style": "trance"
+      "id": "ambient-downtempo",
+      "name": "Ambient / Downtempo",
+      "style": "ambient-downtempo",
+      "file": "mastering/presets/ambient-downtempo.json",
+      "sha256": "181c7ba5b3d824ccf1c34d68a0c7dd8a0d29420f402863a7b9a0738c2c8b333a",
+      "size": 2101
     },
     {
-      "file": "mastering/presets/psytrance.json",
-      "id": "psytrance",
-      "name": "Psytrance",
-      "sha256": "8b3f4e69ba32419769d3a81fe19097932e6bf5956576b926fcc0f4d9f372f986",
-      "size": 1367,
-      "style": "psytrance"
+      "id": "atmospheric-dnb",
+      "name": "Atmospheric DnB",
+      "style": "atmospheric-dnb",
+      "file": "mastering/presets/atmospheric-dnb.json",
+      "sha256": "d5fa7a0d0f4f97c4eed1dde974f6100689a7f2050d45bf7a116ca4f8c4c4cf27",
+      "size": 2089
     },
     {
-      "file": "mastering/presets/electro.json",
-      "id": "electro",
-      "name": "Electro",
-      "sha256": "906f06e59c3882d730f070bbbcef0fd4e59681685eee0181e2208d9ded460c3d",
-      "size": 1358,
-      "style": "electro"
+      "id": "breakbeat",
+      "name": "Breakbeat",
+      "style": "breakbeat",
+      "file": "mastering/presets/breakbeat.json",
+      "sha256": "9c082672d7d5c012328d5adce08b57fd5a6a02035f79e3917518028b9ee89f9d",
+      "size": 2066
     },
     {
-      "file": "mastering/presets/dubstep.json",
+      "id": "deep-house",
+      "name": "Deep House",
+      "style": "deep-house",
+      "file": "mastering/presets/deep-house.json",
+      "sha256": "69b1645e627227be8eb7b19966b1fc0f2ad5135f5f849dd71b32298a38267846",
+      "size": 2069
+    },
+    {
+      "id": "detroit-techno",
+      "name": "Detroit Techno",
+      "style": "detroit-techno",
+      "file": "mastering/presets/detroit-techno.json",
+      "sha256": "449d4d333122f94c854bb1d0de19f9baf3f37b5c7a5cb45f5404b5461a0910db",
+      "size": 2083
+    },
+    {
+      "id": "drum-and-bass",
+      "name": "Drum and Bass",
+      "style": "drum-and-bass",
+      "file": "mastering/presets/drum-and-bass.json",
+      "sha256": "22cb1180c6bd4840da6992a203c69b8e191e6a480d3d7dd2f2161ec2c355d480",
+      "size": 2089
+    },
+    {
+      "id": "dub-techno",
+      "name": "Dub Techno",
+      "style": "dub-techno",
+      "file": "mastering/presets/dub-techno.json",
+      "sha256": "3af81f453ba59afdc318f9ca65f898154d0ca331566508e4a4eaa05d7e66a5eb",
+      "size": 2079
+    },
+    {
       "id": "dubstep",
       "name": "Dubstep",
-      "sha256": "2abfdf285500e59a3749637fe1ee4587801b0626b19cc6a6cb3dd9494b594fd2",
-      "size": 1359,
-      "style": "dubstep"
+      "style": "dubstep",
+      "file": "mastering/presets/dubstep.json",
+      "sha256": "d647ae6c358835f1e0e96a1531eb7849fdc3cd91ed1208b8d08b6b7376831fdd",
+      "size": 1517
     },
     {
-      "file": "mastering/presets/minimal-deep.json",
-      "id": "minimal-deep",
-      "name": "Minimal Deep",
-      "sha256": "6866ac9b4d3dd718de7da1544513f035775de647fbc737e10aa3f40c094858cf",
-      "size": 1379,
-      "style": "minimal-deep"
+      "id": "electro",
+      "name": "Electro",
+      "style": "electro",
+      "file": "mastering/presets/electro.json",
+      "sha256": "1a5f4c2c8997ae10facdc08ead9fa90a1ff03d79301be3c9b399bede59459eb7",
+      "size": 2059
     },
     {
-      "file": "mastering/presets/melodic-techno.json",
-      "id": "melodic-techno",
-      "name": "Melodic Techno",
-      "sha256": "72554fc12a3aabef4e5841fd2d4ad3c02e894d7d7b2b59a0bf48abf92865e8be",
-      "size": 1388,
-      "style": "melodic-techno"
+      "id": "halftime",
+      "name": "Halftime",
+      "style": "halftime",
+      "file": "mastering/presets/halftime.json",
+      "sha256": "5f5e430e594f87646946eeaabd530b9681832f0d467108dfc0eef4ae1d603d3b",
+      "size": 2066
     },
     {
-      "file": "mastering/presets/liquid-dnb.json",
+      "id": "hard-techno-schranz",
+      "name": "Hard Techno",
+      "style": "hard-techno-schranz",
+      "file": "mastering/presets/hard-techno-schranz.json",
+      "sha256": "8f88598f3496a0ba930903de1264c8236dc68b760c63498097d4a75fdf0b6b5c",
+      "size": 2096
+    },
+    {
+      "id": "hardcore-gabber",
+      "name": "Hardcore / Gabber",
+      "style": "hardcore-gabber",
+      "file": "mastering/presets/hardcore-gabber.json",
+      "sha256": "2c13878f0b627e38e3617ae6b46837b486e75d985ae9c1b0dc8fc4c815f054a7",
+      "size": 2091
+    },
+    {
+      "id": "hardgroove",
+      "name": "Hardgroove",
+      "style": "hardgroove",
+      "file": "mastering/presets/hardgroove.json",
+      "sha256": "7a5a700ef21723fcae1397509a939c81893a2bc69552ca57a80073507b4ee674",
+      "size": 2077
+    },
+    {
+      "id": "hardstyle",
+      "name": "Hardstyle",
+      "style": "hardstyle",
+      "file": "mastering/presets/hardstyle.json",
+      "sha256": "e0b6a2ba273f81d1c65850ae891dc8c7f1a30fb7a3ab217dd4379d4c52d5ce3f",
+      "size": 2071
+    },
+    {
+      "id": "hip-hop",
+      "name": "Hip-Hop",
+      "style": "hip-hop",
+      "file": "mastering/presets/hip-hop.json",
+      "sha256": "53685f4f13d35d0a7f53f5ff884c9ec5506f502e04f604075ebe024a2b8fc7e5",
+      "size": 2060
+    },
+    {
+      "id": "house",
+      "name": "House",
+      "style": "house",
+      "file": "mastering/presets/house.json",
+      "sha256": "06683c112f5cb8200202ba8fa5873607f67ed927a4a256970bc9711148c70bd2",
+      "size": 2052
+    },
+    {
+      "id": "idm-glitch",
+      "name": "IDM / Glitch",
+      "style": "idm-glitch",
+      "file": "mastering/presets/idm-glitch.json",
+      "sha256": "4b30a257b08a66642e62ecea029797d698ee29ea065b4f3da3adf3790a70e550",
+      "size": 2071
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial",
+      "style": "industrial",
+      "file": "mastering/presets/industrial.json",
+      "sha256": "09a5a739858b9dd5338cf3273cc344bb949bbb3185c4a01cf5488926c07b8066",
+      "size": 2076
+    },
+    {
+      "id": "jump-up-rollers",
+      "name": "Jump Up / Rollers",
+      "style": "jump-up-rollers",
+      "file": "mastering/presets/jump-up-rollers.json",
+      "sha256": "70c4273aa2640e90bd6dfba45f8d21d19e4c77d83e60e3da8005b6bfe47e99bb",
+      "size": 2095
+    },
+    {
+      "id": "jungle",
+      "name": "Jungle",
+      "style": "jungle",
+      "file": "mastering/presets/jungle.json",
+      "sha256": "3920ea970b609e6924e1cac92ed1169b8d6aeadd2170731fbc6983fce949aeba",
+      "size": 2065
+    },
+    {
+      "id": "latin-afro",
+      "name": "Latin / Afro",
+      "style": "latin-afro",
+      "file": "mastering/presets/latin-afro.json",
+      "sha256": "6f4da51f6226a3f189d0293f315a0e99b6b14e4fdfadf79f391f3e113a8645a0",
+      "size": 2070
+    },
+    {
       "id": "liquid-dnb",
       "name": "Liquid DnB",
-      "sha256": "e10b63322151b254d78e6cad60e634fe2b69bc0c4732b055bd54eb8dbabc1334",
-      "size": 1371,
-      "style": "liquid-dnb"
+      "style": "liquid-dnb",
+      "file": "mastering/presets/liquid-dnb.json",
+      "sha256": "290b233a8c16c46cd4aa58675b8b97710a0bc49e4f3a0246cbd3ea6b210b6679",
+      "size": 2077
     },
     {
-      "file": "mastering/presets/neurofunk.json",
+      "id": "lo-fi",
+      "name": "Lo-Fi",
+      "style": "lo-fi",
+      "file": "mastering/presets/lo-fi.json",
+      "sha256": "2375f4912b179cb1ccac0541e35d035a0a3d42437310bdeb52aa959062b24123",
+      "size": 1517
+    },
+    {
+      "id": "melodic-techno-prog-house",
+      "name": "Melodic Techno",
+      "style": "melodic-techno-prog-house",
+      "file": "mastering/presets/melodic-techno-prog-house.json",
+      "sha256": "39ee6d10df9a937686b6d271baa2dc1f795dcdab6b74b4968944ed6b9cf551e3",
+      "size": 2012
+    },
+    {
+      "id": "minimal-deep",
+      "name": "Minimal Deep",
+      "style": "minimal-deep",
+      "file": "mastering/presets/minimal-deep.json",
+      "sha256": "9507fdb290c87904766220939eabb2bbc3a086de30bb4b16a910bf712561a339",
+      "size": 2083
+    },
+    {
       "id": "neurofunk",
       "name": "Neurofunk",
-      "sha256": "85ad0cdce6d895244894a904ded7e4fa822cc30d76d2dcd2e710c2fdcf8d7a3b",
-      "size": 1366,
-      "style": "neurofunk"
+      "style": "neurofunk",
+      "file": "mastering/presets/neurofunk.json",
+      "sha256": "0fce71af49e318dae8a5fe19a7c11934bf86e41542c3fc22cff3c8660238aee1",
+      "size": 2073
+    },
+    {
+      "id": "prog-psy",
+      "name": "Prog Psy",
+      "style": "prog-psy",
+      "file": "mastering/presets/prog-psy.json",
+      "sha256": "26c2b998c173abc96ec6d62614b2b0448f6599c73eac954f379b758525801517",
+      "size": 2067
+    },
+    {
+      "id": "psytrance",
+      "name": "Psytrance",
+      "style": "psytrance",
+      "file": "mastering/presets/psytrance.json",
+      "sha256": "7bc7d6bfece9f712477dc7ee4d3f8bdfd22beef3e7be0c532f41424600bc570a",
+      "size": 2070
+    },
+    {
+      "id": "schranz",
+      "name": "Schranz",
+      "style": "schranz",
+      "file": "mastering/presets/schranz.json",
+      "sha256": "6afed0342814e6eb6c4b5c1c1d8c68b7f17a762e815a1fec1b401c218eb13b07",
+      "size": 2070
+    },
+    {
+      "id": "synthwave",
+      "name": "Synthwave",
+      "style": "synthwave",
+      "file": "mastering/presets/synthwave.json",
+      "sha256": "40ae7332a49dd563cc52619ac27716e36cc5ea80e9c6cb5dd65d895c2c1e10a8",
+      "size": 2065
+    },
+    {
+      "id": "tech-house",
+      "name": "Tech House",
+      "style": "tech-house",
+      "file": "mastering/presets/tech-house.json",
+      "sha256": "692527eb28e02f477d5c78edea2fd1137d4c45ca3b4d118e99534afb5bd5c37a",
+      "size": 2068
+    },
+    {
+      "id": "techno",
+      "name": "Techno",
+      "style": "techno",
+      "file": "mastering/presets/techno.json",
+      "sha256": "46c6157e2d7c273c41b46f5c20127a477bf6efd7f57d0322a3e0654c4ab7dfb4",
+      "size": 2060
+    },
+    {
+      "id": "techstep",
+      "name": "Techstep / Darkstep",
+      "style": "techstep",
+      "file": "mastering/presets/techstep.json",
+      "sha256": "fd75ef59884dbbc1ca77fec9ed685747b42a1f0845f671fe9467608acfd69f78",
+      "size": 2081
+    },
+    {
+      "id": "trance",
+      "name": "Trance",
+      "style": "trance",
+      "file": "mastering/presets/trance.json",
+      "sha256": "17ac5669d3e0d9d066525128d4ac075ec00af604b336bc0bdd76e703e5cc2099",
+      "size": 2060
+    },
+    {
+      "id": "trap",
+      "name": "Trap",
+      "style": "trap",
+      "file": "mastering/presets/trap.json",
+      "sha256": "3aa2433036b367007f459f255449aba5ef0bd5d45b57c66c241ef05aed096b4b",
+      "size": 2052
+    },
+    {
+      "id": "uk-garage",
+      "name": "UK Garage",
+      "style": "uk-garage",
+      "file": "mastering/presets/uk-garage.json",
+      "sha256": "46a437072ba3f4839e0adf33544779bbcbef21db5f1513a190a1e664a1bd67b6",
+      "size": 2063
     }
-  ],
-  "version": 1
+  ]
 }

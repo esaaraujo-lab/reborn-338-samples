@@ -1,6 +1,33 @@
 {
+  "calibration": {
+    "lufs_club_target": -10,
+    "measured": {
+      "bands_med": {
+        "air_6k_20k": 0.089,
+        "hi_2k_6k": 0.054,
+        "low_60_250": 0.365,
+        "mid_250_2k": 0.334,
+        "sub_20_60": 0.075
+      },
+      "bpm_med": 142.0,
+      "camelot_top": [
+        [
+          "8B",
+          1
+        ]
+      ],
+      "centroid_med": 1380,
+      "corr_med": 1.0,
+      "crest_med": 7.0,
+      "lufs_med": -4.26,
+      "n": 1,
+      "plr_med": 6.89,
+      "true_peak_med": 2.63
+    },
+    "method": "censo rb-songs/rb-mods + amostra renderizada estratificada por estilo (14/12/2026)"
+  },
   "format": "reborn-mastering-preset",
-  "id": "melodic-techno",
+  "id": "melodic-techno-prog-house",
   "master_bus": {
     "clip_bypass": false,
     "clip_drive_db": 0.75,
@@ -22,7 +49,7 @@
     "glue_threshold_db": -12.0,
     "img_bypass": false,
     "img_mono_hz": 120.0,
-    "img_width": 1.0700000524520874,
+    "img_width": 1.07,
     "lim_bypass": false,
     "lim_ceiling_club_db": -0.5,
     "lim_ceiling_stream_db": -1.0,
@@ -56,6 +83,6 @@
     "sat_mix": 0.699999988079071
   },
   "name": "Melodic Techno",
-  "style": "melodic-techno",
+  "style": "melodic-techno-prog-house",
   "version": 1
 }

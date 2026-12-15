@@ -1,4 +1,39 @@
 {
+  "calibration": {
+    "lufs_club_target": -8.5,
+    "measured": {
+      "bands_med": {
+        "air_6k_20k": 0.008,
+        "hi_2k_6k": 0.015,
+        "low_60_250": 0.447,
+        "mid_250_2k": 0.179,
+        "sub_20_60": 0.101
+      },
+      "bpm_med": 140.0,
+      "camelot_top": [
+        [
+          "8B",
+          8
+        ],
+        [
+          "8A",
+          7
+        ],
+        [
+          "5A",
+          4
+        ]
+      ],
+      "centroid_med": 343,
+      "corr_med": 0.99,
+      "crest_med": 12.36,
+      "lufs_med": -11.27,
+      "n": 29,
+      "plr_med": 11.26,
+      "true_peak_med": 0.24
+    },
+    "method": "censo rb-songs/rb-mods + amostra renderizada estratificada por estilo (14/12/2026)"
+  },
   "format": "reborn-mastering-preset",
   "id": "trance",
   "master_bus": {
@@ -22,11 +57,11 @@
     "glue_threshold_db": -12.0,
     "img_bypass": false,
     "img_mono_hz": 120.0,
-    "img_width": 1.2000000476837158,
+    "img_width": 1.2,
     "lim_bypass": false,
     "lim_ceiling_club_db": -1.0,
     "lim_ceiling_stream_db": -1.0,
-    "lim_input_db": 0.0,
+    "lim_input_db": 3.0,
     "lim_release_ms": 100.0,
     "lim_target": "Club",
     "lim_true_peak": true,

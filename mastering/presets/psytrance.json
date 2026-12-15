@@ -1,4 +1,39 @@
 {
+  "calibration": {
+    "lufs_club_target": -8,
+    "measured": {
+      "bands_med": {
+        "air_6k_20k": 0.016,
+        "hi_2k_6k": 0.014,
+        "low_60_250": 0.599,
+        "mid_250_2k": 0.117,
+        "sub_20_60": 0.08
+      },
+      "bpm_med": 140.0,
+      "camelot_top": [
+        [
+          "5A",
+          10
+        ],
+        [
+          "8B",
+          5
+        ],
+        [
+          "9A",
+          2
+        ]
+      ],
+      "centroid_med": 409,
+      "corr_med": 1.0,
+      "crest_med": 12.14,
+      "lufs_med": -11.77,
+      "n": 25,
+      "plr_med": 11.24,
+      "true_peak_med": 0.24
+    },
+    "method": "censo rb-songs/rb-mods + amostra renderizada estratificada por estilo (14/12/2026)"
+  },
   "format": "reborn-mastering-preset",
   "id": "psytrance",
   "master_bus": {
@@ -22,11 +57,11 @@
     "glue_threshold_db": -12.0,
     "img_bypass": false,
     "img_mono_hz": 150.0,
-    "img_width": 1.0700000524520874,
+    "img_width": 1.07,
     "lim_bypass": false,
     "lim_ceiling_club_db": -1.0,
     "lim_ceiling_stream_db": -1.0,
-    "lim_input_db": 0.0,
+    "lim_input_db": 4.0,
     "lim_release_ms": 100.0,
     "lim_target": "Club",
     "lim_true_peak": true,

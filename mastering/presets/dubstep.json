@@ -1,4 +1,9 @@
 {
+  "calibration": {
+    "lufs_club_target": -6,
+    "measured": null,
+    "method": "censo rb-songs/rb-mods + amostra renderizada estratificada por estilo (14/12/2026)"
+  },
   "format": "reborn-mastering-preset",
   "id": "dubstep",
   "master_bus": {
@@ -22,9 +27,9 @@
     "glue_threshold_db": -12.0,
     "img_bypass": false,
     "img_mono_hz": 150.0,
-    "img_width": 1.0700000524520874,
+    "img_width": 1.07,
     "lim_bypass": false,
-    "lim_ceiling_club_db": -2.0,
+    "lim_ceiling_club_db": -1.0,
     "lim_ceiling_stream_db": -2.0,
     "lim_input_db": 0.0,
     "lim_release_ms": 100.0,

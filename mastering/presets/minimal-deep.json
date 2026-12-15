@@ -1,4 +1,39 @@
 {
+  "calibration": {
+    "lufs_club_target": -9.5,
+    "measured": {
+      "bands_med": {
+        "air_6k_20k": 0.011,
+        "hi_2k_6k": 0.01,
+        "low_60_250": 0.591,
+        "mid_250_2k": 0.077,
+        "sub_20_60": 0.22
+      },
+      "bpm_med": 140.0,
+      "camelot_top": [
+        [
+          "5A",
+          10
+        ],
+        [
+          "8B",
+          3
+        ],
+        [
+          "7B",
+          2
+        ]
+      ],
+      "centroid_med": 275.0,
+      "corr_med": 1.0,
+      "crest_med": 10.61,
+      "lufs_med": -8.96,
+      "n": 24,
+      "plr_med": 9.77,
+      "true_peak_med": 0.78
+    },
+    "method": "censo rb-songs/rb-mods + amostra renderizada estratificada por estilo (14/12/2026)"
+  },
   "format": "reborn-mastering-preset",
   "id": "minimal-deep",
   "master_bus": {
@@ -22,7 +57,7 @@
     "glue_threshold_db": -12.0,
     "img_bypass": false,
     "img_mono_hz": 120.0,
-    "img_width": 1.0499999523162842,
+    "img_width": 1.05,
     "lim_bypass": false,
     "lim_ceiling_club_db": -1.0,
     "lim_ceiling_stream_db": -1.0,

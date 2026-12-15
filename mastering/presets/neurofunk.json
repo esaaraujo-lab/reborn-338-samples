@@ -1,4 +1,39 @@
 {
+  "calibration": {
+    "lufs_club_target": -6.5,
+    "measured": {
+      "bands_med": {
+        "air_6k_20k": 0.017,
+        "hi_2k_6k": 0.03,
+        "low_60_250": 0.561,
+        "mid_250_2k": 0.103,
+        "sub_20_60": 0.119
+      },
+      "bpm_med": 143.0,
+      "camelot_top": [
+        [
+          "5A",
+          14
+        ],
+        [
+          "8B",
+          12
+        ],
+        [
+          "8A",
+          3
+        ]
+      ],
+      "centroid_med": 461,
+      "corr_med": 0.99,
+      "crest_med": 13.61,
+      "lufs_med": -11.07,
+      "n": 39,
+      "plr_med": 11.69,
+      "true_peak_med": 0.42
+    },
+    "method": "censo rb-songs/rb-mods + amostra renderizada estratificada por estilo (14/12/2026)"
+  },
   "format": "reborn-mastering-preset",
   "id": "neurofunk",
   "master_bus": {
@@ -21,12 +56,12 @@
     "glue_release_ms": 250.0,
     "glue_threshold_db": -12.0,
     "img_bypass": false,
-    "img_mono_hz": 120.0,
-    "img_width": 1.0499999523162842,
+    "img_mono_hz": 180.0,
+    "img_width": 1.05,
     "lim_bypass": false,
-    "lim_ceiling_club_db": -2.0,
+    "lim_ceiling_club_db": -1.0,
     "lim_ceiling_stream_db": -2.0,
-    "lim_input_db": 0.0,
+    "lim_input_db": 4.5,
     "lim_release_ms": 100.0,
     "lim_target": "Club",
     "lim_true_peak": true,
