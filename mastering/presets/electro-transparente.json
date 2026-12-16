@@ -1,0 +1,71 @@
+{
+  "calibration": {
+    "lufs_club_target": -8.5,
+    "method": "variante 15/12/2026 (skill reborn-masterizacao §6.5): master_bus do preset-base com a cadeia da variante aplicada; sem medicao propria"
+  },
+  "concept_origin": [
+    "FabFilter Pro-L 2 — estilos Transparent/Safe (limiter invisível, sem pumping/cor) e Pro-Q — EQ dinâmico + mid/side (conceito público do manual)",
+    "iZotope Ozone — Maximizer IRC transparente + Imager multibanda (conceito público)",
+    "LANDR/eMastered — intensidade Low / tom Balanced (conceito público: preservar dinâmica)"
+  ],
+  "format": "reborn-mastering-preset",
+  "id": "electro-transparente",
+  "master_bus": {
+    "clip_bypass": false,
+    "clip_drive_db": 0.5,
+    "clip_knee_db": 3.0,
+    "enabled": true,
+    "eq_bypass": false,
+    "eq_hpf_hz": 25.0,
+    "eq_peak2_freq_hz": 3000.0,
+    "eq_peak2_gain_db": 0.0,
+    "eq_peak_freq_hz": 300.0,
+    "eq_peak_gain_db": -1.5,
+    "eq_shelf_freq_hz": 12000.0,
+    "eq_shelf_gain_db": 1.0,
+    "glue_attack_ms": 30.0,
+    "glue_bypass": false,
+    "glue_makeup_db": 1.0,
+    "glue_ratio": 1.5,
+    "glue_release_ms": 250.0,
+    "glue_threshold_db": -12.0,
+    "img_bypass": false,
+    "img_mono_hz": 110.0,
+    "img_width": 1.05,
+    "lim_bypass": false,
+    "lim_ceiling_club_db": -1.0,
+    "lim_ceiling_stream_db": -1.0,
+    "lim_input_db": 1.5,
+    "lim_release_ms": 100.0,
+    "lim_target": "Club",
+    "lim_true_peak": true,
+    "mb_attack_ms": 40.0,
+    "mb_bypass": false,
+    "mb_gain_db": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mb_ratio": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "mb_release_ms": 400.0,
+    "mb_threshold_db": [
+      -12.0,
+      -12.0,
+      -12.0
+    ],
+    "mb_xover_high_hz": 1000.0,
+    "mb_xover_low_hz": 120.0,
+    "preset": "Electro",
+    "sat_bypass": false,
+    "sat_drive_db": 0.5,
+    "sat_mix": 0.3
+  },
+  "name": "Electro Transparente",
+  "style": "electro",
+  "variant": "transparente",
+  "version": 1
+}

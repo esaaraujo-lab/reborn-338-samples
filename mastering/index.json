@@ -305,6 +305,270 @@
       "file": "mastering/presets/uk-garage.json",
       "sha256": "46a437072ba3f4839e0adf33544779bbcbef21db5f1513a190a1e664a1bd67b6",
       "size": 2063
+    },
+    {
+      "id": "techno-transparente",
+      "name": "Techno Transparente",
+      "style": "techno",
+      "file": "mastering/presets/techno-transparente.json",
+      "sha256": "30cca1501209299f2c691f1bf0507ae8bffc20dc302f89fe6364296eac957b86",
+      "size": 1962
+    },
+    {
+      "id": "techno-quente",
+      "name": "Techno Quente",
+      "style": "techno",
+      "file": "mastering/presets/techno-quente.json",
+      "sha256": "61c5d7f0a728f7f90f1ea58b7b472af600e6e3a589dda9fb9898b10122c3d2cb",
+      "size": 1938
+    },
+    {
+      "id": "techno-alto",
+      "name": "Techno Alto",
+      "style": "techno",
+      "file": "mastering/presets/techno-alto.json",
+      "sha256": "7c4d14451582b65cf5f1eb05c34bad0641dd83326ac56e3144fc60d4b9ff5b87",
+      "size": 1964
+    },
+    {
+      "id": "detroit-techno-transparente",
+      "name": "Detroit Techno Transparente",
+      "style": "detroit-techno",
+      "file": "mastering/presets/detroit-techno-transparente.json",
+      "sha256": "10e303bc6c374413084d7c085955a0a44f913505417948dc4bfcba78f89ad949",
+      "size": 1987
+    },
+    {
+      "id": "detroit-techno-quente",
+      "name": "Detroit Techno Quente",
+      "style": "detroit-techno",
+      "file": "mastering/presets/detroit-techno-quente.json",
+      "sha256": "ee781c83f20cce4c757dd47a546fe13a01509fa3f4aeb40207d49e3fe28491ea",
+      "size": 1962
+    },
+    {
+      "id": "detroit-techno-alto",
+      "name": "Detroit Techno Alto",
+      "style": "detroit-techno",
+      "file": "mastering/presets/detroit-techno-alto.json",
+      "sha256": "8f90d43c04effecb463ed0be004ed1d7940b6b5763b8f41e7f2fc3b62f9aaeee",
+      "size": 1988
+    },
+    {
+      "id": "schranz-transparente",
+      "name": "Schranz Transparente",
+      "style": "schranz",
+      "file": "mastering/presets/schranz-transparente.json",
+      "sha256": "503992a5945ebe77f3f83242615ee83d238fa2ee6ee757796a3852eefa3ba25b",
+      "size": 1969
+    },
+    {
+      "id": "schranz-quente",
+      "name": "Schranz Quente",
+      "style": "schranz",
+      "file": "mastering/presets/schranz-quente.json",
+      "sha256": "026cb02da533e69fae9327053639d606fb5edec18dc476d4e0d9c3a0797a8d34",
+      "size": 1945
+    },
+    {
+      "id": "schranz-alto",
+      "name": "Schranz Alto",
+      "style": "schranz",
+      "file": "mastering/presets/schranz-alto.json",
+      "sha256": "5177f8d2134da98fc10ee8a2fd1904cff62501b941bb5fc6c94b7446d8764cb1",
+      "size": 1971
+    },
+    {
+      "id": "drum-and-bass-transparente",
+      "name": "Drum and Bass Transparente",
+      "style": "drum-and-bass",
+      "file": "mastering/presets/drum-and-bass-transparente.json",
+      "sha256": "e4635a7f722a8b9cfbdeb4b73a03556b5690bfe3065bfaa260d7d4c6b21b9b07",
+      "size": 1988
+    },
+    {
+      "id": "drum-and-bass-quente",
+      "name": "Drum and Bass Quente",
+      "style": "drum-and-bass",
+      "file": "mastering/presets/drum-and-bass-quente.json",
+      "sha256": "92e75446d6e2b3003006605d3612250217382e850593621231aa2df905b0a0c9",
+      "size": 1964
+    },
+    {
+      "id": "drum-and-bass-alto",
+      "name": "Drum and Bass Alto",
+      "style": "drum-and-bass",
+      "file": "mastering/presets/drum-and-bass-alto.json",
+      "sha256": "062ebe9938c25c9097a79f8d135d7b490639185eab63a977184e2069a60bcbfb",
+      "size": 1990
+    },
+    {
+      "id": "jungle-transparente",
+      "name": "Jungle Transparente",
+      "style": "jungle",
+      "file": "mastering/presets/jungle-transparente.json",
+      "sha256": "a063a5f531f01ff02a96383b4dda42708660a08d9b79faeb0bc4ec786daee2c6",
+      "size": 1967
+    },
+    {
+      "id": "jungle-quente",
+      "name": "Jungle Quente",
+      "style": "jungle",
+      "file": "mastering/presets/jungle-quente.json",
+      "sha256": "d2ea3f8f7b0b8fc9317a325be2a30b9ce0cf69b67fc80e5f28d32b7395777ea5",
+      "size": 1943
+    },
+    {
+      "id": "jungle-alto",
+      "name": "Jungle Alto",
+      "style": "jungle",
+      "file": "mastering/presets/jungle-alto.json",
+      "sha256": "dcc8267891130ddb8f3d082483d1ddc208e30058a9820de355cfb066b548b0bf",
+      "size": 1969
+    },
+    {
+      "id": "hip-hop-transparente",
+      "name": "Hip-Hop Transparente",
+      "style": "hip-hop",
+      "file": "mastering/presets/hip-hop-transparente.json",
+      "sha256": "289be7300af4192ffeac80d5d6cbaa91ad18df5cd35182e8b363ba7555f94121",
+      "size": 1965
+    },
+    {
+      "id": "hip-hop-quente",
+      "name": "Hip-Hop Quente",
+      "style": "hip-hop",
+      "file": "mastering/presets/hip-hop-quente.json",
+      "sha256": "ba94a234372cd66338b7f7e19c285a0cbb850511988c9089b08b94deba45f700",
+      "size": 1941
+    },
+    {
+      "id": "hip-hop-alto",
+      "name": "Hip-Hop Alto",
+      "style": "hip-hop",
+      "file": "mastering/presets/hip-hop-alto.json",
+      "sha256": "c1ea0a6c2b3e9589776abf5014611fd2602e00a056a582cca2ea339cd7c48037",
+      "size": 1966
+    },
+    {
+      "id": "trance-transparente",
+      "name": "Trance Transparente",
+      "style": "trance",
+      "file": "mastering/presets/trance-transparente.json",
+      "sha256": "9e19c656673a8b71b6d02fafaf00ea85f8cc5c0cb510c81dbacba4c3fec87361",
+      "size": 1963
+    },
+    {
+      "id": "trance-quente",
+      "name": "Trance Quente",
+      "style": "trance",
+      "file": "mastering/presets/trance-quente.json",
+      "sha256": "53b9d00b9e523e90e13925db8c2b839c48f48c40018f4a70326990417357ae80",
+      "size": 1938
+    },
+    {
+      "id": "trance-alto",
+      "name": "Trance Alto",
+      "style": "trance",
+      "file": "mastering/presets/trance-alto.json",
+      "sha256": "ecfaa8fd8b0f2b9549c6e1233da16d552cc783638685ec2984e2dd0aececee57",
+      "size": 1964
+    },
+    {
+      "id": "house-transparente",
+      "name": "House Transparente",
+      "style": "house",
+      "file": "mastering/presets/house-transparente.json",
+      "sha256": "27d1dec973414aafb8d1cf36e31eda33c344ddef7d030d47056edfcf0d3bcfb7",
+      "size": 1958
+    },
+    {
+      "id": "house-quente",
+      "name": "House Quente",
+      "style": "house",
+      "file": "mastering/presets/house-quente.json",
+      "sha256": "ea2743825378358e06fa97fa7ce0a1cc65c535aaf3225e4ddb48e52e6a5f417d",
+      "size": 1934
+    },
+    {
+      "id": "house-alto",
+      "name": "House Alto",
+      "style": "house",
+      "file": "mastering/presets/house-alto.json",
+      "sha256": "cc4442de751a4ca83d8055133c131a3a17d9b592c2a86bb77eb61c192801f796",
+      "size": 1960
+    },
+    {
+      "id": "acid-transparente",
+      "name": "Acid Transparente",
+      "style": "acid",
+      "file": "mastering/presets/acid-transparente.json",
+      "sha256": "b28698406e13a8f336669494fdca2f7fd68788c8149dc7f7a26b17638875ea8f",
+      "size": 1956
+    },
+    {
+      "id": "acid-quente",
+      "name": "Acid Quente",
+      "style": "acid",
+      "file": "mastering/presets/acid-quente.json",
+      "sha256": "141cb75e2f0ecc6c18436aa4c829aa26c4a9a7ee19718353c3af10c3cf498a3e",
+      "size": 1931
+    },
+    {
+      "id": "acid-alto",
+      "name": "Acid Alto",
+      "style": "acid",
+      "file": "mastering/presets/acid-alto.json",
+      "sha256": "e238ba7ed0e69b81f9e592f901af6730e328c83cb0573dcab26717c6dcb19294",
+      "size": 1957
+    },
+    {
+      "id": "electro-transparente",
+      "name": "Electro Transparente",
+      "style": "electro",
+      "file": "mastering/presets/electro-transparente.json",
+      "sha256": "793b510059efc803cd12a5ec8c2b3926e985c98a1bfbf3d8a75db93b6158d0ba",
+      "size": 1966
+    },
+    {
+      "id": "electro-quente",
+      "name": "Electro Quente",
+      "style": "electro",
+      "file": "mastering/presets/electro-quente.json",
+      "sha256": "22c036644fe4d45f6660b0b5cca230c368539c44ff75bd5cc7c4b95b590d409f",
+      "size": 1942
+    },
+    {
+      "id": "electro-alto",
+      "name": "Electro Alto",
+      "style": "electro",
+      "file": "mastering/presets/electro-alto.json",
+      "sha256": "5d4577787be19aafe0d9c4651a8ec9c9d0db81ee02e1c534c5a279172c53d28b",
+      "size": 1968
+    },
+    {
+      "id": "ambient-downtempo-transparente",
+      "name": "Ambient / Downtempo Transparente",
+      "style": "ambient-downtempo",
+      "file": "mastering/presets/ambient-downtempo-transparente.json",
+      "sha256": "99c8f934957bd230d5181d3e9dd27c31fac5c7d364d278a7ab04ab36854483fe",
+      "size": 2003
+    },
+    {
+      "id": "ambient-downtempo-quente",
+      "name": "Ambient / Downtempo Quente",
+      "style": "ambient-downtempo",
+      "file": "mastering/presets/ambient-downtempo-quente.json",
+      "sha256": "215f9be1ce54907408f42a044c1b126c684903067e998786a950f14c4a43cebe",
+      "size": 1979
+    },
+    {
+      "id": "ambient-downtempo-alto",
+      "name": "Ambient / Downtempo Alto",
+      "style": "ambient-downtempo",
+      "file": "mastering/presets/ambient-downtempo-alto.json",
+      "sha256": "372760dc1e4181922001d055e3ce72ca53985075a824958040b6a7ea7cf93ac9",
+      "size": 2004
     }
   ]
 }
