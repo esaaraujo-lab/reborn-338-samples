@@ -1,0 +1,71 @@
+{
+  "calibration": {
+    "lufs_club_target": -5.5,
+    "method": "variante 19/12/2026 (skill reborn-masterizacao §6.5): master_bus do preset-base com a cadeia da variante aplicada; sem medicao propria; teto true-peak nunca acima do base"
+  },
+  "concept_origin": [
+    "FabFilter Pro-L 2 — estilos Aggressive/Punchy (quase-clipping, EDM/club) (conceito público do manual)",
+    "iZotope Ozone Maximizer — soft clip + limiting multibanda (só a banda do pico recua) (conceito público)",
+    "Waves L3 — maximizer multibanda (um threshold, atenuação repartida por banda) e LANDR High/Open, eMastered Punchy (conceitos públicos)"
+  ],
+  "format": "reborn-mastering-preset",
+  "id": "dubstep-alto",
+  "master_bus": {
+    "clip_bypass": false,
+    "clip_drive_db": 2.5,
+    "clip_knee_db": 3.0,
+    "enabled": true,
+    "eq_bypass": false,
+    "eq_hpf_hz": 30.0,
+    "eq_peak2_freq_hz": 3000.0,
+    "eq_peak2_gain_db": 0.0,
+    "eq_peak_freq_hz": 400.0,
+    "eq_peak_gain_db": -2.5,
+    "eq_shelf_freq_hz": 12000.0,
+    "eq_shelf_gain_db": 2.0,
+    "glue_attack_ms": 10.0,
+    "glue_bypass": false,
+    "glue_makeup_db": 1.0,
+    "glue_ratio": 2.0,
+    "glue_release_ms": 250.0,
+    "glue_threshold_db": -12.0,
+    "img_bypass": false,
+    "img_mono_hz": 150.0,
+    "img_width": 1.15,
+    "lim_bypass": false,
+    "lim_ceiling_club_db": -1.0,
+    "lim_ceiling_stream_db": -2.0,
+    "lim_input_db": 0.5,
+    "lim_release_ms": 100.0,
+    "lim_target": "Club",
+    "lim_true_peak": true,
+    "mb_attack_ms": 40.0,
+    "mb_bypass": false,
+    "mb_gain_db": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mb_ratio": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "mb_release_ms": 400.0,
+    "mb_threshold_db": [
+      -12.0,
+      -12.0,
+      -12.0
+    ],
+    "mb_xover_high_hz": 1000.0,
+    "mb_xover_low_hz": 120.0,
+    "preset": "Dubstep",
+    "sat_bypass": false,
+    "sat_drive_db": 3.0,
+    "sat_mix": 0.45
+  },
+  "name": "Dubstep Alto",
+  "style": "dubstep",
+  "variant": "alto",
+  "version": 1
+}
