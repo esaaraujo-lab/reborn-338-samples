@@ -202,10 +202,14 @@
   "bass": 48,
   "blip": 24,
   "drums": 24,
-  "total": 96,
+  "total": 218,
   "index": "Midi/patterns.json",
   "patterns": "Midi/midi",
   "tool": "Midi/tools/hardtechno_midi_db.py",
-  "index_csv": "Midi/patterns.csv"
+  "index_csv": "Midi/patterns.csv",
+  "produtores": 61,
+  "produtores_index": "Midi/produtores-midi.json",
+  "bass_produtor": 61,
+  "blip_produtor": 61
  }
 }

@@ -58,3 +58,12 @@ para agentes lerem sem varrer a árvore.
 ## Árvore massiva de produção (corpus medido)
 
 Master navegável: `skills/producao-techno-arvore` (3216 únicos techno/vertentes + referências DnB/hard + artistas). Vertentes: `producao-schranz`, `producao-acid-303`, `producao-minimal-techno`, `producao-techno-classico`, `producao-hardcore-electro`. Artistas: `producao-meho`, `producao-method-in-the-madness`. Famílias: `producao-dnb-two-step`, `producao-halftime-85`, `producao-four-floor-melodico`, `producao-pedal-grave-303`, `producao-drums-808-909`, `producao-hard-150-158`, `producao-estrutura-automacao`.
+
+## Banco MIDI por produtor/vertente (incorporado às máquinas)
+
+122 linhas de baixo completas originais no estilo (61 produtores/vertentes
+× 303-2 grave + 303-1 acid/blip), 8 compassos, accent=velocity, slide=legato,
+knobs/FX por item em `produtores-midi.json`. Arquivos em
+`midi/bass-produtor/<vertente>/` e `midi/blip-produtor/<vertente>/`.
+Total do banco: 218 .mid (96 anteriores + 122). Assinatura/timbre, não
+transcrição de faixa protegida.

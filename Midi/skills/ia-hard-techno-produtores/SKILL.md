@@ -182,3 +182,5 @@ produtor aqui (família/era/peso) → receita da vertente em `producao-*`
 (3216 únicos techno/vertentes, 49 mEHO, 44 Method, 21 K's Groove).
 PETDuo medido em `ia-pet-duo-hardtechno`; método/regra de ouro em
 `ia-producao-musical` §6. Produtor é referência de técnica, nunca cópia.
+
+Banco MIDI por produtor: 122 linhas completas (303-2+303-1) em reborn-338-samples `Midi/midi/bass-produtor/` + `blip-produtor/`, índice `Midi/produtores-midi.json` com knobs/FX por item.

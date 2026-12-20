@@ -148,3 +148,5 @@ neo-rave + `produtores-classicos.md`: Detroit/Berlin/minimal/acid clássico/
 atual, obrigatórios PETDuo/O.B.I./Liebing/Cristian Varela/DJ Mahatma) ↔
 vertente `producao-*` ↔ receita ↔ corpus medido. PETDuo em
 `ia-pet-duo-hardtechno`.
+
+Banco MIDI por produtor: 122 linhas completas (303-2+303-1) em reborn-338-samples `Midi/midi/bass-produtor/` + `blip-produtor/`, índice `Midi/produtores-midi.json` com knobs/FX por item.
