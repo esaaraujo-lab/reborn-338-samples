@@ -24,7 +24,9 @@ medições agregadas — sem melodias/samples copiados de artistas.
 5. **Produzir/corrigir** — `skills/reborn-correcao-masterizacao-rbs`
    (analisar o conjunto, kits diferentes de propósito resolvidos na mix,
    masterização por voz medida, versões DJ + normal),
-   `skills/ia-producao-musical`, `skills/ia-motores-externos`,
+   `skills/reborn-masterizacao-voz-kits-mods` (kit x mod medido por voz,
+   mod antigo -> peca masterizada), `skills/ia-producao-musical`,
+   `skills/ia-motores-externos`,
    `skills/ia-mp3-midi`.
 6. **Banco MIDI** — `skills/ia-hard-techno-midi-db` + `midi/` abaixo.
 

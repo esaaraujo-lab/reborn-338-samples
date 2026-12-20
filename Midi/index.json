@@ -78,6 +78,11 @@
       "path": "Midi/skills/reborn-correcao-masterizacao-rbs/SKILL.md"
     },
     {
+      "name": "reborn-masterizacao-voz-kits-mods",
+      "branch": "producao",
+      "path": "Midi/skills/reborn-masterizacao-voz-kits-mods/SKILL.md"
+    },
+    {
       "name": "ia-producao-musical",
       "branch": "producao",
       "path": "Midi/skills/ia-producao-musical/SKILL.md"
