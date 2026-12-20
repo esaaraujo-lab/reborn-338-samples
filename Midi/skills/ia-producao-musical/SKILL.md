@@ -8,13 +8,59 @@ description: "Fluxo executável de motores externos → baixo MIDI → .rbs e mo
 Fluxo executável de motores externos → baixo MIDI → `.rbs` e mods: skill
 `ia-motores-externos` + `tools/motores-externos/pipeline.py`.
 
-Criada 13/12/2026 por decisão de produção: buscar skills de produção musical existentes para Claude e adaptar ao Reborn. Contexto dele: criação de música por IA muda a skill de manipulação manual para **engenharia de comandos + curadoria sonora** — modelos Lyria (Google), Suno, Udio, Riffusion, Stable Audio, ElevenLabs Music; habilidades: prompt musical com metatags/estrutura, stems e pós-produção híbrida, inpainting/extensão, direção artística/curadoria.
+Criada 13/12/2026 por decisão de produção: buscar skills de produção musical existentes para Claude e adaptar ao Reborn. Contexto: criação de música por IA muda a skill de manipulação manual para **engenharia de comandos + curadoria sonora** — modelos Lyria (Google), Suno, Udio, Riffusion, Stable Audio, ElevenLabs Music; habilidades: prompt musical com metatags/estrutura, stems e pós-produção híbrida, inpainting/extensão, direção artística/curadoria.
 
 ## Regra-mãe no Reborn (não negociável)
 
 - **Offline-first**: o motor da Reborn AI (`ia-patterns`, standalone + web) gera pattern/arranjo completo sem chave e sem nuvem. Modelo externo é **opcional** (`ia-apis-opcionais`), nunca requisito; VST fora do escopo de IA.
 - **Música escrita, não só gerada**: o que entra no Reborn vira nota/pattern/sample editável (`.rbs`/`.rbse`, MIDI exportável em 1 clique). Áudio gerado fora só entra como sample/stem curado, com origem/licença registradas — nunca sample de fábrica licenciado (Ableton/Kontakt/BFD/Reason) no repo.
 - **Teoria decide antes do prompt**: estilo + BPM + tonalidade/escala + código Camelot antes de gerar qualquer coisa (`reborn-teoria-musical` §10: Círculo de Quintas + Roda de Camelot 1A–12B; `ia-estilos` e aprofundamentos `ia-techno`/`ia-hard-techno`/`ia-drum-and-bass`). Prompt sem tonalidade gera material que não casa com kit/mod/303.
+
+## Regra de ouro irrevogável da produção (20/12/2026)
+
+**Produção perfeita, sem soar escrita por IA.** Vale para toda faixa gerada,
+adaptada ou corrigida no Reborn — não só PETDuo/hard techno. Quem ouve tem
+de ouvir uma faixa de produtor, não uma grade: técnica impecável por baixo,
+decisões humanas por cima. Esta é a regra canônica; `ia-patterns`,
+`ia-hard-techno` e `ia-pet-duo-hardtechno` aplicam, não redefinem.
+
+1. **Nunca a grade de 8.** Proibido trocar pattern religiosamente a cada
+   8 compassos, e proibido todas as máquinas trocarem juntas. Frases
+   irregulares (3/5/7/11/13 compassos), duração diferente por máquina
+   (303-1, 303-2, 808, 909, 707 dessincronizadas), break curto fora da
+   grade, retorno antecipado ou atrasado 1–3 compassos. Intro/outro DJ
+   longos continuam (mixagem), mas por dentro a frase respira irregular.
+2. **Contagem de tempo pelo estudo, não pelo molde.** A duração de cada
+   frase/seção vem das skills dos artistas, músicas, sets e DJs estudados
+   (`ia-hard-techno-produtores`, `ia-pet-duo-hardtechno`, `ia-estilos`,
+   psicologia de pista) — onde o artista de referência segura, corta ou
+   antecipa — nunca de um template fixo de blocos iguais.
+3. **Knobs das 303 perfeitos e vivos.** Automação assimétrica a cada
+   1–3 compassos (cutoff, resonance, env_mod, decay, accent), trajetória
+   seguindo a energia da seção com variação, nunca degrau igual repetido.
+   303 grave e com peso; fina/aguda é defeito.
+4. **Bassline fiel quando é remix/adaptação.** A linha de baixo da música
+   de referência entra o mais próxima possível do original (função,
+   pedal, antecipações, slides/accents) adaptada aos dois 303 — remix
+   perfeito reconhece a original sem copiar sample/vocal da gravação.
+   Kits são os indicados para a faixa, um por máquina quando
+   forem pedidos kits diferentes.
+5. **Micro-variação humana.** Level/velocity das vozes, fills que não se
+   repetem idênticos, tensão que sobe e alivia em tempos desiguais.
+   Repetição hipnótica é do gênero; previsibilidade de relógio, não.
+6. **QC antes de entregar (medir, não declarar):** listar os compassos de
+   troca de pattern por máquina e provar zero troca múltipla de 8 como
+   regra e zero sincronia total entre máquinas; conferir automação dos
+   knobs 303 (assimétrica, sem degrau repetido); conferir bassline contra
+   a referência; ouvir/renderizar e só então entregar. Faixa que muda a
+   cada 8 patterns volta para refazer, sem discussão.
+7. **Padrão dos produtores do estilo, iterando até a mesma energia**
+   (20/12/2026): toda música segue os padrões medidos do PETDuo e
+   dos demais produtores do estilo compilados nas skills (BPM, espectro,
+   steps, arranjo, LUFS/TP — ex.: `ia-pet-duo-hardtechno` §4/§10/§11).
+   Comparar antes/depois medido contra esses alvos, iterar e só declarar
+   "mesma energia" com os números dentro do alvo; fora do alvo, declarar
+   o desvio exato em vez de aprovar no ouvido da máquina.
 
 ## Fontes auditadas (13/12/2026) — o que foi adaptado de cada uma
 
@@ -49,12 +95,12 @@ Vale para Suno/Udio/Lyria/Stable Audio/Riffusion/ElevenLabs — e, por analogia,
 
 - Toda nota sugerida/gerada sai com **nome + oitava + número MIDI**; lista de notas é conferida por código (script/validador), nunca digitada de memória. Convenção de oitava declarada (MIDI 60 = C4 científico; Ableton mostra C3 — declarar qual está em uso).
 - **Checklist duro de validação** do pattern gerado: todas as partes pitched na mesma tonalidade/escala declarada; baixo no registro certo (sub/kick afinados na tônica, `reborn-teoria-musical` §8/§10); sem semitom colado sem motivo (dissonância intencional de estilo ≠ defeito — `ia-techno`/`ia-hard-techno` distinguem); velocity com variação humana, não tudo 127 (accent 127 é do 303, não da bateria inteira).
-- **Camelot manda na compatibilidade**: kit, mod, pattern do 303 e take externo declaram código Camelot + tônica + modo; transição segura = mesmo código, ±1, relativo maior/menor; salto +2 é subida de energia deliberada. Sample tonal cataloga nota fundamental + tuning (análise sample a sample, decisão de produção 13/12).
+- **Camelot manda na compatibilidade**: kit, mod, pattern do 303 e take externo declaram código Camelot + tônica + modo; transição segura = mesmo código, ±1, relativo maior/menor; salto +2 é subida de energia deliberada. Sample tonal cataloga nota fundamental + tuning (análise sample a sample).
 
 ## 3. Stems e pós-produção híbrida
 
 - IA externa raramente entrega mix pronta: o fluxo é **gerar → separar stems → curar → montar no Reborn/DAW**.
-- **Separação local** (Demucs `htdemucs` 4 stems: drums/bass/other/vocals; `htdemucs_6s` +guitar/piano; `htdemucs_ft` qualidade máxima; `--two-stems vocals` para acapella/instrumental). Local = sem upload do material do artista, sem conta. Antes de pitch-tracking/áudio→MIDI, separar primeiro (tracker em mix cheia segue o elemento mais alto).
+- **Separação local** (Demucs `htdemucs` 4 stems: drums/bass/other/vocals; `htdemucs_6s` +guitar/piano; `htdemucs_ft` qualidade máxima; `--two-stems vocals` para acapella/instrumental). Local = sem upload de material, sem conta. Antes de pitch-tracking/áudio→MIDI, separar primeiro (tracker em mix cheia segue o elemento mais alto).
 - **Destino dos stems no Reborn**: drums → lanes do kit 707/mod (após análise sample a sample: key/BPM/loudness, trim, AIFF puro, sem duplicata); bass/other → referência de pattern via `ia-mp3-midi`; vocal → chop de sample. Stem com artefato metálico de IA não entra — curadoria descarta (§4).
 - **Pós-produção**: EQ/compressão/substituir timbre fraco na DAW ou nas strips/master do Reborn (`reborn-masterizacao`); loudness por destino declarado, medido, não chutado.
 - **Direitos**: stem de música de terceiro é material de estudo/remix privado; publicar exige direito sobre a fonte. Origem registrada no catálogo sempre.
@@ -82,10 +128,199 @@ Vale para Suno/Udio/Lyria/Stable Audio/Riffusion/ElevenLabs — e, por analogia,
 
 Nenhum deles entra no caminho crítico: sem conta/chave/crédito, o Reborn gera igual pelo motor local. Chave, se um dia usada, só pelo cofre (`ia-apis-opcionais`).
 
+## 6. Produção prática Hard Drum & Bass no Reborn (20/12/2026)
+
+Capítulo de método das frentes Terracotta/Eb@ss/4-Binha e da faixa nova do
+aka Terracota. O estilo em si (marchas, kits mesclados, espectro-alvo,
+clímax empilhado) mora em `ia-hard-drums-bass`; aqui mora o **procedimento
+de produção**: analisar referência → transplantar/adaptar → recriar/auditar
+drums → arquitetar o clímax → QC medido → entrega. A regra de ouro acima
+vale inteira e não é redefinida aqui.
+
+### 6.1 Analisar faixa de referência por todas as partes
+
+Nenhuma faixa entra como referência sem ficha completa. Para cada `.rbs`
+candidato (ex.: catálogo K's Groove — 21 faixas em
+catálogo de songs do projeto), extrair e registrar:
+
+| Parte | O que medir/registrar |
+|---|---|
+| Identidade | título/INFO (USRI), autor, mod (GLOB), arquivo e hash |
+| Global | BPM, shuffle, nº de compassos, duração, loop |
+| Tom | tônica/modo/escala das notas 303 usadas, código Camelot, nota do pedal |
+| 303-1 e 303-2 (separadas) | patterns usados (slots), notas/slides/accents, registro (grave/aguda), função (pedal, riff, resposta, blip), automações TRAK (pattern ctrl 1 + knobs ctrl 2–8) |
+| 808 e 909 (separadas) | patterns usados, steps por voz (kick/snare/hats/toms/clap…), função (dono do grave, break, metal, cola), automações |
+| Estrutura | mapa compasso a compasso: onde cada máquina troca de pattern, entra/sai, mutes; compassos de troca por máquina (a matéria-prima do QC §6.6) |
+| Energia | onde está o pico/clímax da referência, o que falta antes dele de propósito |
+
+**Critério DnB vs. outro estilo** (declarar por faixa, não por nome de
+pasta): BPM 170–176 (jungle clássico 160–170), chassi two-step/break
+picado com snare em 2 e 4 (ou snare no 3 = halftime), baixo andando na
+metade da velocidade da bateria, sub+reese/pedal grave — detalhe em
+`ia-drum-and-bass` §"O chassi". Faixa fora do critério não é descartada:
+entra na ficha como "não-DnB" com o motivo (BPM, chassi four-on-floor,
+303 protagonista etc.) e pode servir de referência do lado hard. BPM
+sozinho nunca classifica estilo.
+
+Saída da análise: tabela comparativa das referências + 2–4 princípios
+extraídos (o que o artista faz com frases, onde segura/corta/antecipa —
+regra de ouro item 2), antes de compor qualquer pattern.
+
+> **Achados pendentes (frentes de 20/12/2026, não fabricar números):** a
+> ficha medida das K's Groove de DnB e a análise comparada de drums
+> Eb@ss/4-Binha/Terracotta entram nesta seção quando as frentes
+> reportarem — tabela de BPM/tom/chassi por faixa e steps por voz. Até lá,
+> o método acima é a receita; nenhum número de cabeça.
+
+### 6.2 Transplante de patterns 303 entre músicas, adaptando
+
+Caso-tipo: patterns do 303-2 da Eb@ss no 303-1 da Terracotta. Mecânica da
+cópia (slots, TRAK em tempo absoluto, knobs ao vivo) está em
+`reborn-copiar-patterns` — aqui, a adaptação musical:
+
+1. **Declarar origem e destino**: máquina origem → máquina destino, BPM e
+   tom/Camelot dos dois lados, função que a linha terá no destino.
+2. **Adaptar ao tom/escala do destino, não colar cego**: transpor para a
+   tônica do destino quando os tons diferem; corrigir nota fora da escala
+   destino para o grau vizinho da escala preservando função (pedal continua
+   pedal, antecipação continua antecipação) — ex. histórico Terracotta
+   C menor 5A: E natural→Eb, C#→C nos patterns usados. Correção declarada
+   nota a nota no relatório; dissonância intencional de estilo (b2 frígio,
+   trítono em célula — `ia-drum-and-bass` harmonia) não é "corrigida".
+3. **Adaptar ao BPM/chassi**: pattern nascido em outro BPM mantém os steps,
+   mas densidade, slides e decay são reouvidos no BPM destino; linha que
+   corria nota a nota sobre bateria rápida vira pedal/resposta esparsa se o
+   chassi destino é DnB (baixo na metade da velocidade).
+4. **Um dono do grave por seção**: 303-1 transplantada e 303-2 residente
+   não disputam o sub. Definir por seção quem é pedal grave e quem é
+   resposta/acento (oitava acima, esparsa, delay dedicado só nela —
+   `ia-hard-drums-bass` kits mesclados). As duas graves juntas só no
+   clímax, afinadas no mesmo centro tonal.
+5. **Automação viaja junto, reancorada**: TRAK da origem é tempo absoluto;
+   ao transplantar, remapear os eventos para os compassos equivalentes do
+   arranjo destino (não cair sweep de clímax no meio da intro) e redesenhar
+   a trajetória dos knobs assimétrica 1–3 compassos (regra de ouro item 3).
+   Mute de enable da origem não transplanta sem decisão registrada — pode
+   silenciar kick/baixo por trechos longos no destino.
+6. **Fidelidade quando é remix** (regra de ouro item 4): função, pedal,
+   antecipações, slides/accents reconhecíveis; adaptação muda tom/registro/
+   encaixe, não apaga a identidade da linha.
+
+### 6.3 Análise comparada de drums e fusão com o nosso hardtechno
+
+Comparar drums de referências (caso Eb@ss × 4-Binha × Terracotta) voz a
+voz, não "a bateria" em bloco:
+
+- **Por máquina e por voz**: steps de kick/snare/hats fechado/aberto/
+  clap/toms/ride em cada pattern usado; quem é dono do grave, quem marca
+  2 e 4, quem faz o metal contínuo, onde estão ghost hits e fills.
+- **Chassi de cada uma**: two-step/break (DnB), four-on-floor (hard),
+  halftime/ponte; BPM e shuffle; como cada uma constrói tensão (densidade,
+  filtro, mute) e onde está o pico dela.
+- **Fusão Hard DnB**: escolher por seção qual chassi manda e qual vira
+  camada (break com high-pass ~200 Hz sob kick hard dono; rumble hard fora
+  quando o kick DnB manda — `ia-hard-drums-bass`). Kits diferentes por
+  máquina são de propósito (808 lado DnB × 909 lado hard, ou inverso
+  declarado); briga de grave resolve em mix/master por voz, nunca trocando
+  o kit indicado para a faixa.
+- **Nosso hardtechno entra medido**: espectro/steps/energia alvo de
+  `ia-pet-duo-hardtechno` §4/§5 e subestilos de `ia-hard-techno`; o lado
+  DnB entra pelos subestilos de `ia-drum-and-bass`. Fusão sem alvo medido
+  dos dois lados vira média dos dois — o estilo é a tensão entre eles.
+- PCF em drums suave e leve sempre (ressonância/amount baixos); PCF forte
+  em bateria é defeito conhecido, não caráter.
+
+### 6.4 Recriar a 909 num estilo novo × manter a 808 com auditoria de timing
+
+Duas operações diferentes, não confundir:
+
+- **Recriar (909 Hard DnB)**: patterns novos escritos no chassi do estilo
+  (não é trocar kit nem copiar pattern DnB/hard pronto): kick dono ou
+  camada conforme a seção, snare/clap e metal com função declarada, fills
+  que não se repetem idênticos, trocas de pattern dessincronizadas das
+  outras máquinas (frases 3/5/7/11/13). Kit indicado fica; o que muda é o
+  desenho dos steps e das automações.
+- **Manter com auditoria (808 como está)**: kit e patterns intactos; só
+  revisão de timing passo a passo — cada hit conferido contra a grade do
+  compasso/BPM/shuffle da faixa, pattern a pattern usado no arranjo.
+  Corrigir **só** o passo fora do tempo, com evidência registrada
+  (compasso/passo/voz, antes→depois). Se estiver tudo no tempo, declarar
+  provado com a conferência feita e **não mexer** — "revisar" não autoriza
+  redesenhar. Antecipação intencional de estilo (ex. bass steps 3/7/11/15
+  do lado hard) é desenho, não erro de timing: distinguir pelo padrão
+  repetido e pela função, e registrar a distinção.
+
+### 6.5 Arquitetura do clímax único perfeito
+
+- **Um clímax só, construído**: antes dele sempre falta alguma coisa de
+  propósito (uma máquina fora, filtro fechado, grave sem o dono final).
+  Se tudo toca o tempo todo, não há clímax — há volume.
+- **Arco**: tensão (densidade/filtro/automação subindo em tempos desiguais)
+  → respiro curto fora da grade (silêncio, halftime de poucos compassos,
+  vocal/pad sozinho — nunca breakdown longo de festival) → drop/clímax
+  empilhado (as duas marchas juntas, um kick dono, pedal+reese afinados,
+  707 cola no topo — desenho em `ia-hard-drums-bass` §Arranjo) → alívio e
+  outro. Troca de marcha acontece na ponte/respiro, não no meio da frase.
+- **Frases irregulares por máquina** (regra de ouro item 1): durações
+  3/5/7/11/13 dessincronizadas entre 303-1, 303-2, 808, 909, 707; retorno
+  antecipado/atrasado 1–3 compassos; o compasso do clímax é consequência
+  do arco estudado, não do próximo múltiplo de 8/16/32.
+- **Knobs vivos até o pico**: automação 303 assimétrica a cada 1–3
+  compassos seguindo a energia da seção, abrindo para o clímax e aliviando
+  depois — nunca degrau igual repetido (item 3).
+- **Versão DJ ~7 min**: intro/outro longos para mixar (strip até
+  kick+hats ou break+sub), por dentro a frase respira irregular; versão
+  normal sem intro/outro estendidos quando pedida. Nome do arquivo declara
+  o tipo (DJ Mix/Normal Mix), nunca "corrigida".
+
+### 6.6 QC medido antes de entregar (analisar → iterar)
+
+Medir, não declarar (regra de ouro itens 6–7). Checklist da entrega Hard
+DnB, com números no relatório:
+
+- [ ] Compassos de troca de pattern listados por máquina; **zero** troca
+      múltipla de 8 como regra e zero sincronia total entre máquinas.
+- [ ] Clímax localizado (compasso) e único; o que falta antes dele dito.
+- [ ] Notas transplantadas conferidas na escala destino; correções fora da
+      escala listadas; um dono do grave por seção, grave mono conferido.
+- [ ] 909 recriada no estilo (função por voz) e 808 auditada: passos fora
+      do tempo corrigidos com evidência, ou "no tempo, intacta" provado.
+- [ ] Espectro/LUFS/TP medidos contra o alvo do estilo
+      (`ia-hard-drums-bass` som; PETDuo §4/§10 quando o lado hard manda),
+      sem clipping; desvio fora do alvo declarado exato, não aprovado.
+- [ ] Render de prova declarando método e limite: **stems ≠ rack
+      dedicado** — render por stems não ouve FX dedicado/master por máquina
+      como o app toca; prova pela cadeia real quando disponível e, sempre,
+      **ouvido final no app/APK é o QC final**. Render limpo prova
+      pipeline, não prova música (§4 item 5).
+- [ ] Fora de qualquer item: volta para iterar analisar→corrigir antes de
+      entregar, sem entregar "quase".
+
+### 6.7 Entrega
+
+- **Nome único e completo** do arquivo, sem nome de artista quando a pasta
+  já é do artista/aka (ex. `Terracota.rbs` na pasta Terracota); versão DJ/
+  normal declarada no nome quando houver as duas.
+- **Direitos/INFO**: autor/aka e copyright no INFO conforme o pedido (ex.
+  nome do artista/aka), **sem site** nos campos de info/mod e sem a
+  palavra "corrigida" nem equivalente — só o tipo da faixa/versão.
+- **Pasta do artista/aka** no rb-songs (paralela às existentes, ex.
+  pasta do aka ao lado das demais pastas de aka), visível para
+  APK/apps; commit/push só com ordem expressa e confirmação no remoto.
+- **RB40 stock-compatível**: `.rbs` válido que abre no ReBirth original
+  sem erro; chunks extras do Reborn (kit/master/FX dedicado) ignoráveis
+  pelo stock, nunca quebrando o arquivo.
+- Entrega completa no mesmo pacote: `.rbs` baixável com nome final +
+  render de prova + QC medido (§6.6) + o que mudou por máquina. Nada de
+  só-ouvir nem nome curto para caçar depois.
+
 ## Skills relacionadas
 
 - `ia-master` — roteador da Reborn AI (esta skill registrada lá).
 - `ia-estilos`, `ia-techno`, `ia-hard-techno`, `ia-drum-and-bass` — estilo/BPM/baixo/303 e harmonização por slot.
+- `ia-hard-drums-bass` — o estilo Hard Drum & Bass (marchas, kits, clímax); §6 aqui é o procedimento de produção dele.
+- `ia-pet-duo-hardtechno`, `ia-hard-techno-produtores` — alvos medidos do lado hard (espectro/steps/energia).
+- `reborn-copiar-patterns` — mecânica de copiar slots/TRAK/knobs entre músicas (§6.2 é a adaptação musical).
 - `reborn-teoria-musical` §10 — Círculo de Quintas + Roda de Camelot (teoria central única; aqui só aplicação).
 - `reborn-musica-eletronica`, `reborn-psicologia-musical` — sound design/mix e arco de energia.
 - `ia-patterns`, `ia-mp3-midi`, `ia-apis-opcionais` — motor, MP3→MIDI, APIs opcionais.
