@@ -141,7 +141,7 @@ vale inteira e não é redefinida aqui.
 
 Nenhuma faixa entra como referência sem ficha completa. Para cada `.rbs`
 candidato (ex.: catálogo K's Groove — 21 faixas em
-catálogo de songs do projeto), extrair e registrar:
+`KsGroove-*.rbs` na coleção de músicas), extrair e registrar:
 
 | Parte | O que medir/registrar |
 |---|---|
@@ -166,11 +166,20 @@ Saída da análise: tabela comparativa das referências + 2–4 princípios
 extraídos (o que o artista faz com frases, onde segura/corta/antecipa —
 regra de ouro item 2), antes de compor qualquer pattern.
 
-> **Achados pendentes (frentes de 20/12/2026, não fabricar números):** a
-> ficha medida das K's Groove de DnB e a análise comparada de drums
-> Eb@ss/4-Binha/Terracotta entram nesta seção quando as frentes
-> reportarem — tabela de BPM/tom/chassi por faixa e steps por voz. Até lá,
-> o método acima é a receita; nenhum número de cabeça.
+> **Ficha medida K's Groove (20/12/2026):** das 21 faixas, só **4 são
+> DnB** pelo critério declarado (BPM ≥160, ou halftime 85 com snare
+> two-step, ou mod Drum & Bass): Terracotta 170 BPM/285 compassos (909
+> two-step bd `X.....X.X.....X`, sd beats 2/4; 808 só open hat em 8avos;
+> 303-2 pedal C 212/329 notas, slides 164; 303-1 resposta Eb/F/G),
+> Spatial Reality e Snowfall 85 halftime (129/127 compassos, pedal C +
+> Eb/G, slides ~50%), Eden's Secret 60 BPM com mod DnB (70 compassos,
+> pedal C 189/313, vizinho C#). As outras **17 são 100–142 BPM
+> four-on-floor** (house/trance/techno da época) — analisadas e
+> descartadas como fonte DnB, sem apagar a ficha. Lições extraídas:
+> centro tonal menor com pedal na tônica, slides em ~50% das notas,
+> 303-2 grave segura a harmonia e 303-1 responde oitava acima, troca de
+> pattern de drum a cada 1–2 compassos (fill constante), 808 como camada
+> de hats/ghost e 909 como esqueleto kick/snare.
 
 ### 6.2 Transplante de patterns 303 entre músicas, adaptando
 
@@ -202,6 +211,17 @@ cópia (slots, TRAK em tempo absoluto, knobs ao vivo) está em
    a trajetória dos knobs assimétrica 1–3 compassos (regra de ouro item 3).
    Mute de enable da origem não transplanta sem decisão registrada — pode
    silenciar kick/baixo por trechos longos no destino.
+**Caso medido Eb@ss → Terracotta (20/12/2026):** o 303-2 da Eb@ss usa
+um único pattern (A1) a música inteira, tune 27 (−7 semitons), soando
+B–C–C#. Adaptado a C menor uma oitava acima do grave residente:
+**B→A#, C#→D#** (célula C–A#–D# da Terracotta), ritmo/contorno/slides
+fiéis, zero nota fora da escala nos 6 patterns novos derivados (A1
+principal, A2 resposta, A3 esparso de build, A4 ácido de clímax, A5
+turnaround, A6 halftime). Entra filtrado no compasso 94, sai 129, volta
+no clímax 132, sai 195; automação de knobs assimétrica a cada 1–3
+compassos, 50 pontos. O 303-2 residente ficou byte-idêntico à base —
+transplante não toca quem já é dono do grave.
+
 6. **Fidelidade quando é remix** (regra de ouro item 4): função, pedal,
    antecipações, slides/accents reconhecíveis; adaptação muda tom/registro/
    encaixe, não apaga a identidade da linha.
@@ -227,7 +247,21 @@ voz, não "a bateria" em bloco:
   `ia-pet-duo-hardtechno` §4/§5 e subestilos de `ia-hard-techno`; o lado
   DnB entra pelos subestilos de `ia-drum-and-bass`. Fusão sem alvo medido
   dos dois lados vira média dos dois — o estilo é a tensão entre eles.
-- PCF em drums suave e leve sempre (ressonância/amount baixos); PCF forte
+**Esqueleto medido Eb@ss/4-Binha/Terracotta (20/12/2026):** as três
+compartilham o mesmo esqueleto — **909 two-step bd steps 0/10 + sd beats
+2/4**, hats 16avos (Eb@ss 180 BPM; 4-Binha 190 BPM com 808 quase vazia
+como camada e troca 808/909 em ciclo 1+3 compassos; Terracotta 170 BPM
+two-step completo). **808 = camada de hats/ghost**, nunca segundo dono
+do grave; o grave é a 303 em pedal C (Eb@ss pedal quase total, cutoff
+vivo com 829+620 eventos de automação; 4-Binha pedal C com vizinhos
+E/F/G#). Nosso hardtechno medido (Atomic Cannon/Black Tie PETDuo/Leave
+My Body PETDuo): 155–158 BPM, 909 four-on-floor dono, oh offbeat, 808
+camada hats, 303-2 pedal grave saw (cutoff ~42) + 303-1 acid square
+(cutoff ~88, reso ~98), master ~92. Fusão aplicada na faixa Terracota:
+**808 lado DnB × 909 lado hard, um kick dono por seção** — na seção
+hard/clímax a 808 vira break sem bd; na seção DnB a 909 só faz metal,
+sem kick.
+- PCF em drums suave e leve sempre (na Terracotta, 35/25/45 virou regra) (ressonância/amount baixos); PCF forte
   em bateria é defeito conhecido, não caráter.
 
 ### 6.4 Recriar a 909 num estilo novo × manter a 808 com auditoria de timing
@@ -250,6 +284,18 @@ Duas operações diferentes, não confundir:
   do lado hard) é desenho, não erro de timing: distinguir pelo padrão
   repetido e pela função, e registrar a distinção.
 
+**Caso medido (20/12/2026):** a 909 da base tinha patterns **length 10**
+— polimetria contra o compasso; recriada com **8 patterns novos length
+16** (two-step, two-step ghost, halftime ponte, build hard, clímax
+four-on-floor, variação, fill, esparso) e marchas declaradas por trecho
+(DnB 19–82, halftime 83–115, build 116–127, HARD 131–143, volta DnB,
+HARD curto 160–169, halftime/esparso no outro). A 808 da mesma faixa foi
+auditada e **provada no tempo sem mexer**: 16 patterns usados, todos
+length 16, shuffle desligado, 100% dos eventos de pattern/enabled no
+início do compasso, nenhum passo fora do tempo — patterns e song
+byte-idênticos à base. Length ≠ 16 em pattern de drum é o primeiro
+suspeito quando a bateria "anda" contra o compasso.
+
 ### 6.5 Arquitetura do clímax único perfeito
 
 - **Um clímax só, construído**: antes dele sempre falta alguma coisa de
@@ -268,6 +314,17 @@ Duas operações diferentes, não confundir:
 - **Knobs vivos até o pico**: automação 303 assimétrica a cada 1–3
   compassos seguindo a energia da seção, abrindo para o clímax e aliviando
   depois — nunca degrau igual repetido (item 3).
+**Dois clímax medidos (20/12/2026):** Terracotta x Eb@ss — respiro no
+compasso **130** (só o grave 303-2 segura), drop escalonado **131**
+(909 hard + break 808) e **132** (303-1 ácido), clímax **131–143**,
+único empilhamento four-on-floor hard sob break DnB; RMS do render
+build −27,0 → respiro −30,9 → clímax −25,8 dBFS. Faixa nova Terracota
+(297 compassos/6:59, intro/outro DJ) — arco intro ponte → DnB →
+halftime → HARD → breakdown curto → build → tensão → **clímax único
+219–232** com entradas escalonadas **219/220/221/222** → descompressão
+→ outro; clímax é a seção mais alta medida (RMS −25,4 vs DnB −33,4,
+HARD −27,8 na mesma escala). Entrada escalonada compasso a compasso,
+nunca tudo junto no mesmo compasso.
 - **Versão DJ ~7 min**: intro/outro longos para mixar (strip até
   kick+hats ou break+sub), por dentro a frase respira irregular; versão
   normal sem intro/outro estendidos quando pedida. Nome do arquivo declara
@@ -293,6 +350,17 @@ DnB, com números no relatório:
       como o app toca; prova pela cadeia real quando disponível e, sempre,
       **ouvido final no app/APK é o QC final**. Render limpo prova
       pipeline, não prova música (§4 item 5).
+**QC real das duas faixas (20/12/2026):** gaps de troca múltiplos de 8
+= **zero** por máquina nas duas; trocas coincidentes 303-1×909 = zero
+(Terracotta x Eb@ss) e sincronia total só no compasso 0 (Terracota).
+Iteração de nível é parte do QC, não vergonha: 1ª renderização clipou
+(TP +0,39, 16.749 amostras) → master 82→69 → render final pico −1,67
+dBFS, 0 clipadas, −21,78 LUFS cru, MP3 de prova −11,02 LUFS/TP −0,31;
+na Terracota, −27 LUFS/TP −6,7 → TP +1,05 (clip) → final −21,5 LUFS
+cru/TP −1,15 sem clipping. Limite declarado dos dois renders: o `orb`
+antigo não aplica RKIT por máquina nem MBUS/master do app — LUFS cru
+baixo não é a faixa quieta no APK; declarar sempre, nunca "provado"
+pelo render.
 - [ ] Fora de qualquer item: volta para iterar analisar→corrigir antes de
       entregar, sem entregar "quase".
 
@@ -305,7 +373,7 @@ DnB, com números no relatório:
   nome do artista/aka), **sem site** nos campos de info/mod e sem a
   palavra "corrigida" nem equivalente — só o tipo da faixa/versão.
 - **Pasta do artista/aka** no rb-songs (paralela às existentes, ex.
-  pasta do aka ao lado das demais pastas de aka), visível para
+  `songs/<artista>/Terracota/` ao lado das outras pastas de aka), visível para
   APK/apps; commit/push só com ordem expressa e confirmação no remoto.
 - **RB40 stock-compatível**: `.rbs` válido que abre no ReBirth original
   sem erro; chunks extras do Reborn (kit/master/FX dedicado) ignoráveis

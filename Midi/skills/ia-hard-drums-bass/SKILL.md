@@ -57,3 +57,12 @@ Opiniao: sim, criar — e o kit de mod e onde o estilo vira tocavel sem montar p
 
 ## Ver tambem
 `ia-drum-and-bass` · `ia-dnb-artistas-djs` · `ia-dnb-kits` (250 kits) · `ia-hard-kits` (196 kits) · `ia-hard-techno` · `ia-hard-techno-produtores` · `ia-pet-duo-hardtechno` · `ia-producao-musical` (regra de ouro) · `reborn-masterizacao-voz-kits-mods`.
+
+## Achados medidos (20/12/2026 — Terracotta x Eb@ss + faixa nova Terracota)
+Procedimento completo em `ia-producao-musical` §6; aqui só o que o estilo aprendeu:
+- **K's Groove DnB = 4/21** (Terracotta 170 + Spatial Reality/Snowfall halftime 85 + Eden's Secret mod DnB); as outras 17 são 100–142 BPM four-on-floor. Referência DnB se declara por critério (BPM ≥160 / halftime two-step / mod DnB), nunca por nome de pasta.
+- **Esqueleto que se repete** em Eb@ss/4-Binha/Terracotta: 909 two-step bd steps 0/10 + sd beats 2/4, 808 camada hats/ghost, pedal C com slides ~50%, 303-2 grave segura a harmonia e 303-1 responde oitava acima.
+- **Um kick dono provado nas duas faixas:** 808 lado DnB × 909 lado hard; no clímax a 808 vira break sem bd sob o four-on-floor da 909 (Terracota, clímax único 219–232, entradas escalonadas 219/220/221/222) e na seção DnB a 909 só faz metal, sem kick.
+- **Clímax escalonado, nunca tudo junto:** respiro 130 → drop 131 (909 hard + break 808) → 132 (303-1 ácido), clímax 131–143 (Terracotta x Eb@ss). RMS sobe build → respiro cai → clímax é a seção mais alta medida nas duas.
+- **Length de pattern de drum ≠ 16 = polimetria** contra o compasso (909 antiga length 10); recriar length 16, auditar a máquina que fica e não mexer se estiver provada no tempo.
+- QC das duas: zero gaps múltiplos de 8 por máquina, zero trocas coincidentes; render `orb` sem RKIT/MBUS é limite declarado, ouvido no app é o QC final.
