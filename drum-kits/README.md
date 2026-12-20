@@ -49,7 +49,7 @@ Script: `tools/drum-kits-mastered/build_index.py` no repo do Reborn 338
 
 ## Pack assado (2026-12-20)
 
-Todos os kits 808/909 (764 kits, 30.419 slots, 10.833 samples únicos)
+Todos os kits 808/909 (788 kits, 31.499 slots, 10.833 samples únicos)
 com a masterização por voz **assada no sample** do pack — mesmo DSP do
 app (DC fora, HPF 1 polo, gain, soft-clip tanh, teto −0,3 dBFS), só os
 bytes do SSND mudam (chunks INST/MARK de loop intactos). Todo slot do
@@ -57,3 +57,12 @@ bytes do SSND mudam (chunks INST/MARK de loop intactos). Todo slot do
 parâmetro ativos juntos. Mod `.rbm` cru carregado direto segue recebendo
 o treatment do índice embutido do app. Kits 707 não entraram: já nascem
 masterizados/afinados por lane (BD −3, hats −9..−10,5 dB medianos).
+
+## Hard Drum & Bass (2026-12-20)
+
+24 kits novos do estilo Hard Drum & Bass (`Hard Drum & Bass - <nome>`,
+12 Camelot 1A-12A x 2 orientacoes: 808 DnB x 909 hard e inverso, pais
+do mesmo Camelot). Os slots apontam para os samples assados do pack
+dos kits pais (treatment [0,0,0], sem retratar) e os `.rbm`
+correspondentes estao no repo de mods — mod novo ja nasce
+masterizado, e o app baixa os samples do pack sem precisar do `.rbm`.

@@ -28,7 +28,12 @@ medições agregadas — sem melodias/samples copiados de artistas.
    mod antigo -> peca masterizada), `skills/ia-producao-musical`,
    `skills/ia-motores-externos`,
    `skills/ia-mp3-midi`.
-6. **Banco MIDI** — `skills/ia-hard-techno-midi-db` + `midi/` abaixo.
+6. **Kits por estilo** — `skills/ia-dnb-kits` (250 kits DnB,
+   um arquivo por kit), `skills/ia-hard-kits` (196 kits hard),
+   `skills/ia-hard-drums-bass` (estilo novo: 24 mods
+   `Hard Drum & Bass - <nome>`, 12 Camelot x 2 orientacoes,
+   samples do pack ja masterizados por voz).
+7. **Banco MIDI** — `skills/ia-hard-techno-midi-db` + `midi/` abaixo.
 
 ## Banco MIDI (`midi/`)
 

@@ -113,6 +113,11 @@
    "path": "Midi/skills/ia-dnb-kits/SKILL.md"
   },
   {
+   "name": "ia-hard-kits",
+   "branch": "kits",
+   "path": "Midi/skills/ia-hard-kits/SKILL.md"
+  },
+  {
    "name": "ia-hard-drums-bass",
    "branch": "estilo",
    "path": "Midi/skills/ia-hard-drums-bass/SKILL.md"
