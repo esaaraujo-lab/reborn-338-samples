@@ -1,0 +1,128 @@
+---
+name: producao-dnb-two-step
+description: Produção Reborn 338 de DnB two-step 170–190 BPM a partir de análise medida (20/12/2026) — esqueleto 909, papel do 808, baixo 303 em pedal, ghost/fill, clímax e QC. Usar ao gerar ou corrigir faixa DnB/Hard DnB no Reborn 338.
+---
+
+# Produção DnB two-step — 170–190 BPM (Reborn 338)
+
+Receita reutilizável medida, não gosto genérico: os patterns-tipo abaixo
+vêm de faixas analisadas em 20/12/2026. Método, regra de ouro e QC geral
+vivem em `ia-producao-musical` §6 — aqui só o que é próprio do two-step.
+Estilo fusão: `ia-hard-drums-bass`. Base do gênero: `ia-drum-and-bass`.
+Contraste com o four-floor: `ia-hard-techno` e
+`producao-four-floor-melodico`. Geração de patterns: `ia-patterns`.
+Irmãs: `producao-halftime-85` (metade da velocidade),
+`producao-pedal-grave-303` (baixo), `producao-drums-808-909` (kits),
+`producao-hard-150-158` (ponte hard), `producao-estrutura-automacao`
+(arranjo/automação em detalhe).
+
+## 1. Casos medidos (a fonte da receita)
+
+| Caso | BPM/compassos | Esqueleto medido |
+|---|---|---|
+| Terracotta | 170 / 285 | 909 bd `X.....X.X.....X`, sd `....X.....X.....` (beats 2/4), ch `X.x.X.x.X.x.X.x.`; 808 só oh `x.x.x.x.x.x.x.x.` |
+| Eb@ss | 180 / 235 | 909 bd `X.........X.....`, sd beats 2/4, ch em 16avos; 808 sd 2/4 + ch em contratempo + oh em 8avos |
+| 4-Binha | 190 / 250 | Mesmo esqueleto, bd nos steps 0/10; 808 quase vazia; troca 808/909 em ciclo 1+3 |
+| Nord B@ss | 160 / 235 | Ponte: 303s do Eb@ss verbatim, mas 909 em four-floor |
+
+Agregado KS DnB (n=4): 303-2 em pedal mediano de 62%, slides ~51%,
+808 bd sempre vazio. K's Groove entra como referência do conjunto
+medido; os números acima são os que sustentam cada regra abaixo —
+não extrapolar para além deles sem nova medição.
+
+## 2. Esqueleto two-step (909 manda)
+
+- **Snare nos beats 2 e 4 é a âncora.** É o que define o two-step nos
+  três casos 170–190: sd `....X.....X.....`. Sem isso, vira outra coisa
+  (four-floor do Nord B@ss, 160, é a ponte — não o modelo).
+- **Kick sincopado e econômico:** Terracotta
+  `X.....X.X.....X`; Eb@ss/4-Binha reduzem a bd nos steps 0/10
+  (`X.........X.....`). Receita: começar pelo 0/10; a variante
+  Terracotta entra como pattern de maior movimento, não como padrão
+  de todos os compassos.
+- **Ch em 16avos com acento alternado:** `X.x.X.x.X.x.X.x.`
+  (Terracotta) ou 16avos plenos (Eb@ss). O ch carrega a subdivisão;
+  bd/sd deixam o espaço. Não encher bd para "compensar" — o vazio
+  entre kick e snare é o groove.
+- **808 não tem kick.** Nos 4 casos KS DnB o 808 bd é sempre vazio.
+  Papéis medidos do 808, um por vez conforme o caso:
+  - só oh em 8avos `x.x.x.x.x.x.x.x.` (Terracotta) — ar por cima;
+  - sd dobrando 2/4 + ch em contratempo + oh em 8avos (Eb@ss) —
+    camada completa de reforço;
+  - quase vazia, com troca 808/909 em ciclo 1+3 (4-Binha) — o
+    contraste entre kits vira evento de arranjo.
+- Detalhe de kit/voz por máquina: `producao-drums-808-909`. Aqui a
+  regra é de função: 909 = esqueleto, 808 = camada ou ausência.
+
+## 3. Baixo 303: pedal, metade da velocidade percebida
+
+- **Pedal é o padrão, melodia é exceção.** 303-2 em pedal mediano de
+  62% (KS DnB, n=4); no Eb@ss o pedal em C chega a 94–98%. Receita:
+  uma 303 segura o pedal da tônica enquanto a bateria corre a
+  170–190 — o baixo percebido anda na metade da velocidade da
+  bateria, e é esse contraste que dá peso sem embolar.
+- **Slides ~51%** (KS DnB): slide é linguagem, não enfeite — cerca de
+  metade das notas ligadas, para o pedal respirar como linha e não
+  como repetição seca.
+- A segunda 303 entra com função distinta (resposta, variação de
+  registro ou reforço), nunca as duas disputando o mesmo pedal no
+  mesmo ritmo. Técnica completa do pedal: `producao-pedal-grave-303`.
+- **Automação de cutoff é estrutural:** Eb@ss soma 829+620 eventos de
+  cutoff nas 303s. Não é um sweep por seção — é movimento contínuo,
+  assimétrico, que faz o pedal evoluir sem trocar de nota. Método e
+  densidade: `ia-producao-musical` §6 e
+  `producao-estrutura-automacao`; aqui fica o fato medido: two-step
+  sem automação de cutoff soa parado mesmo com o esqueleto certo.
+
+## 4. Ghost, fill e variação sem quebrar o esqueleto
+
+- **Ghost entra onde o esqueleto já é vazio:** ch em contratempo
+  (808 do Eb@ss) e oh em 8avos preenchem sem tocar bd/sd. Ghost de
+  snare, se entrar, é camada baixa entre os beats 2/4 — nunca um
+  terceiro snare forte que apague a âncora.
+- **Fill é troca de camada, não enxurrada:** o ciclo 1+3 de troca
+  808/909 (4-Binha) é o fill medido deste repertório — muda o kit,
+  mantém o esqueleto. Usar a troca para marcar fim de frase.
+- **Variar um elemento por vez:** bd 0/10 ↔ variante Terracotta, ou
+  808 entra/sai, ou ch acentuado ↔ 16avos plenos. Trocar tudo junto
+  apaga a identidade do pattern e o ouvinte perde o two-step.
+- Fraseado irregular e dessincronia entre máquinas seguem a regra de
+  ouro de `ia-producao-musical` §6 — não repetir aqui; aplicar.
+
+## 5. Estrutura e clímax
+
+- **Intro:** esqueleto reduzido (ch + oh, ou bd 0/10 sem a camada
+  808) e pedal entrando; o snare 2/4 completo marca a entrada do
+  corpo da faixa.
+- **Corpo:** esqueleto cheio + pedal + automação de cutoff contínua.
+  Energia sobe por camada (808 entra, ch fecha em 16avos), não por
+  acelerar pattern.
+- **Clímax:** combinação máxima medida — 909 cheio, camada 808 ativa
+  (modelo Eb@ss) e cutoff no ponto mais aberto da automação. Se o
+  clímax precisa de mais, trocar o bd para a variante Terracotta
+  antes de adicionar qualquer elemento novo.
+- **Respiro/ponte:** cair para `producao-halftime-85` (metade exata
+  de 170) ou para o four-floor de ponte (modelo Nord B@ss, 160, com
+  as mesmas 303s) em vez de esvaziar o two-step até sumir.
+- **Outro:** retirar camadas na ordem inversa da entrada, pedal por
+  último — espelho da intro para mixagem de DJ (detalhe em
+  `producao-estrutura-automacao`).
+
+## 6. QC específico do two-step
+
+- [ ] Snare forte só nos beats 2/4; nenhum snare extra compete.
+- [ ] 808 bd vazio em todos os patterns (medido: sempre vazio).
+- [ ] Bd econômico: 0/10 como base, variante Terracotta como exceção
+      de movimento — não o contrário.
+- [ ] Pedal da 303-2 na casa do medido (mediana 62%; extremo
+      94–98% só com automação de cutoff à altura, cf. 829+620).
+- [ ] Slides presentes na ordem de ~51%, nem linha seca nem tudo
+      ligado.
+- [ ] Gaps: conferir os intervalos de troca de pattern por máquina
+      (regra de ouro, `ia-producao-musical` §6) — trocas dessincronizadas,
+      sem todas as máquinas mudando juntas em grade regular.
+- [ ] Ciclo 1+3 de troca 808/909, se usado, audível como evento e
+      sem buraco no esqueleto 909.
+- [ ] Ouvir em velocidade real: baixo percebido na metade, bateria
+      correndo — se embolar, tirar camada do 808 antes de mexer no
+      esqueleto.

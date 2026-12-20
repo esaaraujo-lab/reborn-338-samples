@@ -54,3 +54,7 @@ python3 tools/hardtechno_midi_db.py stems <arquivo> <pasta-saida>
 
 `Midi/index.json` lista skills (ramo, caminho) e o banco MIDI para o app e
 para agentes lerem sem varrer a árvore.
+
+## Árvore massiva de produção (corpus medido)
+
+Master navegável: `skills/producao-techno-arvore` (3216 únicos techno/vertentes + referências DnB/hard + artistas). Vertentes: `producao-schranz`, `producao-acid-303`, `producao-minimal-techno`, `producao-techno-classico`, `producao-hardcore-electro`. Artistas: `producao-meho`, `producao-method-in-the-madness`. Famílias: `producao-dnb-two-step`, `producao-halftime-85`, `producao-four-floor-melodico`, `producao-pedal-grave-303`, `producao-drums-808-909`, `producao-hard-150-158`, `producao-estrutura-automacao`.

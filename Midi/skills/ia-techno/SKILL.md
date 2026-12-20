@@ -169,3 +169,7 @@ Usa este checklist na verificação de um mod de techno. "Combina" é o critéri
 - `reborn-teoria-musical` para escalas e modos, acordes e progressões, harmonia, melodia, ritmo e tonalidade do kit.
 - `reborn-musica-eletronica` para síntese, sound design (kicks, basses, leads, pads, efeitos), basslines e mixagem.
 - `reborn-criacao-mods-songs` para o guia prático de criar um mod harmonioso e a demo RBS dele, do zero à validação.
+
+## Árvore de produção medida
+
+Corpus techno/vertentes (3216 únicos) em `producao-techno-arvore` (master) → vertentes/artistas `producao-*`. Estilo aqui, receita medida lá.

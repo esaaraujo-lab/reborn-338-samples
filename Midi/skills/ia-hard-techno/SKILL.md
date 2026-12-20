@@ -179,3 +179,7 @@ Usa este checklist na verificação de um mod de hard techno. "Combina" é o cri
 - `reborn-criacao-mods-songs` para o guia prático de criar um mod harmonioso e a demo RBS dele, do zero à validação.
 - `ia-pet-duo-hardtechno` para a assinatura PETDuo medida em áudio (155 BPM, espectro/steps/arranjo e adaptação ao Reborn) — o alvo concreto dentro deste ramo.
 - `ia-hard-techno-produtores` para a curadoria de 64 produtores + 30 DJs por família (peso/BPM/assinatura/técnica Reborn, kits diferentes por máquina, mix por voz).
+
+## Árvore de produção medida
+
+Schranz em `producao-schranz`, hard 150–158 em `producao-hard-150-158`, master `producao-techno-arvore`.

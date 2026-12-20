@@ -1,0 +1,112 @@
+---
+name: producao-drums-808-909
+description: "Divisão de trabalho 808×909 medida no Reborn 338 (20/12/2026): quem é dono do kick, quem marca 2/4, metal contínuo, ghost/fill, PCF suave e polimetria por length≠16."
+---
+
+# producao-drums-808-909 — Quem faz o quê: 808 × 909
+
+Skill de produção do Reborn 338 a partir de análise medida (20/12/2026).
+Não redefine estilo: aplica a divisão de trabalho entre as duas drum
+machines dentro do que já decidem `ia-producao-musical` §6 (regra de
+ouro e fluxo), `ia-hard-drums-bass`, `ia-drum-and-bass`,
+`ia-hard-techno`, `ia-patterns` e `ia-pet-duo-hardtechno`. Irmãs:
+`producao-dnb-two-step`, `producao-halftime-85`,
+`producao-four-floor-melodico`, `producao-pedal-grave-303`,
+`producao-hard-150-158`, `producao-estrutura-automacao`.
+
+## O que a medição mostrou (não inventar além disto)
+
+### KS / DnB — 909 é o esqueleto, 808 é a camada
+- 909 carrega o esqueleto: bd + sd marcando 2/4.
+- 808 entra como camada de hats e ghost, não como segundo esqueleto.
+- bd da 808 vazio em 11/17 faixas KS e em 4/4 faixas DnB medidas:
+  kick vazio na 808 é o normal nesse repertório, não falta.
+- Receita: se a 909 já diz onde está o pulso, a 808 diz textura,
+  respiro e micro-acentos entre os tempos.
+
+### Black Tie — inverso parcial (hard)
+- 909 four-floor dono do bd: `X...X...X...X...` em 15/16 faixas.
+- sd da 909 vazio em 15/16: a caixa não mora na 909 aqui.
+- ch da 909 com 12 hits: metal denso, quase contínuo.
+- 808 dobra o bd four-floor em 12/16 (camada, não dono) e carrega
+  sd em `..x.....x.......` — dois toques deslocados, não 2/4 cheio.
+- oh da 808 em 16avos: o ar vem da 808, o corpo vem da 909.
+- Detalhe de andamento/303 desse repertório: `producao-hard-150-158`.
+
+### Eb@ss / 4-Binha — 808 quase vazia
+- 808 praticamente vazia: uma máquina só sustenta a bateria.
+- Receita: silêncio de uma máquina é arranjo válido; não preencher
+  por obrigação de usar o rack inteiro.
+
+### Absolute Friday — a exceção que confirma a regra
+- 808 dono do kick e 909 vazia: inversão completa, uma só vez.
+- Usar como troca de seção/cor, não como padrão misturado: ou um
+  dono, ou o outro — nunca os dois disputando o mesmo papel.
+
+## Regras reutilizáveis
+
+### 1. Um kick dono por seção
+- Escolher, por seção, qual máquina é dona do bd. A outra: vazio,
+  dobra declarada (Black Tie 12/16) ou ghost — nunca um segundo
+  desenho de kick competindo no mesmo compasso.
+- Troca de dono só em fronteira de frase, audível como virada;
+  registrar no mapa de compassos (`producao-estrutura-automacao`).
+
+### 2. Quem marca 2/4
+- KS/DnB: sd da 909 marca 2/4, é o esqueleto.
+- Hard Black Tie: sd da 909 vazio (15/16) e sd da 808 deslocado
+  (`..x.....x.......`): o 2/4 some e o four-floor manda.
+- Decidir antes de escrever patterns: 2/4 presente = groove quebrado;
+  2/4 ausente = pista reta. Não misturar os dois sem intenção.
+
+### 3. Metal contínuo tem dono também
+- ch denso (12 hits na 909, Black Tie) ou oh em 16avos (808):
+  um metal contínuo por vez; o outro entra pontual ou cala.
+- Metal contínuo é o relógio fino da faixa: se ele para, é respiro
+  de arranjo, não buraco — marcar onde para e onde volta.
+
+### 4. Ghost e fill moram na camada, não no esqueleto
+- Ghost/fill na máquina-camada (808 no KS/DnB) ou em vozes livres
+  da dona, sem redesenhar bd/sd do esqueleto.
+- Fill que muda o esqueleto vira troca de pattern: tratar como
+  estrutura (`producao-estrutura-automacao`), não como enfeite.
+
+### 5. PCF de drum suave: 35/25/45
+- Valores medidos de referência para PCF suave de bateria:
+  35/25/45. Partir daí e ajustar de ouvido; não endurecer por
+  padrão — drum já tem transiente, PCF é cola, não martelo.
+
+### 6. Length ≠ 16 = polimetria deliberada
+- Caso medido: 909 com length 10 contra o resto em 16 — o pattern
+  gira e realinha sozinho, gerando variação sem escrever patterns.
+- Receita: length curto numa máquina só, as outras em 16; conferir
+  em quantos compassos realinha e se o realinhamento cai num ponto
+  bom da frase. Polimetria nas duas máquinas ao mesmo tempo vira
+  confusão, não groove.
+
+### 7. Auditoria de timing da 808 sem redesenhar
+- Ao importar/corrigir faixa existente, auditar o timing da 808
+  (onde os hits caem) antes de mexer em qualquer pattern.
+- Corrigir desvio é uma coisa; redesenhar o desenho da 808 é outra
+  — redesenho só com ordem explícita, porque a camada/ghost é
+  justamente a assinatura medida dessas faixas.
+
+## QC antes de entregar
+- [ ] Cada seção tem um único kick dono nomeado (909, 808 ou dobra).
+- [ ] 2/4: presente na 909 (KS/DnB) ou ausente/deslocado (hard) —
+      nunca os dois por acidente.
+- [ ] Metal contínuo com um dono; paradas marcadas no mapa.
+- [ ] Ghost/fill sem tocar o esqueleto bd/sd.
+- [ ] PCF de drum partindo de 35/25/45, ajustado de ouvido.
+- [ ] Length≠16 só numa máquina, realinhamento conferido.
+- [ ] 808 vazia/quase vazia aceita como arranjo (Eb@ss/4-Binha),
+      não "corrigida" preenchendo.
+- [ ] Trocas de dono em fronteira de frase irregular, sem cair em
+      múltiplo de 8 por religião (`ia-producao-musical` §6).
+
+## Referências cruzadas
+`ia-producao-musical` §6 (regra de ouro) · `ia-hard-drums-bass` ·
+`ia-drum-and-bass` · `producao-dnb-two-step` · `producao-halftime-85` ·
+`ia-hard-techno` · `ia-pet-duo-hardtechno` · `ia-patterns` ·
+`producao-four-floor-melodico` · `producao-pedal-grave-303` ·
+`producao-hard-150-158` · `producao-estrutura-automacao`.

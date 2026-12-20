@@ -121,6 +121,81 @@
    "name": "ia-hard-drums-bass",
    "branch": "estilo",
    "path": "Midi/skills/ia-hard-drums-bass/SKILL.md"
+  },
+  {
+   "name": "producao-acid-303",
+   "branch": "producao",
+   "path": "Midi/skills/producao-acid-303/SKILL.md"
+  },
+  {
+   "name": "producao-dnb-two-step",
+   "branch": "producao",
+   "path": "Midi/skills/producao-dnb-two-step/SKILL.md"
+  },
+  {
+   "name": "producao-drums-808-909",
+   "branch": "producao",
+   "path": "Midi/skills/producao-drums-808-909/SKILL.md"
+  },
+  {
+   "name": "producao-estrutura-automacao",
+   "branch": "producao",
+   "path": "Midi/skills/producao-estrutura-automacao/SKILL.md"
+  },
+  {
+   "name": "producao-four-floor-melodico",
+   "branch": "producao",
+   "path": "Midi/skills/producao-four-floor-melodico/SKILL.md"
+  },
+  {
+   "name": "producao-halftime-85",
+   "branch": "producao",
+   "path": "Midi/skills/producao-halftime-85/SKILL.md"
+  },
+  {
+   "name": "producao-hard-150-158",
+   "branch": "producao",
+   "path": "Midi/skills/producao-hard-150-158/SKILL.md"
+  },
+  {
+   "name": "producao-hardcore-electro",
+   "branch": "producao",
+   "path": "Midi/skills/producao-hardcore-electro/SKILL.md"
+  },
+  {
+   "name": "producao-meho",
+   "branch": "producao",
+   "path": "Midi/skills/producao-meho/SKILL.md"
+  },
+  {
+   "name": "producao-method-in-the-madness",
+   "branch": "producao",
+   "path": "Midi/skills/producao-method-in-the-madness/SKILL.md"
+  },
+  {
+   "name": "producao-minimal-techno",
+   "branch": "producao",
+   "path": "Midi/skills/producao-minimal-techno/SKILL.md"
+  },
+  {
+   "name": "producao-pedal-grave-303",
+   "branch": "producao",
+   "path": "Midi/skills/producao-pedal-grave-303/SKILL.md"
+  },
+  {
+   "name": "producao-schranz",
+   "branch": "producao",
+   "path": "Midi/skills/producao-schranz/SKILL.md"
+  },
+  {
+   "name": "producao-techno-arvore",
+   "branch": "producao",
+   "path": "Midi/skills/producao-techno-arvore/SKILL.md"
+  },
+  {
+   "name": "producao-techno-classico",
+   "branch": "producao",
+   "path": "Midi/skills/producao-techno-classico/SKILL.md"
   }
  ],
  "midi": {
