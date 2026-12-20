@@ -46,3 +46,14 @@ Medido por slot: peak, RMS, crest, centroide espectral, fração sub-60 Hz, DC.
 
 Script: `tools/drum-kits-mastered/build_index.py` no repo do Reborn 338
 (usa `orb mod unpack`, paralelo, só leitura dos mods).
+
+## Pack assado (2026-12-20)
+
+Todos os kits 808/909 (764 kits, 30.419 slots, 10.833 samples únicos)
+com a masterização por voz **assada no sample** do pack — mesmo DSP do
+app (DC fora, HPF 1 polo, gain, soft-clip tanh, teto −0,3 dBFS), só os
+bytes do SSND mudam (chunks INST/MARK de loop intactos). Todo slot do
+índice v2 está com `treatment: [0, 0, 0]`: nunca tratamento assado e
+parâmetro ativos juntos. Mod `.rbm` cru carregado direto segue recebendo
+o treatment do índice embutido do app. Kits 707 não entraram: já nascem
+masterizados/afinados por lane (BD −3, hats −9..−10,5 dB medianos).
