@@ -18,6 +18,7 @@ resumo rápido de BPM/baixo/bumbo/303 por estilo vive em `ia-estilos`.
   Reborn por ato.
 - `djs.md` — **30 DJs** (linhas `| D01 |` … `| D30 |`): técnica de set,
   seleção, energia e tradução para arranjo/Live PA.
+- `produtores-classicos.md` — **expansão mega skill (20/12/2026)**: obrigatórios verificados (PETDuo, O.B.I., Chris Liebing, Cristian Varela, DJ Mahatma = Andreas Wiegand → Andomat 3000) + Detroit pioneiros, Berlin/dub, minimal/microhouse/romeno, acid clássico, hardgroove/Espanha e atual — cada um com ramo do corpus .rbs (`producao-*`).
 - Este `SKILL.md` — método de contagem, mapa de famílias, matriz de tradução
   por máquina e regras de kit/mix por voz.
 
@@ -170,3 +171,14 @@ Guias de gênero e listas usados para conferir famílias, BPM e nomes
 - PETDuo oficial (formação, 4 decks, Cause Records): https://petduo.com/
 - Técnica de rumble (cadeia reverb→distorção→filtro→sidechain):
   https://crystalkarat.com/blog/techno-rumble-kick
+
+## Mega skill ramificada: produtor ↔ vertente ↔ receita ↔ corpus
+
+Índice navegável completo em `producao-techno-arvore`. Rota: escolher
+produtor aqui (família/era/peso) → receita da vertente em `producao-*`
+(schranz/acid/minimal/clássico/hardcore-electro/hard-150-158) → transversal
+(`producao-pedal-grave-303`, `producao-drums-808-909`,
+`producao-estrutura-automacao`) → corpus medido que prova o trait
+(3216 únicos techno/vertentes, 49 mEHO, 44 Method, 21 K's Groove).
+PETDuo medido em `ia-pet-duo-hardtechno`; método/regra de ouro em
+`ia-producao-musical` §6. Produtor é referência de técnica, nunca cópia.

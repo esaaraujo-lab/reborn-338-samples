@@ -140,3 +140,11 @@ Perguntar nesta ordem, ouvindo a referência ou a intenção:
   declarar não é.
 - Ouvir a faixa inteira antes de declarar pronta; QC de trecho
   não aprova estrutura.
+
+## Ramo produtores (mega skill)
+
+`ia-hard-techno-produtores` (64 hard/schranz/industrial/hardgroove/acid/
+neo-rave + `produtores-classicos.md`: Detroit/Berlin/minimal/acid clássico/
+atual, obrigatórios PETDuo/O.B.I./Liebing/Cristian Varela/DJ Mahatma) ↔
+vertente `producao-*` ↔ receita ↔ corpus medido. PETDuo em
+`ia-pet-duo-hardtechno`.
