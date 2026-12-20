@@ -315,3 +315,11 @@ Procedimento completo em `reborn-correcao-masterizacao-rbs`; alvos daqui:
   partitura de nenhuma faixa); sets medidos em janelas de 4 min.
 - Atualizar esta skill quando nova era/BPM aparecer no canal: repetir o
   método do §2 e registrar a data — assinatura é medida, não memória.
+
+## Bibliotecas conectadas (kits × MIDI stems × patterns)
+
+1. Kits/samples: reborn-338-samples `drum-kits/` + índice drum-kits (788 kits tocáveis), `ia-hard-kits` (196), `ia-dnb-kits` (250).
+2. MIDI stems por máquina: reborn-338-samples `Midi/midi/` (bass/blip/drums + bass-produtor/blip-produtor/drums-808/909/707), índices `Midi/index.json`, `Midi/produtores-midi.json`, `Midi/stems-midi.json`.
+3. Patterns: `ia-patterns` + receitas `producao-*` do corpus medido. Árvore: `producao-techno-arvore` (A hard `ia-hard-techno`, B `producao-techno-vertentes`, C `ia-drum-and-bass`).
+
+

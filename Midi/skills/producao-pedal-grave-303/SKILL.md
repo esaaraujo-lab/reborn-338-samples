@@ -133,3 +133,10 @@ melódico, hard e extremos). Percentuais são os medidos; não inventar outros.
   contra a tonalidade; nota estranha sem função = corrigir ou remover.
 - Tune deslocado (ex.: −7) registrado; automação de cutoff gravada e
   audível como frase, principalmente no pedal 80% e 95%+.
+
+## Bibliotecas conectadas (kits × MIDI stems × patterns)
+
+1. Kits/samples: reborn-338-samples `drum-kits/` + índice drum-kits (788 kits tocáveis), `ia-hard-kits` (196), `ia-dnb-kits` (250).
+2. MIDI stems por máquina: reborn-338-samples `Midi/midi/` (bass/blip/drums + bass-produtor/blip-produtor/drums-808/909/707), índices `Midi/index.json`, `Midi/produtores-midi.json`, `Midi/stems-midi.json`.
+3. Patterns: `ia-patterns` + receitas `producao-*` do corpus medido. Árvore: `producao-techno-arvore` (A hard `ia-hard-techno`, B `producao-techno-vertentes`, C `ia-drum-and-bass`).
+

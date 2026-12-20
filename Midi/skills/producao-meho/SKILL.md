@@ -144,3 +144,10 @@ O defeito do modelo é o estático total: 9/9 eventos de knob e pattern
 ## 7. Referências cruzadas
 
 `producao-techno-arvore` (mãe), `producao-techno-classico`, `producao-minimal-techno`, `producao-method-in-the-madness` (contraste), `ia-techno`, `ia-producao-musical` §6, `ia-patterns`, `producao-pedal-grave-303`, `producao-drums-808-909`, `producao-estrutura-automacao`, `ia-hard-kits`, `ia-dnb-kits`.
+
+## Bibliotecas conectadas (kits × MIDI stems × patterns)
+
+1. Kits/samples: reborn-338-samples `drum-kits/` + índice drum-kits (788 kits tocáveis), `ia-hard-kits` (196), `ia-dnb-kits` (250).
+2. MIDI stems por máquina: reborn-338-samples `Midi/midi/` (bass/blip/drums + bass-produtor/blip-produtor/drums-808/909/707), índices `Midi/index.json`, `Midi/produtores-midi.json`, `Midi/stems-midi.json`.
+3. Patterns: `ia-patterns` + receitas `producao-*` do corpus medido. Árvore: `producao-techno-arvore` (A hard `ia-hard-techno`, B `producao-techno-vertentes`, C `ia-drum-and-bass`).
+
