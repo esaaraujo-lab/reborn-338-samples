@@ -165,3 +165,5 @@ Usa este checklist slot a slot. Um item falho é um sample sinalizado para troca
 - `reborn-musica-eletronica` — síntese, sound design e mixagem; o reese e o sub em detalhe.
 - `reborn-criacao-mods-songs` — guia prático de criar um mod harmonioso e a demo dele; usa esta skill para o kit DnB.
 - `reborn-psicologia-musical` — tensão, drops e arco de energia; o arranjo da demo DnB.
+
+- `ia-dnb-artistas-djs` artistas/DJs/sets; `ia-dnb-kits` 250 kits individuais; `ia-hard-drums-bass` estilo novo Hard Techno x DnB.

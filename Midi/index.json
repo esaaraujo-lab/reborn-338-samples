@@ -1,116 +1,131 @@
 {
-  "version": 1,
-  "root": "Midi",
-  "skills": [
-    {
-      "name": "ia-estilos",
-      "branch": "estilo",
-      "path": "Midi/skills/ia-estilos/SKILL.md"
-    },
-    {
-      "name": "ia-hard-techno",
-      "branch": "estilo",
-      "path": "Midi/skills/ia-hard-techno/SKILL.md"
-    },
-    {
-      "name": "ia-techno",
-      "branch": "estilo",
-      "path": "Midi/skills/ia-techno/SKILL.md"
-    },
-    {
-      "name": "ia-drum-and-bass",
-      "branch": "estilo",
-      "path": "Midi/skills/ia-drum-and-bass/SKILL.md"
-    },
-    {
-      "name": "ia-hard-techno-produtores",
-      "branch": "artistas",
-      "path": "Midi/skills/ia-hard-techno-produtores/SKILL.md"
-    },
-    {
-      "name": "ia-pet-duo-hardtechno",
-      "branch": "artistas",
-      "path": "Midi/skills/ia-pet-duo-hardtechno/SKILL.md"
-    },
-    {
-      "name": "ia-303-completa",
-      "branch": "303",
-      "path": "Midi/skills/ia-303-completa/SKILL.md"
-    },
-    {
-      "name": "ia-synth-303",
-      "branch": "303",
-      "path": "Midi/skills/ia-synth-303/SKILL.md"
-    },
-    {
-      "name": "ia-tb303-roland",
-      "branch": "303",
-      "path": "Midi/skills/ia-tb303-roland/SKILL.md"
-    },
-    {
-      "name": "ia-manual-rebirth",
-      "branch": "303",
-      "path": "Midi/skills/ia-manual-rebirth/SKILL.md"
-    },
-    {
-      "name": "ia-patterns",
-      "branch": "303",
-      "path": "Midi/skills/ia-patterns/SKILL.md"
-    },
-    {
-      "name": "reborn-teoria-musical",
-      "branch": "teoria-pista",
-      "path": "Midi/skills/reborn-teoria-musical/SKILL.md"
-    },
-    {
-      "name": "reborn-psicologia-musical",
-      "branch": "teoria-pista",
-      "path": "Midi/skills/reborn-psicologia-musical/SKILL.md"
-    },
-    {
-      "name": "dj-dnb-psicologia-pista",
-      "branch": "teoria-pista",
-      "path": "Midi/skills/dj-dnb-psicologia-pista/SKILL.md"
-    },
-    {
-      "name": "reborn-correcao-masterizacao-rbs",
-      "branch": "producao",
-      "path": "Midi/skills/reborn-correcao-masterizacao-rbs/SKILL.md"
-    },
-    {
-      "name": "reborn-masterizacao-voz-kits-mods",
-      "branch": "producao",
-      "path": "Midi/skills/reborn-masterizacao-voz-kits-mods/SKILL.md"
-    },
-    {
-      "name": "ia-producao-musical",
-      "branch": "producao",
-      "path": "Midi/skills/ia-producao-musical/SKILL.md"
-    },
-    {
-      "name": "ia-motores-externos",
-      "branch": "producao",
-      "path": "Midi/skills/ia-motores-externos/SKILL.md"
-    },
-    {
-      "name": "ia-mp3-midi",
-      "branch": "producao",
-      "path": "Midi/skills/ia-mp3-midi/SKILL.md"
-    },
-    {
-      "name": "ia-hard-techno-midi-db",
-      "branch": "midi",
-      "path": "Midi/skills/ia-hard-techno-midi-db/SKILL.md"
-    }
-  ],
-  "midi": {
-    "bass": 48,
-    "blip": 24,
-    "drums": 24,
-    "total": 96,
-    "index": "Midi/patterns.json",
-    "patterns": "Midi/midi",
-    "tool": "Midi/tools/hardtechno_midi_db.py",
-    "index_csv": "Midi/patterns.csv"
+ "version": 1,
+ "root": "Midi",
+ "skills": [
+  {
+   "name": "ia-estilos",
+   "branch": "estilo",
+   "path": "Midi/skills/ia-estilos/SKILL.md"
+  },
+  {
+   "name": "ia-hard-techno",
+   "branch": "estilo",
+   "path": "Midi/skills/ia-hard-techno/SKILL.md"
+  },
+  {
+   "name": "ia-techno",
+   "branch": "estilo",
+   "path": "Midi/skills/ia-techno/SKILL.md"
+  },
+  {
+   "name": "ia-drum-and-bass",
+   "branch": "estilo",
+   "path": "Midi/skills/ia-drum-and-bass/SKILL.md"
+  },
+  {
+   "name": "ia-hard-techno-produtores",
+   "branch": "artistas",
+   "path": "Midi/skills/ia-hard-techno-produtores/SKILL.md"
+  },
+  {
+   "name": "ia-pet-duo-hardtechno",
+   "branch": "artistas",
+   "path": "Midi/skills/ia-pet-duo-hardtechno/SKILL.md"
+  },
+  {
+   "name": "ia-303-completa",
+   "branch": "303",
+   "path": "Midi/skills/ia-303-completa/SKILL.md"
+  },
+  {
+   "name": "ia-synth-303",
+   "branch": "303",
+   "path": "Midi/skills/ia-synth-303/SKILL.md"
+  },
+  {
+   "name": "ia-tb303-roland",
+   "branch": "303",
+   "path": "Midi/skills/ia-tb303-roland/SKILL.md"
+  },
+  {
+   "name": "ia-manual-rebirth",
+   "branch": "303",
+   "path": "Midi/skills/ia-manual-rebirth/SKILL.md"
+  },
+  {
+   "name": "ia-patterns",
+   "branch": "303",
+   "path": "Midi/skills/ia-patterns/SKILL.md"
+  },
+  {
+   "name": "reborn-teoria-musical",
+   "branch": "teoria-pista",
+   "path": "Midi/skills/reborn-teoria-musical/SKILL.md"
+  },
+  {
+   "name": "reborn-psicologia-musical",
+   "branch": "teoria-pista",
+   "path": "Midi/skills/reborn-psicologia-musical/SKILL.md"
+  },
+  {
+   "name": "dj-dnb-psicologia-pista",
+   "branch": "teoria-pista",
+   "path": "Midi/skills/dj-dnb-psicologia-pista/SKILL.md"
+  },
+  {
+   "name": "reborn-correcao-masterizacao-rbs",
+   "branch": "producao",
+   "path": "Midi/skills/reborn-correcao-masterizacao-rbs/SKILL.md"
+  },
+  {
+   "name": "reborn-masterizacao-voz-kits-mods",
+   "branch": "producao",
+   "path": "Midi/skills/reborn-masterizacao-voz-kits-mods/SKILL.md"
+  },
+  {
+   "name": "ia-producao-musical",
+   "branch": "producao",
+   "path": "Midi/skills/ia-producao-musical/SKILL.md"
+  },
+  {
+   "name": "ia-motores-externos",
+   "branch": "producao",
+   "path": "Midi/skills/ia-motores-externos/SKILL.md"
+  },
+  {
+   "name": "ia-mp3-midi",
+   "branch": "producao",
+   "path": "Midi/skills/ia-mp3-midi/SKILL.md"
+  },
+  {
+   "name": "ia-hard-techno-midi-db",
+   "branch": "midi",
+   "path": "Midi/skills/ia-hard-techno-midi-db/SKILL.md"
+  },
+  {
+   "name": "ia-dnb-artistas-djs",
+   "branch": "artistas",
+   "path": "Midi/skills/ia-dnb-artistas-djs/SKILL.md"
+  },
+  {
+   "name": "ia-dnb-kits",
+   "branch": "kits",
+   "path": "Midi/skills/ia-dnb-kits/SKILL.md"
+  },
+  {
+   "name": "ia-hard-drums-bass",
+   "branch": "estilo",
+   "path": "Midi/skills/ia-hard-drums-bass/SKILL.md"
   }
+ ],
+ "midi": {
+  "bass": 48,
+  "blip": 24,
+  "drums": 24,
+  "total": 96,
+  "index": "Midi/patterns.json",
+  "patterns": "Midi/midi",
+  "tool": "Midi/tools/hardtechno_midi_db.py",
+  "index_csv": "Midi/patterns.csv"
+ }
 }
