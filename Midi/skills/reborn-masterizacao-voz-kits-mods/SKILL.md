@@ -72,12 +72,21 @@ Medir peak/RMS/crest/centroide/sub-60/DC de cada slot presente
    nenhuma lane sumiu e nenhum kit foi trocado; ouvido no app é o QC
    final (render de prova pode não reproduzir a cadeia real).
 
-Piloto provado 20/12/2026: 12 mods antigos completos (≥40 slots),
-536 samples masterizados com manifesto peak antes/depois, em
-`~/workspace/mods-kits-masterizacao/piloto/`. Escala para os 317 kits
-antigos é rodar o mesmo script sem o corte do piloto — publicar no pack
-é decisão separada (dobra o índice se virar alias; assar muda o hash de
-todos os samples).
+Piloto 20/12/2026: 12 mods antigos, 536 samples. **Aplicado a todos
+20/12/2026 (ordem expressa)**: 764 kits 808/909 (317 antigos + 447
+novos), 30.419 slots, 10.833 samples únicos assados e publicados no
+pack (9 lotes + índice, commit final `78e2f15`), `treatment [0,0,0]`
+em todo slot, crus removidos do pack, índice ao vivo conferido
+(raw + jsDelivr). DSP idêntico ao `treat_audio` do app (DC fora, HPF
+1 polo alpha=rc/(rc+dt), gain, tanh k=1+3·drive/tanh(k), teto
+−0,3 dBFS) e só bytes do SSND mudam — COMM/INST/MARK (loop) e bytes
+após o FORM intactos; script `mods-kits-masterizacao/assar_todos.py`
+(shards + `--merge`). Peak mediano −5,03 → −1,71 dB, máximo −0,3.
+707 fora: já masterizada/afinada por lane na criação (BD −3, hats
+−9..−10,5 dB medianos medidos) — retratar destruiria o headroom dela.
+Cuidado provado: escrita concorrente do mesmo hash entre shards gerou
+19 arquivos zerados — QC de tamanho/sha de TODOS os refs antes de
+publicar, reparo a partir do cru.
 
 ## 5. Regras que não quebram
 
