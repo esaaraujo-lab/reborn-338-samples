@@ -201,6 +201,11 @@
    "name": "producao-techno-vertentes",
    "branch": "producao",
    "path": "Midi/skills/producao-techno-vertentes/SKILL.md"
+  },
+  {
+   "name": "producao-elton-matic",
+   "branch": "producao",
+   "path": "Midi/skills/producao-elton-matic/SKILL.md"
   }
  ],
  "midi": {

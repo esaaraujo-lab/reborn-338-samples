@@ -74,3 +74,7 @@ A: `skills/ia-hard-techno` + produtores. B: `skills/producao-techno-vertentes`.
 C: `skills/ia-drum-and-bass` + `produtores-dnb.md`. Stems por máquina:
 `midi/bass-produtor|blip-produtor|drums-808|909|707/` (581 .mid no banco).
 Toda skill liga kits (drum-kits) × MIDI stems (Midi/) × patterns (ia-patterns).
+
+## Ramo Black Tie + kits especiais (20/12/2026)
+
+`skills/producao-elton-matic` — catalogo proprio medido (109 RBS unicos, familias Black Tie/Method/DnB/K's Groove), indice `drum-kits/index.json` (802 kits: 788 mods + 14 especiais `listed:true` por ramo A hard/schranz/PETDuo, B techno/acid/minimal, C DnB two-step/halftime, Hard DnB, mEHO/Method; samples do pack masterizado, treatment [0,0,0]). Kits por maquina sao intencionais — resolver na mix/master por voz, nunca trocar.
