@@ -20,6 +20,13 @@ File names are cleaned from the originals (pack prefix and generic words
 removed, key/BPM kept when the original had it, e.g. `kick-01.wav`,
 `snare-vresh.wav`, `bass-loop-150bpm-8.wav`).
 
+## Production skills + MIDI bank
+
+[`Midi/`](Midi/README.md) — unified, branched music-production skills
+(styles, hard-techno producers/DJs, 303, theory/Camelot, correction +
+per-voice mastering) and a 96-pattern MIDI bank (48 bass 303, 24 blips,
+24 drums) with `Midi/index.json`.
+
 ## Contents — hard-techno (2026-12-05)
 
 | Type | Files | Size |

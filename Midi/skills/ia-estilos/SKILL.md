@@ -1,0 +1,336 @@
+---
+name: ia-estilos
+description: "Taxonomia profunda de música eletrônica do Reborn 338: catalogar RBS/mods e gerar patterns por estilo/subestilo — BPM, groove/bumbo, baixo, papel da 303, harmonia/Camelot, sinais de catalogação (pasta/USRI/nome/sinal do mod), armadilhas, confiança e resíduo. Famílias: house, techno, trance, DnB/jungle, breakbeat/big beat, electro, IDM/ambient/downtempo, hardcore/gabber/hardstyle, hard techno/schranz, dubstep/riddim, UK garage/2-step, hip-hop/trip-hop, synthwave/EBM/industrial, disco/funk edits."
+---
+
+# ia-estilos — Taxonomia de estilos (Reborn AI)
+
+Skill-mapa dos estilos: serve a dois usos — **catalogar** RBS/mods da coleção
+(estilo + subestilo + confiança) e **gerar** patterns no motor (`ia-patterns`:
+preset de escala, densidade, swing, padrão de bumbo, papel da 303; o prompt
+leva estilo + BPM + artistas — `ia-arquitetura`). Aprofundamentos sem duplicar:
+techno → `ia-techno`; hard techno/schranz/hardcore → `ia-hard-techno`;
+DnB/jungle (14 subestilos, sound design, checklist por slot) →
+`ia-drum-and-bass`; escalas/modos/Camelot → `reborn-teoria-musical` §10;
+cadeias de master por estilo → `reborn-masterizacao` (`estilos/`); síntese/mix
+→ `reborn-musica-eletronica`.
+
+## Regras de catalogação (valem antes das tabelas)
+
+1. **BPM nunca atribui estilo sozinho** — é apoio, nunca prova. Faixas se
+   sobrepõem (quase tudo vive entre 120–150) e há ambiguidade metade/dobro
+   (DnB 174 = 87; dubstep 140 = 70; downtempo 90 = 180). Quem decide é o
+   **groove do bumbo + desenho do baixo**; BPM só confirma ou levanta dúvida.
+2. **Ordem de evidência:** pasta da coleção → USRI (nome/autor/comentário do
+   arquivo) → nome do arquivo → sinal do mod (samples, kits, patterns,
+   densidade, distorção) → BPM como apoio. Sinal forte de groove vence
+   keyword fraca de nome; keyword explícita de subestilo ("schranz", "goa",
+   "jungle") vence BPM fora da faixa típica.
+3. **Schranz é Hard Techno** (decisão de produção): catalogar como
+   `hard techno / schranz`, nunca como família separada.
+4. **Confiança:** **alta** = 2+ sinais independentes concordam (ex.: pasta +
+   groove, ou keyword + baixo característico); **média** = 1 sinal forte ou
+   2 fracos; **baixa** = só BPM/keyword genérica ("techno", "dance", "rave").
+   **Resíduo** = não fecha: registrar como resíduo com o motivo (sinais
+   conflitantes, groove ambíguo, arquivo corrompido/sem USRI) — **nunca
+   chutar** para fechar a conta. Resíduo relatado > estilo inventado.
+5. **Harmonia/Camelot é tendência, não sinal de catalogação:** lado A (menor,
+   miolo 4A–9A) domina techno/hard/DnB/acid/trance; lado B (maior) e o
+   relativo A↔B aparecem em house/Detroit/disco. Registrar código Camelot +
+   modo ao catalogar kit/mod (método: `reborn-teoria-musical` §10); tonalidade
+   sozinha não classifica nada.
+6. **Papel da 303** (vocabulário fixo p/ geração): **protagonista** (linha é a
+   track), **co-protagonista** (riff que responde ao baixo), **apoio** (riffs
+   curtos/percussivos), **textura** (poucas notas, filtro manda), **ausente**
+   (não forçar 303 onde o estilo não pede — liquid, deep, ambient).
+
+## Árvore de decisão rápida (pelo bumbo)
+
+- **4 no chão** → house / techno / trance / hard / disco (separa pelo baixo e
+  pela densidade: ver armadilhas).
+- **Break quebrado** (amens, loops cortados) → jungle/DnB (170+) ou
+  breakbeat/big beat (110–140).
+- **Two-step / kick sincopado com snare no 2 e 4** → DnB moderno (174),
+  UK garage/2-step (130–140), dubstep half-time (140, snare no 3).
+- **Kick eletro sincopado + snare seco** → electro / EBM / synthwave.
+- **Boom-bap / swing pesado** → hip-hop / trip-hop (80–100).
+- **Sem bumbo ou bumbo esparso** → ambient / downtempo / chillout / IDM.
+
+## 1. House — 118–130, 4 no chão, clap 2/4, hats no contratempo
+
+| Subestilo | BPM | Groove/bumbo | Baixo | 303 | Harmonia/Camelot |
+|---|---|---|---|---|---|
+| Chicago/classic | 118–126 | 4x4 seco, caixa 909, piano stabs | linha funk curta, oitavas | apoio (acid nasceu aqui) | maior/menor 7, lado B frequente |
+| Deep house | 118–124 | 4x4 macio, hats shuffle, muito espaço | notas longas e redondas, poucas/compasso | ausente/apoio discreto | acordes 7ª/9ª, relativo A↔B |
+| Tech house | 122–128 | 4x4 + percussão latina/tribal, hats abertos contratempo | groove repetitivo, notas curtas sincopadas | riffs curtos percussivos | menor, 1 acorde pedal |
+| Progressive house | 120–128 | 4x4 hipnótico, builds longos, sem drop seco | rolling/off-beat suave, arpejos | textura melódica | menor melódico, progressões i–VI–III–VII |
+| Afro house | 118–124 | 4x4 + percussão africana ao vivo, shakers | sub redondo, frases curtas | ausente | menor dórico, vocais/cantos |
+| Future house | 124–128 | 4x4 com drop de baixo metálico (donk/fm) | baixo FM que "fala" no drop | ausente | menor, drop manda |
+| Acid house | 120–135 | 4x4 cru, caixa simples | a própria 303 é o baixo | **protagonista**, slides longos, acentos fora do tempo, cutoff subindo | 1 nota/escala menor, ressonância alta |
+
+Sinais: keywords `house, deep, tech-house, prog, afro, future, acid house`;
+samples de piano/strings disco, vocal soul/diva, kit 909 limpo. Armadilhas:
+progressive house × progressive trance (trance tem rolling bass semicolcheia e
+build eufórico; prog house é contido) e × melodic techno (techno é mais escuro
+e percussivo); tech house × minimal techno (tech house tem groove funk e
+vocal/percussão latina; minimal é esqueleto).
+
+## 2. Techno — 120–145, 4 no chão pesado (detalhe: `ia-techno`)
+
+| Subestilo | BPM | Groove/bumbo | Baixo | 303 | Harmonia/Camelot |
+|---|---|---|---|---|---|
+| Detroit | 120–135 | 4x4 quente, snare/clap com groove, strings | funk melódico, acordes | linhas melódicas | maior/menor soul, lado B |
+| Berlin | 128–140 | 4x4 cavernoso, reverb de galpão, hats metálicos | nota única/off-beat, rumble | textura escura | menor, 4A–9A |
+| Minimal | 122–132 | esqueleto: kick, click, micro-sons | quase nada, 1–2 notas | textura, poucas notas, muito filtro | pedal menor |
+| Dub techno | 118–128 | 4x4 macio afogado em delay/reverb | sub profundo e lento | ausente (acorde dub é o riff) | acorde menor 7ª com eco |
+| Industrial techno | 130–145 | 4x4 com ruído, metal, distorção | distorcido, repetitivo | ácida agressiva | menor/atonal |
+| Acid techno | 130–145 | 4x4 duro, hats abertos | off-beat curto | **protagonista** rápida e ácida | menor, 1 escala |
+| Hypnotic | 128–140 | loop que gira, percussão tribal sutil | rolling grave contínuo | textura hipnótica | pedal, variação mínima |
+
+Sinais: `techno, detroit, berlin, minimal, dub techno, industrial, acid,
+hypnotic, raw, warehouse`; kit 909 pesado, sem vocal melódico, arranjo por
+camadas. Armadilhas: dub techno × deep house (dub = acorde com delay e
+escuridão, sem groove funk); hypnotic × trance (sem rolling bass de
+semicolcheia nem euforia); industrial techno × EBM (EBM tem baixo sequenciado
+de 16avos e estrutura de canção/voz).
+
+## 3. Trance — 132–150, 4 no chão, rolling bass de semicolcheias
+
+| Subestilo | BPM | Groove/bumbo | Baixo | 303 | Harmonia/Camelot |
+|---|---|---|---|---|---|
+| Uplifting | 136–142 | 4x4 + clap, breakdown pianístico | rolling off-beat | arpejo co-protagonista | menor→relativo maior no breakdown |
+| Progressive trance | 130–138 | 4x4 contido, groove prog | rolling suave | textura melódica | menor, progressão longa |
+| Psytrance | 140–148 | 4x4 seco e preciso, hats fechados | rolling KBBB (kick + 3 baixos) | linhas rápidas hipnóticas, squelch | menor/frígio, 1 nota pedal |
+| Goa | 140–150 | 4x4 orgânico, percussão tribal | rolling melódico | **protagonista** melódica, escalas exóticas | frígio dominante/harmônica menor |
+| Full-on | 142–148 | 4x4 enérgico, drops claros | rolling com paradas | riffs melódicos de festival | menor melódico |
+| Dark psy | 148–160 | 4x4 sombrio, sons de floresta/FX | rolling rápido e grave | textura atonal/FX | menor/atonal |
+
+Sinais: `trance, uplifting, psy, goa, full-on, darkpsy, forest`; supersaw,
+arpejo, breakdown longo. Armadilhas: **trance × techno** (ambos 135–140 4x4:
+trance tem rolling bass semicolcheia + melodia/breakdown; techno tem baixo
+mínimo/off-beat e arranjo por camadas sem euforia); psy × hard trance/hard
+techno (psy mantém KBBB limpo e FX psicodélicos; hard distorce o kick);
+goa × psy moderno (goa é melódico/orgânico anos 90).
+
+## 4. Drum & Bass / Jungle — 160–180 (174), break/two-step (detalhe: `ia-drum-and-bass`)
+
+Resumo (14 subestilos, sound design e checklist por slot na skill irmã):
+jungle (160–170, amen cortado, ragga/sub 808), liquid (170–176, soul/jazz,
+sub melódico), neurofunk (172–178, reese técnico), jump up (172–176, baixo
+wobble cômico), rollers (deep groove contínuo), dancefloor, deep, halftime
+(170/85, half-time), techstep/darkstep (sombrio, industrial), drumfunk
+(breaks editados), atmospheric (pads), ragga jungle, hardstep.
+Baixo: sub grave longo + reese (ver "Baixo arrasador" abaixo). 303: rara —
+quando entra, linha curta e agressiva. Harmonia: menor, 4A–9A; liquid usa
+relativo maior. Sinais: `dnb, d&b, jungle, liquid, neuro, jump up, amen,
+ragga`; break ou two-step é o sinal-mestre.
+Armadilha-mãe: **DnB 170 × hard techno/schranz 160–170** — mesmo BPM, mundos
+opostos: DnB quebra o bumbo (two-step/break, snare forte no 2/4 a 174) e o
+baixo é sub/reese longo; hard techno é 4 no chão com kick distorcido/rumble
+contínuo. Ouvir o kick resolve em 2 compassos. Jungle × DnB moderno: amen
+fatiado + sub 808 + sample ragga = jungle; two-step limpo = DnB.
+
+## 5. Breakbeat / Big Beat — 110–140, break funk/rock em loop
+
+Bumbo: break quebrado (não 4x4), caixa forte. Baixo: linha funk/rock
+sampleada ou synth curto. 303: apoio ácido ocasional (nu-skool breaks).
+Harmonia: menor funk/dórico. Sinais: `breaks, breakbeat, big beat, nu skool`;
+samples de guitarra/vocal rock, sirenes. Armadilhas: breakbeat 130 × house
+(mesmo BPM, bumbo quebrado decide); big beat × electro (big beat é rock/funk
+pesado; electro é máquina 808 sincopada).
+
+## 6. Electro — 110–135, máquina sincopada
+
+Bumbo: padrão eletro (kick sincopado, snare seco no 2/4, kit 808). Baixo:
+linha funk com slides/oitavas, vocoder/voz robô. 303: linhas melódicas com
+slides (electro-acid). Harmonia: menor funk. Sinais: `electro, electro funk,
+miami bass, freestyle`; 808 crua. Armadilhas: electro × UK garage (garage tem
+shuffle e sub senoidal; electro é seco e reto); electro × synthwave
+(synthwave é melódico/nostálgico com gated reverb).
+
+## 7. IDM / Ambient / Downtempo / Chillout — 60–120 (ou sem grade)
+
+| Subestilo | BPM | Groove/bumbo | Baixo | 303 | Harmonia |
+|---|---|---|---|---|---|
+| IDM | 90–140 irregular | glitch, cortes, métrica torta | sub fragmentado | textura experimental | qualquer, dissonância ok |
+| Ambient | sem pulso | ausente/esparso | drone grave | ausente | pads, modo lídio/dórico |
+| Downtempo | 80–105 | beat lento com swing, trip-hop vizinho | sub redondo lento | ausente/apoio | menor/maior jazzy 7ª/9ª |
+| Chillout | 90–115 | 4x4 macio ou beat leve | quente e simples | ausente | maior relativo, relaxado |
+
+Sinais: `idm, ambient, downtempo, chill, chillout, lounge`; pads longos, sem
+drop. Armadilhas: BPM metade/dobro (downtempo 90 pode ser lido 180 — groove
+lento decide); ambient × dub techno (dub mantém 4x4); IDM × DnB (IDM quebra a
+grade, não sustenta two-step).
+
+## 8. Hardcore / Gabber / Hardstyle — kick distorcido manda (detalhe: `ia-hard-techno`)
+
+| Subestilo | BPM | Groove/bumbo | Baixo | 303 | Harmonia |
+|---|---|---|---|---|---|
+| Hardcore (early/rave) | 150–180 | 4x4 com hoover/stabs | curto distorcido | ácida rápida | menor, stabs |
+| Gabber | 170–200 | kick gabber (distorcido, pitch no ataque) 4x4 | o kick É o baixo | apoio agressivo | menor/atonal |
+| Hardstyle | 148–155 | kick com punch + tail distorcida, reverse bass | reverse bass entre kicks | ausente (lead supersaw) | menor melódico eufórico |
+
+Sinais: `hardcore, gabber, hardstyle, rawstyle, frenchcore`; kick clipado é o
+sinal-mestre. Armadilhas: gabber 180 × DnB 174 (4x4 distorcido × break);
+hardstyle × hard trance (reverse bass + tail = hardstyle); hardcore × hard
+techno (hardcore é mais rápido e rave/stab; hard techno é groove/rumble).
+
+## 9. Hard Techno / Schranz — 140–165, 4 no chão distorcido (detalhe: `ia-hard-techno`)
+
+Hard techno: kick pesado + rumble (o kick vira baixo), hats abertos,
+percussão industrial; schranz: 150–165, loop de percussão metálica
+repetitiva e crua, quase sem melodia; hardgroove: groove tribal/funk a
+135–145. Baixo: notas curtas agressivas distorcidas sobre sub limpo. 303:
+linhas ácidas rápidas por cima. Harmonia: menor pedal, 4A–9A. Sinais:
+`hard techno, schranz, hardgroove, industrial hard, peak time`. Armadilhas:
+ver DnB × hard (§4); schranz × industrial techno (schranz é loop percussivo
+cru e mais rápido); peak-time techno × hard techno (fronteira fina: distorção
+do kick e rumble decidem — na dúvida, confiança média e anotar).
+
+## 10. Dubstep / Riddim — 138–142 (half-time 70), snare no 3
+
+Bumbo: half-time espaçado, muito silêncio entre hits. Baixo: wobble/LFO
+(UK dubstep: sub profundo e espaço; riddim: baixo repetitivo minimalista com
+pausas; brostep: mid-bass agressivo). 303: ausente (o wobble ocupa o papel).
+Harmonia: menor, intervalos de trítono no baixo. Sinais: `dubstep, riddim,
+brostep, wobble`. Armadilhas: dubstep 140 × trap/hip-hop (trap tem hi-hats
+rolando e 808 melódico; dubstep tem snare no 3 e wobble); riddim × DnB
+halftime (halftime é 170/85 com estética DnB).
+
+## 11. UK Garage / 2-Step — 128–140, shuffle e sub
+
+Bumbo: two-step sincopado com swing/shuffle nos hats, snare 2/4. Baixo: sub
+senoidal que desliza (warping bass), frases curtas. 303: ausente. Harmonia:
+menor/maior soul, acordes Rhodes. Sinais: `uk garage, ukg, 2-step, speed
+garage, bassline` (bassline: 135–142, baixo 4x4 warping). Armadilhas: UKG ×
+house (shuffle + kick quebrado × 4x4 reto); 2-step garage × two-step DnB
+(130–140 e sub soul × 174 e reese — BPM aqui apoia bem, groove confirma).
+
+## 12. Hip-Hop / Trip-Hop — 70–105, boom-bap e swing
+
+Hip-hop: 80–100 (trap 130–150/65–75), bumbo boom-bap ou 808 trap, hats com
+rolls no trap, baixo 808 melódico ou sample de jazz/funk; 303 ausente.
+Trip-hop: 70–95, beat lento e pesado, samples de filme/jazz, baixo profundo,
+clima sombrio; 303 ausente. Harmonia: menor jazzy. Sinais: `hip hop, boom
+bap, trap, trip hop, lo-fi` (lo-fi: 70–90, vinil, Rhodes). Armadilhas:
+trip-hop × downtempo (trip-hop é mais sombrio/sampleado; fronteira fina —
+confiança média ok); trap × dubstep (§10).
+
+## 13. Synthwave / EBM / Industrial — 100–140, sequenciador e máquina
+
+| Subestilo | BPM | Groove/bumbo | Baixo | 303 | Harmonia |
+|---|---|---|---|---|---|
+| Synthwave | 100–125 | 4x4 ou half-time, gated reverb, toms anos 80 | oitavas de synth | apoio melódico | menor/maior nostálgico, i–VI–III–VII |
+| EBM | 115–135 | 4x4 marcial, caixa seca | sequenciado em 16avos, 1 nota | apoio sequenciado | menor pedal |
+| Industrial (clássico) | 90–130 | metal, ruído, samples de fábrica | distorcido esparso | textura | atonal/menor |
+
+Sinais: `synthwave, retrowave, ebm, industrial, darkwave`. Armadilhas: EBM ×
+industrial techno (EBM tem baixo de 16avos e voz/estrutura; techno é loop de
+pista); synthwave × electro (§6); darkwave × EBM (darkwave é canção gótica).
+
+## 14. Disco / Funk Edits — 108–128, groove humano sampleado
+
+Bumbo: 4 no chão com hats abertos no contratempo (disco) ou break funk;
+baixo: linha funk tocada/sampleada, oitavas e ghost notes; 303: ausente
+(edição moderna pode ter apoio). Harmonia: maior/menor 7 funk, cordas e
+metais. Sinais: `disco, funk, edit, nu-disco, boogie`; sample de banda real
+decide. Armadilhas: nu-disco × deep house (sample disco evidente × produção
+deep original); disco edit × house classic (estrutura da música original
+preservada = edit).
+
+## Baixo arrasador (do Drum and Bass)
+
+O peso devastador vem do DnB: duas camadas. (1) Sub: seno limpo e mono nas
+notas graves — sente-se mais do que se ouve, nível estável, sem efeitos
+estéreo, com ducking sob o bumbo; high-cut ~125 Hz. (2) Mid bass: o caráter —
+reese (duas ou mais serras desafinadas, ±25–38 cents, batendo uma contra a
+outra; o batimento acelera quando a nota sobe), com filtro notch varrendo
+(200 Hz–2 kHz), glide 100–300 ms, voz mono, distorção só nos médios; low-cut
+~90 Hz para não brigar com o sub; baixo mono abaixo de 200 Hz. Origem: Kevin
+Saunderson, "Just Want Another Chance" (1988, alias Reese). No hard techno
+(160 BPM): a linha de baixo usa notas curtas e agressivas distorcidas por cima
+do sub limpo — o sub dá o peso, o reese dá o movimento rolante e rosnado, a
+303 fica ácida por cima.
+
+## Como o motor usa
+
+- Cada (sub)estilo é um preset de (faixa de BPM, escala/modo, densidade,
+  swing, padrão de bumbo, desenho do baixo, papel da 303). Gerar fora da
+  faixa típica é permitido como variação declarada, nunca como padrão.
+- O estilo escolhido também seleciona a família de preset de masterização
+  (`reborn-masterizacao` `estilos/`) e a tonalidade Camelot declarada do mod,
+  com slots afinados na roda (mesmo código, ±1 ou relativa —
+  `reborn-teoria-musical` §10).
+- Ao catalogar: registrar `estilo / subestilo / confiança / sinais usados`;
+  resíduo vai para a lista de resíduo com motivo, sem estilo forçado.
+
+## Leitura de notação — classificar pelo som escrito (16/12/2026)
+
+Ordem do o produtor: **não mexer nas já catalogadas**; aprofundar estilos para
+catalogar as **futuras** pelo tipo de som — mod carregado, BPM e bassline.
+Convenção: compasso 4/4 = steps 1–16; tempos 1,5,9,13; offbeats 3,7,11,15.
+Classificar pelo trecho principal (kick+bass), nunca intro/breakdown.
+
+Assinaturas na grade (BPM é faixa típica, nunca decide sozinho):
+
+| Estilo | Kick/Snare/Hats | Bassline/303 | Discriminador |
+|---|---|---|---|
+| House 118–128 | K 1,5,9,13; clap 5,13; OH offbeat; swing | offbeat ou groove, raiz/5ª/♭7/oitava | backbeat claro + swing |
+| Techno 125–140 | K pesado; clap fraco/ausente; ride 16ths retos | rumble ou rolling `.xxx`, raiz pedal | kick/rumble domina |
+| Minimal 120–132 | K seco; click/rim 5,13; hats esparsos, shuffle | sub curto entre kicks, 1–2 notas | densidade baixa, silêncio |
+| Trance 132–142 | K+clap+OH offbeat, grade reta | offbeat/rolling seguindo acordes 1–2 compassos | bass segue harmonia |
+| Goa/Psy 135–150 | K 1,5,9,13; OH no fim do tempo (psy) | rolling estrito `.xxx`, raiz pedal 8–32 compassos; 303 modal/frígia | intertravamento kick-bass |
+| Acid (camada) | herda gênero-base | 303 16ths, raiz–♭3–4–5–♭7–oitava, ♭2 frígio; accent em step fraco, slides, saltos de oitava | articulação 303; tag secundária (`techno+acid`) |
+| DnB 160–180 | two-step K 1,11; S 5,13; ghosts | sub/reese longo na raiz | esqueleto + half-time ~87 |
+| Jungle 155–175 | break picotado, ghosts densos | sub dub longo, pausas | irregularidade do break |
+| Electro 110–140 | K sincopado (sem four-on-floor), S/C 808 5,13, grade reta | bass sincopado raiz–oitava–♭7 | kick quebrado + 808 |
+| Ambient/Downtempo | sem backbeat estável / snare só no 9, swing | drone/sub longo | ausência de grade de pista |
+| Hard Techno 140–160 | K distorcido, OH offbeat forte | rumble/offbeat/16ths raiz | kick distorcido = baixo |
+| Schranz 145–165 | hats em quase todo step, rolls | quase sem bassline separada | densidade extrema de loop |
+| Hardcore/Gabber 160–190 | K clipado idêntico por tempo | cauda do kick = nota na raiz | kick tonal domina |
+| Hip-Hop 80–100 | K sincopado, S 5,13, swing MPC | sub curto raiz–5ª–♭7 | backbeat + swing |
+| Trap (escrito 130–160) | snare só no 9, rolls de hat | 808 longo afinado com slide | half-time explícito |
+
+Features que o classificador lê da notação (`classificar3.py`): four-on-floor
+ratio, backbeat 5+13 vs half-time (só 9), síncope do kick, ghost snare,
+OH offbeat vs fim-de-tempo, densidade/shuffle; da bassline: dominância da
+raiz, histograma de intervalos (♭2/♭3/4/5/♭7), saltos de oitava, repetição,
+onset offbeat/rolling, slide/accent (accent em step fraco pesa mais),
+cromatismo; do som do mod/kit: header de vozes 808/909 (level/tune/decay),
+FX (DIST/PCF/COMP/DELY) e sends, afinidade mod→estilo aprendida; BPM com
+half/double-time dobrado. Armadilhas: house×techno×minimal (decidir por
+clap/swing/densidade), trance×goa (acordes vs pedal), electro×hip-hop
+(reto 808 vs swing), hard techno×schranz×hardcore (densidade vs kick tonal),
+DnB 174 × boom bap 87 (grade/ghosts/bass longo), acid não é padrão de
+bateria. Treino só em rótulos originais — nunca nas faixas que o próprio
+classificador moveu (auto-reforço proibido). Referências de produção:
+DnB Academy (two-step), teoria acid 303, guias de gênero Ableton/Sonaa
+(house/techno/trance/psy/electro/minimal/hardcore) — método adaptado,
+nada copiado.
+
+Protocolo futuro: faixa nova entra por keyword explícita → senão
+`classificar3.py` com margem; margem baixa = resíduo declarado, não chute;
+registrar estilo/confiança/sinais. Já catalogadas não se movem por
+reclassificação.
+
+## Relacionadas
+
+- `ia-techno` — aprofundamento techno (subestilos, sound design, checklist).
+- `ia-hard-techno` — hard techno, schranz, hardgroove, hardcore/gabber.
+- `ia-drum-and-bass` — DnB/jungle, 14 subestilos.
+- `ia-patterns` / `ia-pattern` — motor que consome estes presets.
+- `reborn-teoria-musical` — escalas, modos, Camelot §10.
+- `reborn-masterizacao` — presets de master por estilo.
+- `reborn-colecoes` — catalogação da coleção (pasta/USRI/nome/sinal).
+- `reborn-musica-eletronica` — síntese/mixagem.
+
+Validação v3 (16/12, amostra estratificada 813 rótulos originais, CV 5-fold):
+música/notação só 25,0% (14 classes, rótulos herdados ruidosos), texto+notação
+53,6% (centróide), afinidade mod→estilo piorou (51,0%) e ficou desligada —
+mod se reusa entre estilos (pureza mod→estilo 44,1%). Som do kit testado
+sobre `tools/mods/analise-808/medidas.jsonl` (845 mods × 46
+slots, já medidos): GroupKFold por mod, agregado por grupo de voz ≈40 dims
+= 27,4% vs maioria 29,5% — kit sozinho não classifica estilo; valor é prior
+fraco/desempate p/ mod raro ou novo, com peso pequeno e validação
+GroupKFold-by-mod (CV aleatório vaza identidade). Excluir faixa de referência do
+treino de som (estilo puro por construção).

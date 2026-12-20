@@ -1,0 +1,49 @@
+# Midi — produção musical unificada do Reborn 338
+
+Biblioteca de mídia de produção: **skills ramificadas e unificadas + banco
+MIDI** no mesmo lugar, para navegar para cima (estilo/família), para baixo
+(receita/pattern) e para o lado (skill irmã) até produzir a faixa.
+
+Regra: skill de produção mora **sempre aqui** (`Midi/skills/`), sem nome
+pessoal; o banco MIDI mora em `Midi/midi/`. Material original derivado de
+medições agregadas — sem melodias/samples copiados de artistas.
+
+## Como navegar (cima → baixo → lado)
+
+1. **Estilo/família** — `skills/ia-estilos` (resumo por estilo),
+   `skills/ia-hard-techno`, `skills/ia-techno`, `skills/ia-drum-and-bass`.
+2. **Referência de artista** — `skills/ia-hard-techno-produtores`
+   (64 produtores + DJs por família/peso/BPM, com `produtores.md`/`djs.md`),
+   `skills/ia-pet-duo-hardtechno` (assinatura medida: 155 BPM, grave
+   dominante, bass antecipando nos steps 3/7/11/15).
+3. **303** — `skills/ia-303-completa`, `skills/ia-synth-303`,
+   `skills/ia-tb303-roland`, `skills/ia-manual-rebirth` (manual convertido),
+   `skills/ia-patterns`.
+4. **Teoria/pista** — `skills/reborn-teoria-musical` (Camelot §10),
+   `skills/reborn-psicologia-musical`, `skills/dj-dnb-psicologia-pista`.
+5. **Produzir/corrigir** — `skills/reborn-correcao-masterizacao-rbs`
+   (analisar o conjunto, kits diferentes de propósito resolvidos na mix,
+   masterização por voz medida, versões DJ + normal),
+   `skills/ia-producao-musical`, `skills/ia-motores-externos`,
+   `skills/ia-mp3-midi`.
+6. **Banco MIDI** — `skills/ia-hard-techno-midi-db` + `midi/` abaixo.
+
+## Banco MIDI (`midi/`)
+
+96 patterns originais validados: `midi/bass` 48 (linhas 303 com
+antecipação 3/7/11/15, accent/slide, Camelot 1A–12A, pesos 1–5,
+133/148/155/160 BPM) · `midi/blip` 24 (acid/blips) · `midi/drums` 24
+(808/909/707). Índice: `patterns.json` / `patterns.csv` (graus por step,
+accent/slide, Camelot, BPM, peso, presets PCF/DIST/delay).
+
+```bash
+python3 tools/hardtechno_midi_db.py validate   # parse + contagem de notas
+python3 tools/hardtechno_midi_db.py build      # regenera MIDIs + índices
+python3 tools/hardtechno_midi_db.py analyze <arquivo|URL>  # onset/BPM/steps
+python3 tools/hardtechno_midi_db.py stems <arquivo> <pasta-saida>
+```
+
+## Índice machine-readable
+
+`Midi/index.json` lista skills (ramo, caminho) e o banco MIDI para o app e
+para agentes lerem sem varrer a árvore.
