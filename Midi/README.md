@@ -94,3 +94,5 @@ clipper/limiter, 3 eixos), drum machines 808/909/707 por ritmo
 (four-floor, schranz, two-step, halftime, break, swing/ghost/fills),
 efeitos DIST/PCF/COMP/DELY dedicado x Master. Fontes citadas em cada
 arquivo; estimativa declarada onde nao ha fonte dedicada.
+
+> Regra permanente: toda atualizacao de skill de samples/producao e todo kit novo e commitado neste repo sempre que precisar; kit/mod novo entra sozinho nos apps pelo indice online (listed), sem mexer nos apps nem release nova.
