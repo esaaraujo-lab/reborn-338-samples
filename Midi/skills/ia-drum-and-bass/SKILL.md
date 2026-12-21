@@ -209,6 +209,8 @@ adicionados a esta skill como arquivos ramificados (sem duplicar
   shuffle 108, 909 bd 0/6/10/13 sd 4/12, ghost rim/ride/crash
   denso, 808 toms/cowbell sem kick, trocas 1–4 compassos; receita
   e QC cIRCLE.
-- `kits-midi-patterns-dnb.md` — mapa kits (drum-kits index 802,
-  Especiais ramo C, Especial Eb@ss Circuito ainda inexistente com
-  spec) × MIDI stems × patterns, fluxo âncora→faixa e QC de conexão.
+- `kits-midi-patterns-dnb.md` — mapa kits (drum-kits index 804/487
+  listed, Especiais ramo C, Especial Eb@ss Circuito 909/808 publicado,
+  commit 8eb2d7c) × MIDI stems × patterns, fluxo âncora→faixa e QC de
+  conexão. Lição medida do remix v2 (anti-padrão + receita + gates):
+  `producao-dnb-pesado` § Caso medido Eb@ss Circuito.

@@ -123,6 +123,11 @@ não extrapolar para além deles sem nova medição.
       sem todas as máquinas mudando juntas em grade regular.
 - [ ] Ciclo 1+3 de troca 808/909, se usado, audível como evento e
       sem buraco no esqueleto 909.
+- [ ] Gates do caso Eb@ss Circuito (`producao-dnb-pesado`, remix v2
+      medido): teto de hits/comp. por secao, sd@13 em 100% do groove,
+      zero bd duplo 808+909, kit no mesmo centro tonal da faixa e
+      contraste intro->climax >=3,5 LU medido na prova antes de
+      entregar.
 - [ ] Ouvir em velocidade real: baixo percebido na metade, bateria
       correndo — se embolar, tirar camada do 808 antes de mexer no
       esqueleto.
