@@ -78,3 +78,19 @@ Toda skill liga kits (drum-kits) × MIDI stems (Midi/) × patterns (ia-patterns)
 ## Ramo Black Tie + kits especiais (20/12/2026)
 
 `skills/producao-elton-matic` — catalogo proprio medido (109 RBS unicos, familias Black Tie/Method/DnB/K's Groove), indice `drum-kits/index.json` (802 kits: 788 mods + 14 especiais `listed:true` por ramo A hard/schranz/PETDuo, B techno/acid/minimal, C DnB two-step/halftime, Hard DnB, mEHO/Method; samples do pack masterizado, treatment [0,0,0]). Kits por maquina sao intencionais — resolver na mix/master por voz, nunca trocar.
+
+## No teoria + tecnicas (20/12/2026)
+
+`skills/producao-roda-de-notas` — circulo de quintas/Camelot aplicado:
+tom/transposicao 303-1/303-2, baixo x kick x samples com altura,
+mixagem harmonica entre ramos A/B/C, modulacao +1/-1/relativa/+2,
+tabela Camelot->raiz 303, QC zero nota fora da escala (base
+`skills/reborn-teoria-musical` secao 10). `skills/producao-tecnicas`
+(+ `mixagem.md`, `masterizacao.md`, `drum-machines.md`,
+`efeitos-por-estilo.md`) — tecnicas por estilo x ritmo: mix
+(ganho/headroom, EQ por voz, glue, ducking no limite real do rack,
+saturacao, delay, mono grave), master (LUFS/TP por estilo,
+clipper/limiter, 3 eixos), drum machines 808/909/707 por ritmo
+(four-floor, schranz, two-step, halftime, break, swing/ghost/fills),
+efeitos DIST/PCF/COMP/DELY dedicado x Master. Fontes citadas em cada
+arquivo; estimativa declarada onde nao ha fonte dedicada.
