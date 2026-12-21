@@ -26,7 +26,7 @@ cadeias de master por estilo → `reborn-masterizacao` (`estilos/`); síntese/mi
    densidade, distorção) → BPM como apoio. Sinal forte de groove vence
    keyword fraca de nome; keyword explícita de subestilo ("schranz", "goa",
    "jungle") vence BPM fora da faixa típica.
-3. **Schranz é Hard Techno** (decisão de produção): catalogar como
+3. **Schranz é Hard Techno** (decisão do Elton): catalogar como
    `hard techno / schranz`, nunca como família separada.
 4. **Confiança:** **alta** = 2+ sinais independentes concordam (ex.: pasta +
    groove, ou keyword + baixo característico); **média** = 1 sinal forte ou
@@ -266,7 +266,7 @@ do sub limpo — o sub dá o peso, o reese dá o movimento rolante e rosnado, a
 
 ## Leitura de notação — classificar pelo som escrito (16/12/2026)
 
-Ordem do o produtor: **não mexer nas já catalogadas**; aprofundar estilos para
+Ordem do Elton: **não mexer nas já catalogadas**; aprofundar estilos para
 catalogar as **futuras** pelo tipo de som — mod carregado, BPM e bassline.
 Convenção: compasso 4/4 = steps 1–16; tempos 1,5,9,13; offbeats 3,7,11,15.
 Classificar pelo trecho principal (kick+bass), nunca intro/breakdown.
@@ -313,6 +313,38 @@ Protocolo futuro: faixa nova entra por keyword explícita → senão
 registrar estilo/confiança/sinais. Já catalogadas não se movem por
 reclassificação.
 
+## Reclassificação por tipo de batida medido (20/12/2026)
+
+Ordem do Elton: algumas de Hard não são Hard Techno e estão na pasta com
+170 BPM ou mais — reclassificar analisando o tipo de batida. Método
+reproduzível: histograma de steps ponderado por compassos de uso de cada
+pattern (timeline de pattern select), lanes bd/sd/ch/oh das 808+909
+combinadas por máximo, só patterns de length 16; features four =
+média bd em 0/4/8/12, bd0, bd10, snare_back = média sd em 4/12,
+densidades. Regras de alta confiança aplicadas (71 movimentos):
+
+- **Two-step/halftime → Drum & Bass**: BPM ≥160, bd0 ≥0,6, bd10 ≥0,4,
+  snare_back ≥0,6, four <0,5 (ou halftime 80–95 com snare_back ≥0,5).
+  Resultado: 59 para DnB (41 Schranz, 14 Trance, 2 Hardcore, 1 Electro,
+  1 Minimal).
+- **Four-floor ≥185 BPM → Hardcore/Gabber**: four ≥0,7 e densidade bd
+  ≥4,5. Resultado: 9 (3 Schranz, 2 Trance, 1 Acid, 1 Ambient, 1 DnB,
+  1 Techno). Four-floor 170–184 em pasta Hard = limítrofe schranz
+  rápido × hardcore, não mover no chute.
+- **Four-floor ≥170 na pasta DnB → Hard Techno Schranz**: 3 (sem
+  two-step não é DnB, por mais que o BPM seja de DnB).
+- Limítrofes declarados, sem mover: 99 (four-floor 170–184, sem drums
+  mensuráveis, BPM <120 em pasta Hard, e Reason/MIDI SysEx ≥170).
+- **519 arquivos da pasta Schranz são songs Reason/MIDI** (MThd + dump
+  SysEx, sem notas): batida não mensurável pelo parser RB40 — ficam,
+  declarados. Escopo medido: 2.043 (Hard Techno 9 + Schranz 1.747 +
+  BPM ≥170 nas demais pastas), 1.524 parseáveis RB40.
+- BPM nunca decide sozinho; schranz é Hard Techno; reverse bass =
+  Hardstyle só como proposta (sem pasta); four-floor 170+ melódico só
+  vira Trance/Goa com sinal explícito, não por BPM. Elton Matic e demos
+  Black Tie fora do escopo. Commits rb-songs: 4ce60a2, 8c83a80,
+  e463952, INDICE bed276c/fd62381 (6.735 = disco).
+
 ## Relacionadas
 
 - `ia-techno` — aprofundamento techno (subestilos, sound design, checklist).
@@ -328,9 +360,9 @@ Validação v3 (16/12, amostra estratificada 813 rótulos originais, CV 5-fold):
 música/notação só 25,0% (14 classes, rótulos herdados ruidosos), texto+notação
 53,6% (centróide), afinidade mod→estilo piorou (51,0%) e ficou desligada —
 mod se reusa entre estilos (pureza mod→estilo 44,1%). Som do kit testado
-sobre `tools/mods/analise-808/medidas.jsonl` (845 mods × 46
+sobre `tools/mods-elton-matic/analise-808/medidas.jsonl` (845 mods × 46
 slots, já medidos): GroupKFold por mod, agregado por grupo de voz ≈40 dims
 = 27,4% vs maioria 29,5% — kit sozinho não classifica estilo; valor é prior
 fraco/desempate p/ mod raro ou novo, com peso pequeno e validação
-GroupKFold-by-mod (CV aleatório vaza identidade). Excluir faixa de referência do
+GroupKFold-by-mod (CV aleatório vaza identidade). Excluir Black Tie do
 treino de som (estilo puro por construção).
