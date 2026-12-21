@@ -26,7 +26,7 @@ cadeias de master por estilo → `reborn-masterizacao` (`estilos/`); síntese/mi
    densidade, distorção) → BPM como apoio. Sinal forte de groove vence
    keyword fraca de nome; keyword explícita de subestilo ("schranz", "goa",
    "jungle") vence BPM fora da faixa típica.
-3. **Schranz é Hard Techno** (decisão do Elton): catalogar como
+3. **Schranz é Hard Techno** (decisão do o produtor): catalogar como
    `hard techno / schranz`, nunca como família separada.
 4. **Confiança:** **alta** = 2+ sinais independentes concordam (ex.: pasta +
    groove, ou keyword + baixo característico); **média** = 1 sinal forte ou
@@ -266,7 +266,7 @@ do sub limpo — o sub dá o peso, o reese dá o movimento rolante e rosnado, a
 
 ## Leitura de notação — classificar pelo som escrito (16/12/2026)
 
-Ordem do Elton: **não mexer nas já catalogadas**; aprofundar estilos para
+Ordem do o produtor: **não mexer nas já catalogadas**; aprofundar estilos para
 catalogar as **futuras** pelo tipo de som — mod carregado, BPM e bassline.
 Convenção: compasso 4/4 = steps 1–16; tempos 1,5,9,13; offbeats 3,7,11,15.
 Classificar pelo trecho principal (kick+bass), nunca intro/breakdown.
@@ -315,7 +315,7 @@ reclassificação.
 
 ## Reclassificação por tipo de batida medido (20/12/2026)
 
-Ordem do Elton: algumas de Hard não são Hard Techno e estão na pasta com
+Ordem do o produtor: algumas de Hard não são Hard Techno e estão na pasta com
 170 BPM ou mais — reclassificar analisando o tipo de batida. Método
 reproduzível: histograma de steps ponderado por compassos de uso de cada
 pattern (timeline de pattern select), lanes bd/sd/ch/oh das 808+909
@@ -341,7 +341,7 @@ densidades. Regras de alta confiança aplicadas (71 movimentos):
   BPM ≥170 nas demais pastas), 1.524 parseáveis RB40.
 - BPM nunca decide sozinho; schranz é Hard Techno; reverse bass =
   Hardstyle só como proposta (sem pasta); four-floor 170+ melódico só
-  vira Trance/Goa com sinal explícito, não por BPM. Elton Matic e demos
+  vira Trance/Goa com sinal explícito, não por BPM. o produtor Matic e demos
   Black Tie fora do escopo. Commits rb-songs: 4ce60a2, 8c83a80,
   e463952, INDICE bed276c/fd62381 (6.735 = disco).
 
@@ -369,7 +369,7 @@ treino de som (estilo puro por construção).
 
 ## Segunda passada — pontuação cruzada (20/12/2026)
 
-Ordem do Elton: cruzar todos os dados dos estilos para reclassificação
+Ordem do o produtor: cruzar todos os dados dos estilos para reclassificação
 mais fiel; batida estilo DnB com BPM baixo entra em Rap/Hip-Hop
 (interpretação registrada: "bom baixo" = BPM baixo); buscar amen break
 para catalogar DnB; Hard Techno com BPM baixo não é Hard.
@@ -405,3 +405,12 @@ saiu pela regra Hip-Hop (não reclassificar a pasta inteira). Mapa
 máquina-legível p/ remasterização: `songs/CLASSIFICACAO-FINAL.json` no
 rb-songs (estilo vencedor, pontuação completa, path final). Commits
 rb-songs: lotes 9e29147..649d989 + INDICE/mapa a0c56ea.
+
+## Autoalimentacao diaria 
+Esta skill de estilos e a `skill-master-reborn` sao autoalimentadas:
+toda musica/mod/kit/desenvolvimento consulta o ramo certo antes e
+devolve aprendizado novo depois. Na madrugada diaria: buscar artistas
+novos de Techno/Hard/DnB, catalogar por artista/DJ/estilo, gerar stems
+MIDI por maquina (303-2/303-1/808/909/707) e registrar aqui e na master,
+publicando sanitizado no reborn-338-samples. Ramo pesado novo:
+`producao-dnb-pesado`.

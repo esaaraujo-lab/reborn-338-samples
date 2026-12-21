@@ -216,22 +216,28 @@
    "name": "producao-tecnicas",
    "branch": "producao",
    "path": "Midi/skills/producao-tecnicas/SKILL.md"
+  },
+  {
+   "name": "producao-dnb-pesado",
+   "branch": "producao",
+   "path": "Midi/skills/producao-dnb-pesado/SKILL.md"
   }
  ],
  "midi": {
   "bass": 48,
   "blip": 24,
   "drums": 24,
-  "total": 581,
+  "total": 701,
   "index": "Midi/patterns.json",
   "patterns": "Midi/midi",
   "tool": "Midi/tools/hardtechno_midi_db.py",
   "index_csv": "Midi/patterns.csv",
-  "produtores": 97,
+  "produtores": 121,
   "produtores_index": "Midi/produtores-midi.json",
   "bass_produtor": 61,
   "blip_produtor": 61,
-  "stems_index": "Midi/stems-midi.json"
+  "stems_index": "Midi/stems-midi.json",
+  "stems_total": 483
  },
  "ramos": {
   "A-hard": "Midi/skills/ia-hard-techno/SKILL.md",

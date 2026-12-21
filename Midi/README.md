@@ -72,7 +72,7 @@ transcrição de faixa protegida.
 
 A: `skills/ia-hard-techno` + produtores. B: `skills/producao-techno-vertentes`.
 C: `skills/ia-drum-and-bass` + `produtores-dnb.md`. Stems por máquina:
-`midi/bass-produtor|blip-produtor|drums-808|909|707/` (581 .mid no banco).
+`midi/bass-produtor|blip-produtor|drums-808|909|707/` (701 .mid no banco; stems-midi.json 483, incl. 120 DnB pesado 21/12/2026).
 Toda skill liga kits (drum-kits) × MIDI stems (Midi/) × patterns (ia-patterns).
 
 ## Ramo Black Tie + kits especiais (20/12/2026)

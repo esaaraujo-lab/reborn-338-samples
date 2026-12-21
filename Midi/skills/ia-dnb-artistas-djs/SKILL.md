@@ -90,3 +90,13 @@ Atmospheric 1 · Liquid/Deep 2 · Jungle/Rollers/Drumfunk 3 · Ragga/Jump Up/Dan
 
 ## Ver tambem
 `ia-drum-and-bass` (estilo) · `ia-dnb-kits` (250 kits individuais) · `ia-hard-drums-bass` (fusao) · `ia-hard-techno-produtores` (lado hard) · `ia-pet-duo-hardtechno` (energia de set) · `ia-producao-musical` (metodo/regra de ouro).
+
+## Madrugada 21/12/2026 — peso 5 expandido
+24 artistas pesados novos catalogados com stems MIDI por maquina
+(120 arquivos, familia dnb-pesado 174 BPM): Technical Itch, Dylan,
+Limewax, Current Value, Spor, Evol Intent, Counterstrike, Billain,
+Audio, Dieselboy, Concord Dawn, State of Mind, Optiv & BTK, Maztek,
+Prolix, Jade, Misanthrop, Neonlight, Katharsys, The Panacea, Forbidden
+Society, Gydra, Pythius, The Upbeats. Receita e corpus medido em
+`producao-dnb-pesado`. Corpus DnB da colecao: 590 faixas, 99 pesadas
+a 165+ BPM.
