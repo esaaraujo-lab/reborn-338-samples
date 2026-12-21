@@ -366,3 +366,42 @@ slots, já medidos): GroupKFold por mod, agregado por grupo de voz ≈40 dims
 fraco/desempate p/ mod raro ou novo, com peso pequeno e validação
 GroupKFold-by-mod (CV aleatório vaza identidade). Excluir Black Tie do
 treino de som (estilo puro por construção).
+
+## Segunda passada — pontuação cruzada (20/12/2026)
+
+Ordem do Elton: cruzar todos os dados dos estilos para reclassificação
+mais fiel; batida estilo DnB com BPM baixo entra em Rap/Hip-Hop
+(interpretação registrada: "bom baixo" = BPM baixo); buscar amen break
+para catalogar DnB; Hard Techno com BPM baixo não é Hard.
+
+**Pesos (reusar na próxima catalogação):** batida medida 40 (four-floor /
+two-step / halftime / break-amen), BPM na faixa do estilo 20, INFO/USRI/
+nome 20, mod/kit e família dos samples 10, baixo 303 10 (pedal raiz /
+acid slides / melódico / ausente). Nenhum sinal sozinho decide, exceto
+evidência inequívoca: amen break explícito, hip-hop/trap explícito com
+BPM baixo, hardcore/gabber explícito com BPM alto. Move só com vencedor
+≥45 e margem ≥15 sobre a pasta atual; empate/margem curta fica e entra
+nos limítrofes com a pontuação dos dois primeiros. Pastas hard irmãs
+(Hard Techno × Schranz) não se movem entre si por margem.
+
+**Regras novas:** (1) batida DnB (two-step/halftime/break) com BPM <120
+→ Hip-Hop (pasta existente `songs/Hip-Hop/`, destino Rap/Hip-Hop);
+120–139 divide DnB/Hip-Hop pela pontuação. (2) BPM <130 em pasta Hard
+penaliza Hard −25: não é Hard salvo assinatura inequívoca declarada;
+reclassifica pela batida+kit+INFO (house/techno/acid/hip-hop/electro).
+Corte declarado: 130 BPM. (3) **Amen break detectável:** explícito no
+nome/INFO/mod (raro: 0 no escopo) ou assinatura de break fatiado nos
+patterns — sd_dens ≥3,2, bd_dens ≥2,5, four <0,6, hats ≥6 (ghost snares
+densas, kick sincopado, sem four-floor): 97 no escopo, evidência forte
+de DnB/jungle a BPM ≥140, de Hip-Hop a BPM baixo. Sampler/break sample
+não é legível no RB40 clássico — declarar, não inventar.
+
+**Resultado:** escopo 2.234 (Hard 1.714 + DnB <140 + BPM ≥170 nas
+demais), 519 Reason/MIDI sem batida (só texto; 1 movida por lo-fi
+explícito), **216 movidas**: Schranz→House 57, Schranz→DnB 42,
+DnB→Hip-Hop 38, Schranz→Hip-Hop 16, Schranz→Trance 16, Schranz→Electro
+13, demais 34. Limítrofes 892 com top-2 pontuado no mapa. Pasta DnB só
+saiu pela regra Hip-Hop (não reclassificar a pasta inteira). Mapa
+máquina-legível p/ remasterização: `songs/CLASSIFICACAO-FINAL.json` no
+rb-songs (estilo vencedor, pontuação completa, path final). Commits
+rb-songs: lotes 9e29147..649d989 + INDICE/mapa a0c56ea.

@@ -1,11 +1,11 @@
 ---
 name: ia-drum-and-bass
-description: "Conhecimento profundo de Drum and Bass para harmonizar os 250 mods DnB do o artista e criar demos RBS que soam como DnB de verdade. Criada 09/12/2026 por decisão de produção, como base da verificação de harmonia dos 250 mods…"
+description: "Conhecimento profundo de Drum and Bass para harmonizar os 250 mods DnB do Elton Matic e criar demos RBS que soam como DnB de verdade. Criada 09/12/2026 por ordem do Elton (\"pesquisa extensa para os Drum and Bass e harmonias nos mods de Drum\"), como base da verificação de harmonia dos 250 mods…"
 ---
 
 # ia-drum-and-bass — Drum and Bass (Reborn AI)
 
-Conhecimento profundo de Drum and Bass para harmonizar os 250 mods DnB do o artista e criar demos RBS que soam como DnB de verdade. Criada 09/12/2026 por decisão de produção, como base da verificação de harmonia dos 250 mods DnB. Não repete `ia-estilos` (que dá o resumo de 1 linha por estilo), `reborn-samples` (tipos de sample e regras de harmonia do mod), `reborn-teoria-musical` (escalas e modos em geral) nem `reborn-musica-eletronica` (síntese e mixagem) — esta skill é o DnB em profundidade: os 14 subestilos dos nossos mods, o sound design de cada um, a harmonia que cada um usa e o checklist de harmonização por slot.
+Conhecimento profundo de Drum and Bass para harmonizar os 250 mods DnB do Elton Matic e criar demos RBS que soam como DnB de verdade. Criada 09/12/2026 por ordem do Elton ("pesquisa extensa para os Drum and Bass e harmonias nos mods de Drum"), como base da verificação de harmonia dos 250 mods DnB. Não repete `ia-estilos` (que dá o resumo de 1 linha por estilo), `reborn-samples` (tipos de sample e regras de harmonia do mod), `reborn-teoria-musical` (escalas e modos em geral) nem `reborn-musica-eletronica` (síntese e mixagem) — esta skill é o DnB em profundidade: os 14 subestilos dos nossos mods, o sound design de cada um, a harmonia que cada um usa e o checklist de harmonização por slot.
 
 ## O chassi: o que todo DnB tem
 
@@ -14,11 +14,11 @@ Conhecimento profundo de Drum and Bass para harmonizar os 250 mods DnB do o arti
 - O contraste que define o estilo: a bateria corre rápida (174) enquanto o baixo e a harmonia se movem na metade da velocidade. A cabeça balança a ~87 BPM enquanto os hats correm a 174.
 - Break picado: um break de funk/soul (o Amen, 6 segundos de "Amen, Brother", The Winstons, 1969, é o mais famoso) cortado em hits e rearranjado, nunca o loop tocando reto. Camada de break sob a bateria programada, com high-pass a partir de ~200 Hz para o kick programado ser dono do grave. Break clássico é referência de sensação, não sample para levantar — usa break regravado, royalty-free ou limpo.
 - Grave em duas camadas: sub limpo (seno, mono, abaixo de ~100 Hz, o peso) + reese/mid bass (o caráter, acima do sub). Low-cut no reese perto de 90 Hz para não brigar com o sub; grave mono abaixo de 200 Hz; confere o grave inteiro em mono antes de fechar.
-- Regra do o produtor para as demos DnB: BPM dentro do padrão (170–176; jungle clássico 160–170), VARIANDO entre as demos, nunca um só BPM para todas. Duração 5–7 minutos. Fonte: `demo-specs.md`.
+- Regra do Elton para as demos DnB: BPM dentro do padrão (170–176; jungle clássico 160–170), VARIANDO entre as demos, nunca um só BPM para todas. Duração 5–7 minutos. Fonte: `~/workspace/tools/mods-elton-matic/demo-specs-elton.md`.
 
 ## Os 14 subestilos dos nossos 250 mods
 
-Distribuição dos 250 mods DnB faixa de referência (nomes em `arquivo local de trabalho`, build em `build_dnb_mods.py`). BPM típico de cada um, bateria, baixo, humor e o que muda no kit.
+Distribuição dos 250 mods DnB Black Tie (nomes em `~/workspace/tools/mods-elton-matic/nomes-dnb.txt`, build em `build_dnb_mods.py`). BPM típico de cada um, bateria, baixo, humor e o que muda no kit.
 
 ### Jungle (60 mods) — a raiz
 
@@ -84,7 +84,7 @@ Distribuição dos 250 mods DnB faixa de referência (nomes em `arquivo local de
 - Snare: seca, presente, brilhante — muitas vezes 2–3 camadas. É o som que ancora o break; no DnB ela define o ritmo. Corpo 150–250 Hz + ruído 2–5 kHz.
 - Kick: curto e socado, com pouco sub (o baixo é dono do grave). Click 2–4 kHz, corpo 40–120 Hz, cauda curta — a 174 BPM uma semicolcheia dura ~86 ms, então cauda longa de kick borra o próximo hit.
 - Hats: fechado em semicolcheias (6–12 kHz), aberto no contratempo; ride 3–8 kHz marca o pulso. No halftime entram hats estilo trap/808.
-- 303 no DnB: RARA. Quando entra, é linha curta e agressiva, grave (nunca fina e aguda — regra do o produtor para as demos), cutoff contido. Não é protagonista como no acid; é acento.
+- 303 no DnB: RARA. Quando entra, é linha curta e agressiva, grave (nunca fina e aguda — regra do Elton para as demos), cutoff contido. Não é protagonista como no acid; é acento.
 - Riffs nos slots duplos: bassline synth curta (máx. 4 s, conforme `build_dnb_mods.py`), stab de synth ou som industrial seco — sempre com low-cut ~90 Hz e na tonalidade do sub. O riff é o gancho do jump-up e o tempero do rollers; nos outros subestilos ele é discreto ou ausente.
 - Pads e chords: liquid e atmospheric vivem deles (sétimas e nonas, vozes próximas, raiz grave). Neuro/techstep/darkstep usam pads sem terça (quintas nuas) ou com segundos e semitons (Fm(addb9)), registro médio-agudo, longos — harmonia reduzida, não acordes cheios.
 - Industrial: acento, não base. Um ou dois por mod; em excesso cansa e esconde a bateria.
@@ -133,14 +133,14 @@ Usa este checklist slot a slot. Um item falho é um sample sinalizado para troca
 - [ ] Slots duplos: os dois sons do mesmo botão no mesmo universo (tonalidade + subestilo). Riff desafinado com o tom do mesmo botão é dissonância garantida.
 - [ ] Um lead por mod; dois leads desafinados entre si viram dissonância. Um crash por mod; dois crashes brigam.
 - [ ] Coerência de subestilo: todos os samples pertencem ao subestilo declarado do mod. Kick de hard techno com snare de jazz, ou sub de liquid com hats de jump-up, deixam o mod sem identidade.
-- [ ] 303, se houver, grave e curta — nunca fina e aguda (regra do o produtor).
+- [ ] 303, se houver, grave e curta — nunca fina e aguda (regra do Elton).
 - [ ] Teto de −6 dBFS por sample (ganho min(1.0, 16384/pico)); sample clipado na origem vai para troca, não para ajuste de ganho.
-- [ ] Nenhum sample estoura no mod (decisão de produção, 09/12 19:39 -03): além do teto −6 dBFS, confere o volume de cada sample contra os mods Rebirth e da comunidade e equaliza para o mesmo nível. Sample que estoura na soma vai para troca ou ganho menor, não fica como está.
-- [ ] Sem repetição de samples entre os mods DnB (decisão de produção, 09/12 19:39 -03): cada mod usa seus próprios samples; sample que aparece igual em vários mods vai para troca por um equivalente do mesmo slot/tipo/tonalidade. Os samples novos vêm da pasta DnB do Drive (descompactados pelo o produtor), não de reaproveitar os mesmos de outro mod.
+- [ ] Nenhum sample estoura no mod (ordem do Elton, 09/12 19:39 -03): além do teto −6 dBFS, confere o volume de cada sample contra os mods Rebirth e da comunidade e equaliza para o mesmo nível. Sample que estoura na soma vai para troca ou ganho menor, não fica como está.
+- [ ] Sem repetição de samples entre os mods DnB (ordem do Elton, 09/12 19:39 -03): cada mod usa seus próprios samples; sample que aparece igual em vários mods vai para troca por um equivalente do mesmo slot/tipo/tonalidade. Os samples novos vêm da pasta DnB do Drive (descompactados pelo Elton), não de reaproveitar os mesmos de outro mod.
 - [ ] Por subestilo: liquid precisa de acordes/pads afinados e sub que segue a harmonia; neuro/techstep/darkstep precisam de pedal de tônica e NO MÁXIMO uma dissonância por vez; rollers precisam de UMA bassline repetida sem nota errada; jungle/ragga precisam de breaks picados e baixo dub; jump-up precisa do riff saltitante afinado; halftime precisa da snare no tempo 3; drumfunk precisa de breaks editados à mão com velocidade variada; atmospheric precisa de pads longos e nada agressivo; hardstep precisa de poucos elementos, cada um com peso máximo; dancefloor precisa de gancho afinado e fills grandes; deep precisa de espaço (menos samples, não mais).
 
 
-## Harmonia Camelot (decisão de produção, 13/12/2026)
+## Harmonia Camelot (ordem do Elton, 13/12/2026)
 
 - Tonalidade Camelot declarada e slots afinados na roda do mod
   (mesmo código, ±1 ou relativa): método em `reborn-teoria-musical` §10.
@@ -148,13 +148,13 @@ Usa este checklist slot a slot. Um item falho é um sample sinalizado para troca
 ## Decides
 
 - D-1: a afinação de referência do kit DnB é a do sub e do kick (D-3 de `reborn-samples`). Todo synth e riff do mod afina por eles.
-- D-2: BPM das demos DnB varia entre as demos (170–176; jungle clássico 160–170) — nunca um só BPM para todas (spec de produção, `demo-specs.md`).
-- D-3: os 14 subestilos acima são a taxonomia dos 250 mods DnB faixa de referência (60 Jungle, 30 Liquid, 30 Neurofunk, 20 Ragga Jungle, 20 Jump Up, 20 Rollers, 15 Dancefloor, 15 Deep, 10 Halftime, 10 Techstep, 5 Darkstep, 5 Drumfunk, 5 Atmospheric, 5 Hardstep). Um mod novo de DnB escolhe UM subestilo desta lista e segue o kit dele.
+- D-2: BPM das demos DnB varia entre as demos (170–176; jungle clássico 160–170) — nunca um só BPM para todas (spec do Elton, `demo-specs-elton.md`).
+- D-3: os 14 subestilos acima são a taxonomia dos 250 mods DnB Black Tie (60 Jungle, 30 Liquid, 30 Neurofunk, 20 Ragga Jungle, 20 Jump Up, 20 Rollers, 15 Dancefloor, 15 Deep, 10 Halftime, 10 Techstep, 5 Darkstep, 5 Drumfunk, 5 Atmospheric, 5 Hardstep). Um mod novo de DnB escolhe UM subestilo desta lista e segue o kit dele.
 
 ## O que ficou de fora
 
 - As faixas de frequência e as regras de harmonia do mod estão em `reborn-samples`; as escalas e os modos em geral estão em `reborn-teoria-musical`; a síntese está em `reborn-musica-eletronica`. Esta skill não repete o que está lá — ela diz o que cada subestilo de DnB precisa.
-- Referências de artistas e tracks são guias de escuta, não regras: o ouvido do produtor é o QC final, e a demo RBS é o teste.
+- Referências de artistas e tracks são guias de escuta, não regras: o ouvido do Elton é o QC final, e a demo RBS é o teste.
 - A contagem dos 250 mods e a distribuição por subestilo vieram do build (`build_dnb_mods.py`, `nomes-dnb.txt`); se um mod novo mudar de subestilo, a contagem muda.
 
 ## Ver também / Combina com
@@ -166,7 +166,7 @@ Usa este checklist slot a slot. Um item falho é um sample sinalizado para troca
 - `reborn-criacao-mods-songs` — guia prático de criar um mod harmonioso e a demo dele; usa esta skill para o kit DnB.
 - `reborn-psicologia-musical` — tensão, drops e arco de energia; o arranjo da demo DnB.
 
-- `ia-dnb-artistas-djs` artistas/DJs/sets; `ia-dnb-kits` 250 kits individuais; `ia-hard-drums-bass` estilo novo Hard Techno x DnB.
+- `ia-dnb-artistas-djs` — artistas/DJs/sets por familia; `ia-dnb-kits` — 250 kits individuais; `ia-hard-drums-bass` — estilo novo fundindo DnB com hard techno (tres marchas, um kick dono, climax empilhado).
 
 ## Bibliotecas conectadas (kits × MIDI stems × patterns)
 
@@ -181,3 +181,12 @@ Maiores artistas/DJs/produtores por subestilo em `produtores-dnb.md`
 `ia-dnb-kits` 250; stems por máquina em reborn-338-samples Midi/midi/.
 Fusão: `ia-hard-drums-bass` sem fundir ramos.
 
+## Amen break como sinal de catálogo (20/12/2026)
+
+Assinatura detectável nos patterns 808/909 (histograma ponderado por
+compassos): sd_dens ≥3,2 + bd_dens ≥2,5 + four-floor <0,6 + hats ≥6 =
+break fatiado tipo amen (ghost snares densas, kick sincopado). A BPM
+≥140 é evidência forte de DnB/jungle; com BPM baixo (<120) a mesma
+batida cataloga Rap/Hip-Hop (regra do Elton). Amen explícito no
+nome/INFO/mod é inequívoco. Pesos e método completos em `ia-estilos`
+§ Segunda passada.
