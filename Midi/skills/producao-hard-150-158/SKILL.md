@@ -115,3 +115,11 @@ patterns, de `ia-patterns`. Irmãs: `producao-drums-808-909`,
 2. MIDI stems por máquina: reborn-338-samples `Midi/midi/` (bass/blip/drums + bass-produtor/blip-produtor/drums-808/909/707), índices `Midi/index.json`, `Midi/produtores-midi.json`, `Midi/stems-midi.json`.
 3. Patterns: `ia-patterns` + receitas `producao-*` do corpus medido. Árvore: `producao-techno-arvore` (A hard `ia-hard-techno`, B `producao-techno-vertentes`, C `ia-drum-and-bass`).
 
+
+## Autoalimentação — madrugada 21/12/2026
+Novos atos catalogados (P71–P82 em `ia-hard-techno-produtores`, stems
+por máquina no banco): hard atual KØZLØV, Lessss, Cassie Raptor,
+Caravel, Hadone, Anetha (rolling offbeat 303-2 + stab rave 303-1,
+150–158); industrial/EBM Vatican Shadow, Orphx, Phase Fatale, Silent
+Servant, Tommy Four Seven, Shifted (132–150, kick quebrado, metal
+707, pedal esparso distorcido — peso sem velocidade).

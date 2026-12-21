@@ -143,3 +143,10 @@ fronteira com DnB/hard em `ia-hard-drums-bass`. Master da árvore:
 2. MIDI stems por máquina: reborn-338-samples `Midi/midi/` (bass/blip/drums + bass-produtor/blip-produtor/drums-808/909/707), índices `Midi/index.json`, `Midi/produtores-midi.json`, `Midi/stems-midi.json`.
 3. Patterns: `ia-patterns` + receitas `producao-*` do corpus medido. Árvore: `producao-techno-arvore` (A hard `ia-hard-techno`, B `producao-techno-vertentes`, C `ia-drum-and-bass`).
 
+
+## Autoalimentação — madrugada 21/12/2026
+Novos atos schranz catalogados (P65–P70 em `ia-hard-techno-produtores`,
+stems por máquina no banco): Patrick DSP, Hardtrax, Torsten Kanzler,
+Marco Remus, Eric Sneo (groove de baterista), Instigator. Assinatura
+comum confirmada: loop comprimido/metálico, pedal 303-2 com
+antecipação 3/7/11/15, ride/hats 909 como parede, melodia mínima.

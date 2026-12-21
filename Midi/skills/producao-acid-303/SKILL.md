@@ -152,3 +152,11 @@ lado a lado; quando há dois valores, o primeiro é RB40 e o segundo é MIDI.
 2. MIDI stems por máquina: reborn-338-samples `Midi/midi/` (bass/blip/drums + bass-produtor/blip-produtor/drums-808/909/707), índices `Midi/index.json`, `Midi/produtores-midi.json`, `Midi/stems-midi.json`.
 3. Patterns: `ia-patterns` + receitas `producao-*` do corpus medido. Árvore: `producao-techno-arvore` (A hard `ia-hard-techno`, B `producao-techno-vertentes`, C `ia-drum-and-bass`).
 
+
+## Autoalimentação — madrugada 21/12/2026
+Novos atos acid catalogados (P83–P88 em `ia-hard-techno-produtores`,
+stems por máquina no banco): Luke Vibert e Ceephax Acid Crew (303 como
+voz/melodia, slide fora da escala), DMX Krew (electro-acid funk),
+Cristian Vogel e Neil Landstrumm (techno torto de Brighton, 303
+deslocada), Jerome Hill (acid de squat). Na vertente acid a 303-1 é
+protagonista densa e a 303-2 ancora o pedal na raiz.

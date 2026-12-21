@@ -13,7 +13,7 @@ medições agregadas — sem melodias/samples copiados de artistas.
 1. **Estilo/família** — `skills/ia-estilos` (resumo por estilo),
    `skills/ia-hard-techno`, `skills/ia-techno`, `skills/ia-drum-and-bass`.
 2. **Referência de artista** — `skills/ia-hard-techno-produtores`
-   (64 produtores + DJs por família/peso/BPM, com `produtores.md`/`djs.md`),
+   (88 produtores + DJs por família/peso/BPM, com `produtores.md`/`djs.md`),
    `skills/ia-pet-duo-hardtechno` (assinatura medida: 155 BPM, grave
    dominante, bass antecipando nos steps 3/7/11/15).
 3. **303** — `skills/ia-303-completa`, `skills/ia-synth-303`,
@@ -72,7 +72,7 @@ transcrição de faixa protegida.
 
 A: `skills/ia-hard-techno` + produtores. B: `skills/producao-techno-vertentes`.
 C: `skills/ia-drum-and-bass` + `produtores-dnb.md` + ramo massivo 21/12/2026 (`faixas-bem-avaliadas.md`, `corpus-circle-humanmistake.md`, `kits-midi-patterns-dnb.md`). Stems por máquina:
-`midi/bass-produtor|blip-produtor|drums-808|909|707/` (701 .mid no banco; stems-midi.json 483, incl. 120 DnB pesado 21/12/2026).
+`midi/bass-produtor|blip-produtor|drums-808|909|707/` (821 .mid no banco; stems-midi.json 603, incl. 120 DnB pesado + 120 hard/techno madrugada 21/12/2026, atos P65–P88).
 Toda skill liga kits (drum-kits) × MIDI stems (Midi/) × patterns (ia-patterns).
 
 ## Ramo Black Tie + kits especiais (20/12/2026)

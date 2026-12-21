@@ -227,17 +227,17 @@
   "bass": 48,
   "blip": 24,
   "drums": 24,
-  "total": 701,
+  "total": 821,
   "index": "Midi/patterns.json",
   "patterns": "Midi/midi",
   "tool": "Midi/tools/hardtechno_midi_db.py",
   "index_csv": "Midi/patterns.csv",
-  "produtores": 121,
+  "produtores": 145,
   "produtores_index": "Midi/produtores-midi.json",
   "bass_produtor": 61,
   "blip_produtor": 61,
   "stems_index": "Midi/stems-midi.json",
-  "stems_total": 483
+  "stems_total": 603
  },
  "ramos": {
   "A-hard": "Midi/skills/ia-hard-techno/SKILL.md",

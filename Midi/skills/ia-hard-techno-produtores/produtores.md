@@ -98,3 +98,36 @@ diferentes de propósito, mix por voz), nunca cópia de melodia/sample.
 | P62 | Dave Clarke | techno duro/EBM | 3 | 135–148 | techno duro com EBM e electro, técnica de DJ lendária | bass EBM seco, percussão electro na 707; groove duro sem parede |
 | P63 | The Horrorist | EBM/hard | 4 | 140–155 | EBM sombrio com vocal teatral sobre techno duro | vocal próprio teatral e seco; kick duro, synth EBM curto na 303-2 |
 | P64 | Scalameriya | industrial experimental | 4 | 140–155 | industrial quebrado e experimental, design de som extremo | textura metálica própria (707/sampler) como tema; bateria pode quebrar sem perder o kick |
+
+## G. Madrugada 21/12/2026 — autoalimentação (schranz/industrial/acid/hard atual)
+
+Stems MIDI originais por máquina (303-2/303-1/808/909/707, 8 compassos)
+de cada ato abaixo em `Midi/midi/` do reborn-338-samples, índice
+`Midi/stems-midi.json` (vertentes schranz/hard-atual/industrial/acid).
+
+| # | Produtor | Estilo | Peso | BPM | Assinatura sonora | Técnica → Reborn |
+|---|---|---|---|---|---|---|
+| P65 | Patrick DSP | schranz/hard clássico | 4 | 148–156 | três decks, loop preciso e trovejante, sem concessão | loop schranz apertado, 909 dona, variação por camada não por melodia |
+| P66 | Hardtrax | schranz | 5 | 150–160 | parede schranz sem respiro, hats metálicos | pedal 303-2 denso + ride 909, respiro curto obrigatório |
+| P67 | Torsten Kanzler | schranz | 4 | 146–154 | loop alemão direto (Killaz), stab cortante | stab bII na 303-1, 707 hats ímpares |
+| P68 | Marco Remus | schranz | 4 | 144–152 | schranz de ferramenta, groove de loop | antecipação 3/7/11/15 no pedal, clap 4/12 |
+| P69 | Eric Sneo | hard groove | 3 | 140–150 | groove percussivo de baterista, rolling bass | percussão 808/707 como tema, bass rolante |
+| P70 | Instigator | schranz | 5 | 150–158 | pressão schranz crua, drive contínuo | drive por voz, um kick dono do grave |
+| P71 | KØZLØV | hard atual | 4 | 150–158 | hard francês rápido, kick saturado, stab rave | rolling offbeat 303-2, stab oitava acima |
+| P72 | Lessss | neo-rave | 5 | 154–162 | neo-rave acelerado, gancho curto repetido | gancho de 1 compasso, fake drop curto |
+| P73 | Cassie Raptor | hard atual | 4 | 150–160 | hard percussivo, acid e rave em resposta | 303-1 acid respondendo ao stab, 707 protagonista |
+| P74 | Caravel | hard melódico sombrio | 4 | 148–156 | hard com supersaw menor e melancolia | supersaw próprio no drop 2, drop 1 só bateria |
+| P75 | Hadone | hard textural | 4 | 148–156 | drive e textura, melancolia rave | parede de textura 707, variação por filtro |
+| P76 | Anetha | trance-acid/hard | 4 | 145–155 | trance-acid acelerado, euforia dura | acid 303-1 euforico sobre kick duro, declarar mistura |
+| P77 | Vatican Shadow | industrial/brut techno | 4 | 132–144 | percussão metálica marchando, ruído contido | 808 tom/rim industrial, 303-2 pedal esparso distorcido |
+| P78 | Orphx | industrial rítmico | 4 | 135–145 | textura industrial, pulso quebrado | kick 909 quebrado no compasso par, metal 707 |
+| P79 | Phase Fatale | EBM/industrial | 4 | 138–148 | EBM clínico, bass seco, synth cortante | bass EBM seco na 303-2, blip dissonante 303-1 |
+| P80 | Silent Servant | acid punk/industrial | 4 | 135–145 | acid punk seco, brutalismo contido | 303 seca com dist dedicado, economia de percussão |
+| P81 | Tommy Four Seven | industrial | 5 | 140–150 | parede industrial densa, ruído rítmico | camadas de metal/ruído por voz, kick dono único |
+| P82 | Shifted | industrial/hipnótico | 3 | 130–142 | pulso elástico sob névoa, bass insistente | pedal hipnótico, hats em névoa (707 baixo) |
+| P83 | Luke Vibert | acid/braindance | 3 | 130–150 | 303 como voz, slides fora da escala | 303-1 protagonista, padrão 7/11 steps sobre 16 |
+| P84 | Ceephax Acid Crew | acid hardware | 3 | 130–145 | acid melódico de hardware, 303 protagonista | melodia acid na 303-1, drums 909/707 vivos |
+| P85 | DMX Krew | electro-acid | 3 | 125–140 | electro-acid funk, bass redondo | 808 funk/ghost, blip curto, cowbell tempero |
+| P86 | Cristian Vogel | techno torto/acid | 4 | 140–150 | techno torto e propulsivo, 303 deslocada | frase 303 deslocada 1 step, groove quebrado |
+| P87 | Neil Landstrumm | acid techno UK | 4 | 142–152 | acid aspero, funk de máquina (Brighton) | 303-1 densa com slide/accent, ghost snare 808 |
+| P88 | Jerome Hill | acid techno UK | 4 | 138–148 | acid de squat, loop cru | loop cru 909/707, acid em respostas curtas |

@@ -1,6 +1,6 @@
 ---
 name: ia-hard-techno-produtores
-description: "Curadoria de produtores e DJs de hard techno por família (schranz, industrial, hardgroove/raw, acid hard, neo-rave/moderno, fronteiras EBM/psy/bounce): 64 atos produtores em produtores.md e 30 DJs em djs.md (22 contados só como DJ nesta curadoria + 8 de overlap declarado com a lista de produtores), com estilo, peso 1-5, BPM típico, assinatura sonora e técnica traduzida ao Reborn 338 (303/808/909/707, kits diferentes de propósito por máquina, mix/master por voz). Usar para escolher referência de timbre, montar kit/mod hard techno com identidade, ou decidir técnica de arranjo/Live PA sem copiar melodia, sample ou gravação de nenhum artista."
+description: "Curadoria de produtores e DJs de hard techno por família (schranz, industrial, hardgroove/raw, acid hard, neo-rave/moderno, fronteiras EBM/psy/bounce): 88 atos produtores em produtores.md e 30 DJs em djs.md (22 contados só como DJ nesta curadoria + 8 de overlap declarado com a lista de produtores), com estilo, peso 1-5, BPM típico, assinatura sonora e técnica traduzida ao Reborn 338 (303/808/909/707, kits diferentes de propósito por máquina, mix/master por voz). Usar para escolher referência de timbre, montar kit/mod hard techno com identidade, ou decidir técnica de arranjo/Live PA sem copiar melodia, sample ou gravação de nenhum artista."
 ---
 
 # Hard Techno — produtores e DJs (curadoria por família)
@@ -13,7 +13,7 @@ resumo rápido de BPM/baixo/bumbo/303 por estilo vive em `ia-estilos`.
 
 ## Arquivos desta skill
 
-- `produtores.md` — **64 atos produtores** (linhas `| P01 |` … `| P64 |`),
+- `produtores.md` — **88 atos produtores** (linhas `| P01 |` … `| P88 |`; P65–P88 madrugada 21/12/2026, seção G),
   agrupados por família, com estilo, peso, BPM típico, assinatura e técnica
   Reborn por ato.
 - `djs.md` — **30 DJs** (linhas `| D01 |` … `| D30 |`): técnica de set,
@@ -34,12 +34,12 @@ grep -c '^| D[0-9][0-9] |.*overlap' djs.md  # overlap declarado
 
 - **Unidade = ato**, não pessoa: duo conta 1 (ex.: PETDuo, 999999999,
   Funk Assault, Brutalismus 3000). Declarado na linha quando é duo/grupo.
-- **Produtores: 64 atos** em `produtores.md`, cada um uma única vez.
+- **Produtores: 88 atos** em `produtores.md`, cada um uma única vez.
 - **DJs: 30 nomes** em `djs.md`, dos quais **22 são contados só como DJ
   nesta curadoria** (não entram na contagem de produtores, mesmo quando
   também produzem) e **8 são overlap declarado** (já estão em
   `produtores.md` e reaparecem só pela técnica de DJ, marcados `overlap`).
-- Total de atos distintos nas duas listas: **64 + 22 = 86**. Nenhum nome é
+- Total de atos distintos nas duas listas: **88 + 22 = 110**. Nenhum nome é
   contado duas vezes para inflar o total.
 - BPM é **faixa típica de pista/faixa do ato**, não promessa: DJs aceleram
   sets clássicos e produtores variam por lançamento. Peso é escala interna
