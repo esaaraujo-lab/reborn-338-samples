@@ -414,3 +414,7 @@ novos de Techno/Hard/DnB, catalogar por artista/DJ/estilo, gerar stems
 MIDI por maquina (303-2/303-1/808/909/707) e registrar aqui e na master,
 publicando sanitizado no reborn-338-samples. Ramo pesado novo:
 `producao-dnb-pesado`.
+
+**Autorizacao permanente :** "Sempre permitir
+commitar as novas skills e midis" — commit/push de skills e MIDIs novos
+no reborn-338-samples e espelhos sem confirmacao a cada vez.
