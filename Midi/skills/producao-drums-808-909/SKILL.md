@@ -137,3 +137,11 @@ Doesn't Matter 808/909 + GLOB = kit 808, patterns byte-idênticos.
 Gate de entrega: `orb info` mostra Mod = kit 808, parse RKIT/GLOB
 confere os dois nomes, índice remoto contém os kits e samples do
 pack respondem com sha256 certo. Ver `reborn-kits-808-909`.
+Gate nomeado (obrigatório antes de entregar demo nossa):
+`check-demo-kit.py <demo.rbs>` (nesta skill e em
+reborn-338-samples `Midi/tools/check-demo-kit.py`) — exit 1 se
+faltar RKIT, se RKIT 808/909 estiver trocado (kit sem slots da
+máquina), ou se GLOB estiver fora do índice drum-kits / diferente
+do kit da 808. Provado 21/12: demo Chemical Brothers v2 corrigida
+PASS, a antiga (sem RKIT, GLOB do mod solto) FAIL, RKIT trocado
+sintético FAIL.
