@@ -134,3 +134,20 @@ contra 808 sincopada mandando.
 2. MIDI stems por máquina: reborn-338-samples `Midi/midi/` (bass/blip/drums + bass-produtor/blip-produtor/drums-808/909/707), índices `Midi/index.json`, `Midi/produtores-midi.json`, `Midi/stems-midi.json`.
 3. Patterns: `ia-patterns` + receitas `producao-*` do corpus medido. Árvore: `producao-techno-arvore` (A hard `ia-hard-techno`, B `producao-techno-vertentes`, C `ia-drum-and-bass`).
 
+
+## Caso medido — big beat mecânico 129 BPM (21/12/2026)
+
+Referência de caráter: "It Doesn't Matter" (The Chemical Brothers,
+Dig Your Own Hole, 1997) — 129 BPM, breakbeat mecânico, loop vocal
+robótico repetitivo, bleeps; sample original creditado de Lothar and
+the Hand People. Receita sem extrair áudio da gravação: samples
+sintetizados e masterizados por voz — 909 kick punchy saturado dono
+do break (bd sincopado 0/6/8/10, sd 4/12 com ghost), 808 sub kick
+longo subordinado + hats funky shuffle ~70, clap em camada no snare,
+cowbell/rim/congas como percussão, stabs de formante robótico nos
+slots N/SDN no lugar do loop vocal. Kit publicado:
+`Especial It Doesn't Matter 808` (24 slots) + `909` (21), listed,
+índice drum-kits 806 kits; mod completo 46 samples entregue como
+arquivo (mods da casa vivem como kits, fora da lista de mods).
+Demo 64 compassos prova: -6,48 LUFS, TP -0,97, sem clipping
+(preset electro declarado só no render).
