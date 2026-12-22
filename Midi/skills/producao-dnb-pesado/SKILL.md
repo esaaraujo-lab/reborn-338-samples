@@ -140,3 +140,17 @@ Toda faixa/mod/kit novo neste ramo devolve o aprendizado para esta skill
 (artista, kit que combinou, medida de QC) e registra na
 `skill-master-reborn`; a madrugada diaria busca artistas novos, gera
 stems e cataloga aqui e em `ia-dnb-artistas-djs`.
+
+## Rodada madrugada 22/12/2026 — neuro técnico × jump-up foghorn
+- **Neuro/roller técnico (Enei, Emperor, DLR, Sustance):** 303-2 pedal
+  reese de notas longas (2–4 steps) casando com kick/snare (steps 1/7/11
+  em 1-indexado), densidade ~0,38; 303-1 blip/stab em resposta. Drums:
+  909 kick dono (1 e 11) + snare 5/13, hats 16avos; 808 sem bd, ghost de
+  snare baixo em 8/16 (nunca dobrando 5/13 forte); 707 hats ímpares,
+  crash só no início do ciclo de 4.
+- **Jump-up foghorn (Hedex, Turno, Bou, Benny L):** 303-2 foghorn
+  sustentado (3–6 steps, raiz/bII/oitava, densidade ~0,30) em
+  chamada-resposta com 303-1 esparsa (~0,28); mesma bateria two-step,
+  gancho cedo e repetição com micro-mudança, sem grade mecânica de 8.
+- 40 stems novos (8 compassos, parse validado); banco em
+  `Midi/stems-midi.json`, vertente dnb.

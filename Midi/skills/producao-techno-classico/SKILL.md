@@ -140,3 +140,22 @@ classifica é o conjunto kick + hats + 303 + shuffle + mod.
 2. MIDI stems por máquina: reborn-338-samples `Midi/midi/` (bass/blip/drums + bass-produtor/blip-produtor/drums-808/909/707), índices `Midi/index.json`, `Midi/produtores-midi.json`, `Midi/stems-midi.json`.
 3. Patterns: `ia-patterns` + receitas `producao-*` do corpus medido. Árvore: `producao-techno-arvore` (A hard `ia-hard-techno`, B `producao-techno-vertentes`, C `ia-drum-and-bass`).
 
+
+## Rodada madrugada 22/12/2026 — receita hardgroove × peak-time
+- **Hardgroove (138–144 BPM):** identidade na percussão, não no kick.
+  909 four-floor dono + clap 2/4; hats do 909 swingados (acento nos
+  16avos ímpares); 808 = toms rolando (41/43/45/47/50) nos ímpares como
+  tema + rim/conga; 707 shaker ímpar + ride baixo. 303-2 pedal frígio
+  (densidade ~0,50, antecipação 4/8/12/16), 303-1 stab curto uma oitava
+  acima. Ghost de snare só na virada do 4º compasso.
+- **Peak-time/hipnótico (134–140 BPM):** 303-2 rolling em offbeat
+  (densidade ~0,60 + boost nos offbeats), open hat do 909 no offbeat,
+  707 offbeat, 808 esparso (ghost 8/16, tom na virada). 303-1 stab em
+  resposta, nunca tema contínuo; evolução por filtro/densidade, frases
+  irregulares (regra de ouro, sem troca religiosa a cada 8).
+- Atos e stems: DVS1, Samuel L Session, Developer, James Ruskin,
+  DJ Rolando, ANNĒ, Regal86, Mark Williams (hardgroove); Joseph
+  Capriati, Sam Paganini, Marco Faraone, Luigi Madonna, Gaetano
+  Parisio, Psyk, Exium, Lewis Fautzi (peak-time). 80 stems, 8 compassos,
+  parse validado. Não confundir hardgroove com schranz: groove swingado
+  138–144 × parede reta 148–158 (`producao-schranz`).

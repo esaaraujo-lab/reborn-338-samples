@@ -100,3 +100,10 @@ Prolix, Jade, Misanthrop, Neonlight, Katharsys, The Panacea, Forbidden
 Society, Gydra, Pythius, The Upbeats. Receita e corpus medido em
 `producao-dnb-pesado`. Corpus DnB da colecao: 590 faixas, 99 pesadas
 a 165+ BPM.
+
+## Rodada madrugada 22/12/2026 — neuro técnico + jump-up foghorn
+8 atos pesados novos com stems por máquina (40 arquivos, 174–175 BPM):
+neuro/roller técnico (Enei, Emperor, DLR, Sustance — reese esculpido,
+peso pelo espaço, sub limpo) e jump-up foghorn atual (Hedex, Turno, Bou,
+Benny L — foghorn sustentado em chamada-resposta, gancho cedo, energia
+de festival). Receita e gates em `producao-dnb-pesado`.

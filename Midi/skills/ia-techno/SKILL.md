@@ -173,3 +173,15 @@ Usa este checklist na verificação de um mod de techno. "Combina" é o critéri
 ## Árvore de produção medida
 
 Corpus techno/vertentes (3216 únicos) em `producao-techno-arvore` (master) → vertentes/artistas `producao-*`. Estilo aqui, receita medida lá.
+
+## Rodada madrugada 22/12/2026 — hardgroove + peak-time/hipnótico
+16 atos novos catalogados com stems MIDI por máquina (80 arquivos):
+hardgroove 138–144 BPM (DVS1, Samuel L Session, Developer, James Ruskin,
+DJ Rolando, ANNĒ, Regal86, Mark Williams) e peak-time/hipnótico
+134–140 BPM (Joseph Capriati, Sam Paganini, Marco Faraone, Luigi Madonna,
+Gaetano Parisio, Psyk, Exium, Lewis Fautzi). Assinatura: hardgroove =
+percussão swingada e toms do 808 rolando como tema sobre four-floor do
+909, 303-2 pedal frígio, 303-1 stab curto; peak-time = 303-2 rolling em
+offbeat (steps 3/7/11/15 em 1-indexado), open hat offbeat, stab em
+resposta. Receita em `producao-techno-classico`; stems em
+`Midi/stems-midi.json` (vertentes hardgroove/peak-time).
