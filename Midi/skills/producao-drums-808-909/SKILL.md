@@ -117,3 +117,23 @@ ouro e fluxo), `ia-hard-drums-bass`, `ia-drum-and-bass`,
 2. MIDI stems por máquina: reborn-338-samples `Midi/midi/` (bass/blip/drums + bass-produtor/blip-produtor/drums-808/909/707), índices `Midi/index.json`, `Midi/produtores-midi.json`, `Midi/stems-midi.json`.
 3. Patterns: `ia-patterns` + receitas `producao-*` do corpus medido. Árvore: `producao-techno-arvore` (A hard `ia-hard-techno`, B `producao-techno-vertentes`, C `ia-drum-and-bass`).
 
+
+## Demos e entregas nossas — kit publicado, nunca mod fora da coleção (21/12/2026)
+
+Toda demo/faixa nossa que usa kit próprio nasce com o kit **publicado
+antes** no índice drum-kits do reborn-338-samples (kit nosso
+"Especial … 808" + "Especial … 909", slots completos 24/21,
+endereçados por sha256 no pack, `treatment [0,0,0]`, `listed:true`,
+commit/push confirmado e índice conferido no raw/CDN — purgar o
+jsDelivr `@main` se estiver velho) e com a `.rbs` carregando
+**RKIT 808→kit 808 e 909→kit 909** (kind 1) + **GLOB = nome do kit
+da 808** (convenção do save; é o que evita o banner "o mod X não foi
+achado nem está na coleção"). **Nunca** GLOB apontando para um mod
+que só existe como `.rbm` solto fora da coleção/índice, e nunca demo
+sem RKIT confiando no GLOB. Caso que gerou a regra: demo Chemical
+Brothers v2 entregue sem RKIT e com GLOB do mod solto → banner no
+APK e 808 caindo em outro kit; corrigida com RKIT Especial It
+Doesn't Matter 808/909 + GLOB = kit 808, patterns byte-idênticos.
+Gate de entrega: `orb info` mostra Mod = kit 808, parse RKIT/GLOB
+confere os dois nomes, índice remoto contém os kits e samples do
+pack respondem com sha256 certo. Ver `reborn-kits-808-909`.
