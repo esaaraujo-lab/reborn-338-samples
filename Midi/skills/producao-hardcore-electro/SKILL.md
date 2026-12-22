@@ -151,3 +151,24 @@ slots N/SDN no lugar do loop vocal. Kit publicado:
 arquivo (mods da casa vivem como kits, fora da lista de mods).
 Demo 64 compassos prova: -6,48 LUFS, TP -0,97, sem clipping
 (preset electro declarado só no render).
+
+### v2 — samples reais dos mods big beat da coleção (21/12/2026)
+
+Não existe kit original da faixa na coleção (varredura rb-mods 397,
+índice 806 kits, rb-songs: zero Chemical Brothers; a fonte real é o
+sample de Lothar and the Hand People, 1968). v2 remontada com samples
+REAIS dos mods big beat/breakbeat da comunidade — `(1.x) ProDIGY`
+(só 808, 25 samples, COMM AIFF de 12 bytes que o ffmpeg rejeita:
+decodificar parseando chunks na mão), `Orbit2`, `PBE2`, `Beatnik`,
+`Funkbox`, `CircuitbreakerTheorem` — escolhidos por medição slot a
+slot (duração, centroide, bandas sub/low/mid/hi, decay -20 dB, RMS,
+tonalidade p/ stabs, clique HF p/ kicks; score por família de voz,
+stabs com sha distinto entre slots). Distribuição dos 46 slots:
+Funkbox 17, PBE2 11, Beatnik 5, ProDIGY 5, CircuitbreakerTheorem 5,
+Orbit2 3 — todos os doadores representados, nenhum kit idêntico a um
+doador. Masterização por voz: DC fora, trim de silêncio inicial,
+saturação leve só em BD/SD/clap, fade 3 ms, peak por papel (BD -0,8,
+SD -1,0, clap/tom -1,5, perc/stab -2,0, hats/cymbal -3,0/-3,5 dB).
+Kits `Especial It Doesn't Matter 808/909` atualizados no índice
+(806 kits, 489 listed); mod v2 46 samples + demo 64 compassos prova
+-9,24 LUFS, TP -1,11, sem clipping (preset electro declarado).
