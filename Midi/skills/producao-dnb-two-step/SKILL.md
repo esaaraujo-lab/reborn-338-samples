@@ -89,6 +89,27 @@ não extrapolar para além deles sem nova medição.
 - Fraseado irregular e dessincronia entre máquinas seguem a regra de
   ouro de `ia-producao-musical` §6 — não repetir aqui; aplicar.
 
+## 4b. Camadas mínimas e ghost de snare (fonte externa auditada)
+
+Tutorial público de two-step a 174 BPM (@fullfxmedia, reel
+20/12/2026, auditado 23/12/2026; funil de MIDI grátis descartado)
+confirma o esqueleto medido acima — bd steps 0/10, sd forte 4/12 —
+e acrescenta três detalhes que o corpus KS não isolava:
+
+- **Ghost de snare nos steps 7 e 9**, quietos, um de cada lado do
+  beat 3: é o shuffle do groove, não fill. Velocity baixa, nunca
+  competir com a âncora 4/12 (reforça a regra da §4 com posição
+  exata). No Reborn: sd ghost na 909 ou camada 808, nível bem
+  abaixo do sd principal.
+- **Hats em 8avos com acento no beat** (steps 0/2/4/6/8/10/12/14,
+  mais forte nos beats) como variante esparsa do ch em 16avos
+  medido: usar em intro/break e fechar para 16avos no corpo —
+  energia por subdivisão, sem tocar bd/sd.
+- **Ordem de camadas como construção:** kick → snare → hats →
+  ghost → tudo junto. Serve de roteiro de intro/demo: cada camada
+  entra sozinha por frase irregular (regra de ouro), o stack marca
+  a entrada do corpo. Não é grade fixa de 1 compasso por camada.
+
 ## 5. Estrutura e clímax
 
 - **Intro:** esqueleto reduzido (ch + oh, ou bd 0/10 sem a camada
