@@ -393,3 +393,8 @@ pelo render.
 - `reborn-musica-eletronica`, `reborn-psicologia-musical` — sound design/mix e arco de energia.
 - `ia-patterns`, `ia-mp3-midi`, `ia-apis-opcionais` — motor, MP3→MIDI, APIs opcionais.
 - `reborn-samples`, `reborn-sampler-kit`, `reborn-criacao-mods-songs`, `reborn-masterizacao` — destino dos stems/samples curados.
+- `producao-dnb-two-step` §7 — fusão dos três reels de 23/12/2026
+  (club 175 snare deslocado/hats offbeat + two-step clássico 174
+  ghost/ride/velocity + tabela de mix gain staging kick>baixo>lead>
+  hats>FX), modelo "Club Loop 175"; reusar sempre que o pedido for
+  DnB club/two-step com mix hierarquizada.

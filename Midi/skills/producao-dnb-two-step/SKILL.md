@@ -202,3 +202,30 @@ compassos ≈7:00, kit Especial Eb@ss Circuito 808/909):**
   808/909 do kit, GLOB = kit 909 resolvível (E-KIT-11), INFO sem links.
 - 707 só se couber no chassis; no modelo não entrou (chassis JSON/orb
   sem 707) — declarado, não forçado.
+
+### Reel 3 — tabela de mix / gain staging (@freakaholics, 23/12/2026)
+
+Não é pattern, é hierarquia de níveis ("Tabela de Mix Fácil"; funil
+"comenta TABELA" descartado — CTA proibido): **kick −10, baixo −12,
+snare/lead/vocal −14, hi-hat −18, pad −20, FX −22, master −6 a −3**
+(dB relativos). Tradução para o rack Reborn 338, nesta ordem de
+prioridade audível:
+
+1. **909 (kick/snare dono) no topo** — mixer acima de todas as
+   máquinas (modelo Club Loop 175: 116 base, 122 clímax).
+2. **303-2 baixo/reese um plano abaixo** (108/114) — kick dono acima
+   do baixo, sem briga de grave.
+3. **303-1 acid/lead no plano do snare** (96/104).
+4. **808 hats/ghost/percussão abaixo** (78/88) — camada, nunca
+   protagonista.
+5. **FX/delay send mais baixo ainda** (303-1 send 30, 303-2 send 16,
+   drums sem send) — pad/FX são fundo, não frente.
+6. **Master com headroom declarado** (mixer master 92 + MBUS
+   lim_input medido na prova; alvo TP ≈ −1,3 dBTP, sem clipping) —
+   a faixa −6/−3 da tabela é o headroom pré-limiter, não LUFS final.
+
+QC: declarar no relatório os níveis relativos medidos (stems solo do
+clímax quando possível: RMS por máquina na ordem kick > baixo >
+lead > hats) e o desvio, se houver. Os três reels juntos = drums
+(reel 1 club + reel 2 two-step) + mix (reel 3); registrar sempre o
+que veio de cada um, nunca como "estilo genérico".
