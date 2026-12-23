@@ -431,3 +431,138 @@ Hard-atual pesado (150–158) e industrial/hipnótico (134–141) ganham 16
 atos e receita em `producao-hard-150-158`; DnB pesado ganha crossbreed/
 PRSPCT (8 atos, 174–177) em `producao-dnb-pesado`. 120 stems novos;
 banco Midi 1061 .mid, stems-midi 843, 193 produtores.
+
+## Subestilos de drums DnB dos três reels (23/12/2026)
+
+Expansão da seção 4 com três fontes lidas em grade 16 steps; detalhe
+de produção e fusão em `producao-dnb-two-step` §7, modelo "Club Loop
+175" (175 BPM, C menor). Classificar pelo snare, não só pelo BPM:
+
+- **Club 175 snare deslocado** (@gauravgjr "CLUB READY LOOP 175",
+  175 BPM): snare steps **6/9/12/15** (síncope de semicolcheia ímpar),
+  hats offbeat constantes steps pares 2–14, kick esparso, 3 camadas
+  enxutas. Sinal-mestre: snare fora do 2/4 clássico sem virar break.
+  Não confundir com two-step (âncora 4/12) nem com halftime (snare
+  único no 3): aqui são 4 snares deslocados por compasso.
+- **Two-step clássico em camadas 174** (@youniquemusicnet "BEAT
+  BASICS - DNB"): kick **0/10**, snare **4/12** (beats 2/4), hats
+  offbeat entre beats com velocity forte/fraco alternando, ghost
+  snare quieto + ride por cima. É o esqueleto-base do DnB moderno
+  limpo (≠ jungle amen, ≠ neuro reese técnico): camadas entram uma
+  a uma, groove enxuto.
+- **Fusão club × two-step** (nossa, declarada): base two-step 4/12
+  no 909 + assinatura club 6/9/15 como ghost/camada no 808 e seção
+  club dedicada + hats offbeat constantes 175 + ghost/ride/velocity
+  do two-step. Clímax junta os dois snares (4/6/9/12/15).
+- **Tabela de mix / gain staging** (@freakaholics): não é estilo de
+  pattern, é hierarquia de mix que atravessa estilos — kick −10 >
+  baixo −12 > snare/lead −14 > hats −18 > pad −20 > FX −22, master
+  −6/−3. No rack: 909 topo, 303-2 baixo um plano abaixo, 303-1 lead
+  no plano do snare, 808 hats/ghost abaixo, delay send fundo.
+  Medir por stems solo do clímax e declarar no QC.
+- **Regra permanente (23/12/2026): cada RBS novo vira kit 808/909**
+  próprio "Especial <faixa> 808/909" (slots completos, listed:true,
+  índice drum-kits do reborn-338-samples) e entra no RKIT/GLOB da
+  faixa — o kit é parte do estilo/identidade da faixa na biblioteca.
+  Cruzamento: `producao-dnb-two-step` §7 (fusão+mix+kit),
+  `producao-dnb-pesado`, `producao-drums-808-909`,
+  `producao-estrutura-automacao`, `ia-producao-musical` §6,
+  `ia-drum-and-bass`.
+
+## Expansão 23/12/2026 16:55 — kit por RBS + biblioteca de samples do Drive
+
+Ordem do o produtor: "Expande a skill de estilo". Esta seção amarra estilo,
+biblioteca de samples e kit numa regra só; detalhe de produção em
+`ia-producao-musical` §6.7, master em `skill-master-reborn`,
+masterização por voz em `reborn-masterizacao-voz-kits-mods`, sistema
+de kits em `reborn-kits-808-909`.
+
+### Regra permanente: cada RBS novo vira um kit 808+909
+
+- Toda faixa nova nossa gera o kit próprio do par 808+909 dela
+  ("Especial <faixa> 808" + "Especial <faixa> 909", slots completos),
+  publicado no índice drum-kits do `esaaraujo-lab/reborn-338-samples`
+  com `listed: true`, masterizado por voz, RKIT certo/GLOB sem banner
+  (gate E-KIT-11) — entra sozinho nos apps pelo índice online, sem
+  release nova. Commit/push sob autorização permanente (21/12/2026).
+- O kit é a identidade sonora do estilo da faixa: quem abrir a faixa
+  ouve o kit dela; quem procurar kit por estilo encontra o kit da
+  faixa. Estilo sem kit próprio é estilo pela metade — a classificação
+  desta skill (família, BPM, Camelot, função por voz) é o que nomeia e
+  agrupa o kit no índice.
+- Kits de faixa e kits de biblioteca (abaixo) seguem o mesmo formato:
+  um por máquina, nunca kit único misturando 808+909; um kick dono por
+  seção continua valendo dentro do par.
+
+### Biblioteca de samples do Drive, analisada por papel
+
+Inventário do Drive: **1.006 arquivos de áudio** catalogados
+(`~/workspace/drive-samples-lote1/drive-audio.json`); o lote 1
+analisou **27 samples medidos** (duração, pico/RMS dB, crest,
+centroide, energia sub-60, nota fundamental, % de clip —
+`analise-lote1.json`). Os lotes seguintes alimentam esta seção:
+cada lote novo entra aqui com papéis, agrupamento e kits gerados,
+sem apagar os anteriores.
+
+Papéis medidos no lote 1 (agrupamento por função, não por nome):
+
+- **Kick/sub dono do grave**: Sub Kick dry/wet (sub-60 ≈ 0,98–0,99,
+  nota G), Intro kick (sub-60 0,66, G#), FX Impact Kick (sub-60 0,43,
+  C, clip 7,3% — domar na masterização por voz). FX Sub down é
+  queda de sub (sub-60 1,0, D#, clip 19,9%): efeito de transição,
+  não kick de grade.
+- **Snare/clap/rim**: Hi Snare (centroide ~4 kHz), Lo Mid Snare
+  (~5,5 kHz, clip 2%), Clap (~4,2 kHz), Rimshot (57 ms, ataque puro),
+  Hey (vocal percussivo, papel de clap/shout).
+- **Metal/hats/ride**: Ride (centroide ~10 kHz, baixo RMS — camada,
+  não esqueleto), Click (~4,9 kHz, ghost/percussão fina),
+  Percussion (corpo médio ~2,1 kHz).
+- **FX de transição/estrutura**: sweeps up/down/rev, whoosh, swirl,
+  build-up hits, white noise longo — papéis de intro/break/clímax,
+  mapeados em `producao-estrutura-automacao`; nunca ocupam slot de
+  voz de grade sem função declarada.
+- **Tonal/melódico**: Arp unproc (G, 7,6 s), Feel Drop proc/unproc
+  (D/D#) — referência de motif/pattern via `ia-mp3-midi`, com nota
+  fundamental catalogada para casar Camelot com kit/303.
+- **Descartar ou tratar**: BV 2_02 silencioso (pico −99 dB) não entra;
+  samples com pico acima de 0 dB/clip alto só entram depois da
+  masterização por voz (teto e treatment, nunca assar duas vezes).
+
+### Agrupamento: kits e faixas por estilo
+
+- Agrupar por **papel × família de estilo × Camelot**: kick/sub,
+  snare/clap, metal e FX da mesma família (hard 150–158, DnB
+  two-step/club 175, DnB pesado, fusão Hard DnB, techno clássico)
+  formam o par 808+909 da família; sample tonal só entra no kit se a
+  nota fundamental casa com o Camelot do kit.
+- Lote 1 já gerando os primeiros pares da biblioteca (em construção,
+  declarar publicado só com commit no índice): **Especial
+  Subterraneo Drive 808/909** (lado grave/sub) e **Especial Arp de
+  Vidro Drive 808/909** (lado tonal/metal), slots completos por
+  máquina.
+- Faixa nova puxa o kit da família dela como ponto de partida e
+  devolve o kit próprio "Especial <faixa>" — a biblioteca cresce nos
+  dois sentidos: estilo → kit → faixa → kit novo → estilo refinado
+  aqui.
+
+### Tudo masterizado, sempre
+
+- Nenhum sample da biblioteca e nenhum kit de faixa entra cru:
+  masterização por voz (`reborn-masterizacao-voz-kits-mods`) —
+  treatment [gain/HPF/drive] como parâmetro sobre o sample cru do
+  pack, teto −6 dBFS de referência, clip domado, headroom devolvido
+  ao alvo; assar de novo dobra o tratamento e é proibido.
+- QC medido antes de publicar: pico/RMS/crest por voz, sub-60 só no
+  dono do grave, nota fundamental × Camelot, RKIT/GLOB sem banner
+  (E-KIT-11), `listed: true` conferido no índice servido — índice
+  atrasado é defeito, não espera.
+
+### Cruzamentos obrigatórios
+
+`producao-drums-808-909` (esqueleto×camada, um kick dono),
+`producao-estrutura-automacao` (FX de transição por seção),
+`producao-dnb-two-step` §7 e `producao-dnb-pesado` (famílias DnB),
+`producao-hard-150-158` (família hard), `producao-techno-classico`,
+`ia-hard-drums-bass` (fusão), `ia-producao-musical` §6 (produção e
+entrega), `skill-master-reborn` (regra e espelhos). Estilo novo ou
+kit novo sem cruzamento registrado aqui é órfão — não publicar.
