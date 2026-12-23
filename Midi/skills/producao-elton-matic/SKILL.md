@@ -1,9 +1,9 @@
 ---
-name: producao-black-tie
-description: "Ramo Black Tie / Black Tie (20/12/2026): analise medida de todas as musicas proprias e referencias da pasta (109 RBS unicos), mods/samples do indice drum-kits, 14 kits especiais por ramo A/B/C/Hard DnB/artistas reaproveitando samples masterizados do pack, conexao as 3 bibliotecas (kits, MIDI, patterns). Kits por maquina dele sao intencionais — nunca trocar; resolver mix/master por voz. Regra de ouro em ia-producao-musical."
+name: producao-elton-matic
+description: "Ramo Elton Matic / Black Tie (20/12/2026): analise medida de todas as musicas proprias e referencias da pasta (109 RBS unicos), mods/samples do indice drum-kits, 14 kits especiais por ramo A/B/C/Hard DnB/artistas reaproveitando samples masterizados do pack, conexao as 3 bibliotecas (kits, MIDI, patterns). Kits por maquina dele sao intencionais — nunca trocar; resolver mix/master por voz. Regra de ouro em ia-producao-musical."
 ---
 
-# producao-black-tie — ramo Black Tie (Black Tie)
+# producao-elton-matic — ramo do produtor (Black Tie)
 
 Metodo e regra de ouro (frases irregulares 3/5/7/11/13 dessincronizadas,
 knobs 303 assimetricos, bassline fiel no remix, QC medido de trocas):
@@ -13,13 +13,13 @@ catalogo proprio e a ponte kits especiais <-> musicas novas/remixes.
 
 ## 1. Corpus analisado (20/12/2026, todas as partes)
 
-Pasta `songs/Black Tie/` (incl. `BlackTie/`, `Terracota/`): **119
+Pasta `songs/Elton Matic/` (incl. `BlackTie/`, `Terracota/`): **119
 arquivos, 110 unicos SHA-256 (9 duplicados, todos copias raiz x BlackTie/
 das versoes DJ/FX), 109 RBS unicos analisados** com o analisador
 (`composer/target/release/analyze`: BPM/compassos/shuffle/mod, 303-1/2
 patterns/notas/slides/accents/pedal/params, 808/909 patterns e pattern
 dominante bd/sd/ch/oh, TRAK eventos e sel/gaps por maquina, mixer) + 1 MIDI.
-Ficha completa por faixa: `analise completa por faixa (arquivo de trabalho do corpus)`.
+Ficha completa por faixa: `producao-todos/analise-elton-matic.txt`.
 
 | Familia | n | BPM med (faixa) | Compassos med | Mod dominante |
 |---|---|---|---|---|
@@ -120,3 +120,22 @@ faixa existente — e biblioteca para faixa nova.
 Limites: Pitch Black/Standard fora do indice; metricas dos especiais
 sao mediana dos doadores (sample real, metrica herdada — remedir se o
 app passar a exibir); ouvido do produtor e o QC final de kit novo.
+
+## Bibliotecas conectadas (kits × MIDI stems × patterns)
+1. Kits/samples: `reborn-338-samples/drum-kits/index.json` (802 kits; 14 Especiais `listed:true`; comunidade sob demanda) + `ia-hard-kits`/`ia-dnb-kits`.
+2. MIDI stems: `reborn-338-samples/Midi/midi/` + `Midi/index.json`, `Midi/produtores-midi.json`, `Midi/stems-midi.json` (581 .mid).
+3. Patterns: `ia-patterns` + receitas `producao-*` do corpus.
+
+## Lote 1 Drive (23/12/2026) — kits e faixas da biblioteca
+
+Regra nova: cada RBS novo vira kit 808+909 próprio publicado antes
+da faixa. Lote 1 (EDMWorkFiles, 27 analisados): kits **Especial
+Subterraneo Drive 808/909** (hard) e **Especial Arp de Vidro Drive
+808/909** (techno), índice 812 kits, commit 239e5de
+(reborn-338-samples). Faixas DJ ~7min em your_files: *Subterraneo*
+152 BPM/266 compassos e *Arp de Vidro* 140 BPM/245, Sol menor,
+regra de ouro medida (gaps mult-8 = 0, clímax único escalonado),
+chunks MBUS/MSTR/VSTR por canal/voz, RKIT/GLOB gate PASS, provas
+MP3 −11,1/−10,2 LUFS TP −0,69/−0,78. Detalhe de papéis/agrupamento:
+`ia-estilos` § Lote 1 executado; drums: `producao-drums-808-909`.
+Não subiu para rb-songs (ordem do lote).

@@ -26,7 +26,7 @@ cadeias de master por estilo → `reborn-masterizacao` (`estilos/`); síntese/mi
    densidade, distorção) → BPM como apoio. Sinal forte de groove vence
    keyword fraca de nome; keyword explícita de subestilo ("schranz", "goa",
    "jungle") vence BPM fora da faixa típica.
-3. **Schranz é Hard Techno** (decisão do o produtor): catalogar como
+3. **Schranz é Hard Techno** (decisão do Elton): catalogar como
    `hard techno / schranz`, nunca como família separada.
 4. **Confiança:** **alta** = 2+ sinais independentes concordam (ex.: pasta +
    groove, ou keyword + baixo característico); **média** = 1 sinal forte ou
@@ -266,7 +266,7 @@ do sub limpo — o sub dá o peso, o reese dá o movimento rolante e rosnado, a
 
 ## Leitura de notação — classificar pelo som escrito (16/12/2026)
 
-Ordem do o produtor: **não mexer nas já catalogadas**; aprofundar estilos para
+Ordem do Elton: **não mexer nas já catalogadas**; aprofundar estilos para
 catalogar as **futuras** pelo tipo de som — mod carregado, BPM e bassline.
 Convenção: compasso 4/4 = steps 1–16; tempos 1,5,9,13; offbeats 3,7,11,15.
 Classificar pelo trecho principal (kick+bass), nunca intro/breakdown.
@@ -315,7 +315,7 @@ reclassificação.
 
 ## Reclassificação por tipo de batida medido (20/12/2026)
 
-Ordem do o produtor: algumas de Hard não são Hard Techno e estão na pasta com
+Ordem do Elton: algumas de Hard não são Hard Techno e estão na pasta com
 170 BPM ou mais — reclassificar analisando o tipo de batida. Método
 reproduzível: histograma de steps ponderado por compassos de uso de cada
 pattern (timeline de pattern select), lanes bd/sd/ch/oh das 808+909
@@ -341,7 +341,7 @@ densidades. Regras de alta confiança aplicadas (71 movimentos):
   BPM ≥170 nas demais pastas), 1.524 parseáveis RB40.
 - BPM nunca decide sozinho; schranz é Hard Techno; reverse bass =
   Hardstyle só como proposta (sem pasta); four-floor 170+ melódico só
-  vira Trance/Goa com sinal explícito, não por BPM. o produtor Matic e demos
+  vira Trance/Goa com sinal explícito, não por BPM. Elton Matic e demos
   Black Tie fora do escopo. Commits rb-songs: 4ce60a2, 8c83a80,
   e463952, INDICE bed276c/fd62381 (6.735 = disco).
 
@@ -369,7 +369,7 @@ treino de som (estilo puro por construção).
 
 ## Segunda passada — pontuação cruzada (20/12/2026)
 
-Ordem do o produtor: cruzar todos os dados dos estilos para reclassificação
+Ordem do Elton: cruzar todos os dados dos estilos para reclassificação
 mais fiel; batida estilo DnB com BPM baixo entra em Rap/Hip-Hop
 (interpretação registrada: "bom baixo" = BPM baixo); buscar amen break
 para catalogar DnB; Hard Techno com BPM baixo não é Hard.
@@ -406,7 +406,7 @@ máquina-legível p/ remasterização: `songs/CLASSIFICACAO-FINAL.json` no
 rb-songs (estilo vencedor, pontuação completa, path final). Commits
 rb-songs: lotes 9e29147..649d989 + INDICE/mapa a0c56ea.
 
-## Autoalimentacao diaria (o produtor, 21/12/2026)
+## Autoalimentacao diaria (Elton, 21/12/2026)
 Esta skill de estilos e a `skill-master-reborn` sao autoalimentadas:
 toda musica/mod/kit/desenvolvimento consulta o ramo certo antes e
 devolve aprendizado novo depois. Na madrugada diaria: buscar artistas
@@ -415,7 +415,7 @@ MIDI por maquina (303-2/303-1/808/909/707) e registrar aqui e na master,
 publicando sanitizado no reborn-338-samples. Ramo pesado novo:
 `producao-dnb-pesado`.
 
-**Autorizacao permanente (o produtor, 21/12/2026 00:25):** "Sempre permitir
+**Autorizacao permanente (Elton, 21/12/2026 00:25):** "Sempre permitir
 commitar as novas skills e midis" — commit/push de skills e MIDIs novos
 no reborn-338-samples e espelhos sem confirmacao a cada vez.
 
@@ -471,7 +471,7 @@ de produção e fusão em `producao-dnb-two-step` §7, modelo "Club Loop
 
 ## Expansão 23/12/2026 16:55 — kit por RBS + biblioteca de samples do Drive
 
-Ordem do o produtor: "Expande a skill de estilo". Esta seção amarra estilo,
+Ordem do Elton: "Expande a skill de estilo". Esta seção amarra estilo,
 biblioteca de samples e kit numa regra só; detalhe de produção em
 `ia-producao-musical` §6.7, master em `skill-master-reborn`,
 masterização por voz em `reborn-masterizacao-voz-kits-mods`, sistema
@@ -566,3 +566,45 @@ Papéis medidos no lote 1 (agrupamento por função, não por nome):
 `ia-hard-drums-bass` (fusão), `ia-producao-musical` §6 (produção e
 entrega), `skill-master-reborn` (regra e espelhos). Estilo novo ou
 kit novo sem cruzamento registrado aqui é órfão — não publicar.
+
+### Lote 1 executado (23/12/2026, noite) — resultados medidos
+
+Inventário Drive (listagem paginada completa): **22.693 arquivos**;
+áudio 1.006 (767 mp3/20,2 GB, 196 wav/10,5 GB, 42 ogg) — a imensa
+maioria é aula/curso e stems longos de mix (CLA/EDMWorkFiles), **não**
+biblioteca de one-shots; pasta Muse só tem backups .tar.zst, sem
+samples; pasta "Hard" citada em 09/12 não existe mais no Drive atual.
+One-shots curtos utilizáveis concentrados em
+`Project files/EDMWorkFiles/Audio`: corte do lote 1 = 27 arquivos
+≤3,2 MB (15,9 MB), 26 úteis + `BV 2_02.wav` silencioso.
+
+Papéis medidos (duração/centroide/f0/clip): kicks Sub wet (0,47s,
+sub60 0,99, G 49Hz, crest 4,9 = corpo saturado), Sub dry (crest 16,
+ataque), Intro kick (G# 52Hz), Impact kick (C 64Hz, clip 7,3% =
+declipar); snares Lo Mid (D 149Hz, clip 2%) e Hi (C# 283Hz, centroide
+4k); Clap (0,48s, 4,2k), Rimshot (0,06s), Percussion (0,34s, 2,1k,
+curinga/tom/cowbell por pitch), Ride (centroide 10k = hat/cymbal),
+Click (hat curto), Hey (stab vocal 0,37s), Arp (7,6s, G — fatias =
+stab tonal), Feel Drop (stab), FX sweeps/whoosh/sub-down/white-noise
+(1,8–17,7s, vários com pico float >0dBFS e clip até 19,9% no
+Sub down = só fatia declipada em slot curinga/cymbal).
+
+Agrupamento por caráter: **lado grave/sub** (Sub wet/dry, Impact,
+Lo snare, clap) → hard techno; **lado tonal/metal** (Intro kick,
+Hi snare, Ride/Click, Hey/Arp/Feel) → techno festival. Slots sem
+fonte direta (hats, toms, cowbell, SDN, cymbals) derivados por
+pitch/filtro/envelope das fontes do lote — declarado, nunca sample
+de fora. Masterização por voz assada no pack (DC fora, declip tanh,
+alvo de pico BD −1/SD-CP −2/tom −3/hat-cy −6, teto −0,3dBFS),
+treatment [0,0,0], listed:true.
+
+Publicado: **Especial Subterraneo Drive 808/909** e **Especial Arp
+de Vidro Drive 808/909** (24/21 slots, índice 808→812 kits, commit
+239e5de em reborn-338-samples). Faixas próprias de cada kit:
+*Subterraneo* (hard 152, Sol menor, 266 compassos/7:00, clímax
+escalonado 223–226) e *Arp de Vidro* (techno 140, Sol menor, 245
+compassos/7:00, clímax 205–208); gaps múltiplos de 8 = 0, sincronia
+total = 0, gate check-demo-kit PASS, RKIT/GLOB sem banner (E-KIT-11),
+provas MP3 −11,1/−10,2 LUFS, TP −0,69/−0,78. Próximos lotes:
+stems longos EDMWorkFiles/CLA (extrair one-shots de KICK/HH/Sn/Toms),
+5_PRACTICE STEMS, e só depois mp3 de curso (não é sample).
