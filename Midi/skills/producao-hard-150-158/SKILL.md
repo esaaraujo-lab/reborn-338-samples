@@ -123,3 +123,19 @@ Caravel, Hadone, Anetha (rolling offbeat 303-2 + stab rave 303-1,
 150–158); industrial/EBM Vatican Shadow, Orphx, Phase Fatale, Silent
 Servant, Tommy Four Seven, Shifted (132–150, kick quebrado, metal
 707, pedal esparso distorcido — peso sem velocidade).
+
+## Autoalimentação — madrugada 23/12/2026
+- **Hard-atual pesado (Shlømo, Trym, Parfait, Dyen, Basswell, Alignment,
+  Azyr, Fantasm; 150–158):** 303-2 rolling offbeat grave (densidade
+  ~0,55, antecipação nos steps 4/8/12/16), 303-1 acid/stab densa (~0,45)
+  em resposta; 909 kick dono + clap 5/13 + hats 16avos acentuados no
+  offbeat, ghost de virada no 4º compasso; 808 ghost/tom esparso sem
+  dobrar o kick; 707 open hat offbeat + crash no ciclo de 4.
+- **Industrial/hipnótico (Oscar Mulero, Rrose, Blawan, Function, Mike
+  Parker, Donato Dozzy, Sigha, Karenn; 134–141):** 303-2 pedal frígio
+  com slide (~0,30 de slides), 303-1 blip raro (~0,25); 909 kick seco e
+  hats pares esparsos; 808 cowbell/rim metálico nos steps 4/12; 707
+  hats ímpares contidos. Hipnose por repetição com micro-variação,
+  nunca grade mecânica de 8 compassos.
+- 80 stems novos (8 compassos, parse validado), vertentes
+  hard-atual/industrial em `Midi/stems-midi.json`.

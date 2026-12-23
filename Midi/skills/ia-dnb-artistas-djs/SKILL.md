@@ -107,3 +107,10 @@ neuro/roller técnico (Enei, Emperor, DLR, Sustance — reese esculpido,
 peso pelo espaço, sub limpo) e jump-up foghorn atual (Hedex, Turno, Bou,
 Benny L — foghorn sustentado em chamada-resposta, gancho cedo, energia
 de festival). Receita e gates em `producao-dnb-pesado`.
+
+## Rodada madrugada 23/12/2026 — crossbreed / PRSPCT
+8 atos pesados novos com stems por máquina (40 arquivos, 174–177 BPM):
+DJ Hidden, Eye-D, Sinister Souls, Hallucinator, The Outside Agency,
+Deathmachine, Sei2ure, Mystification — hardcore × DnB: reese distorcido
+como parede, break cortado pelo kick, atmosfera darkside/cinematográfica.
+Receita e gates em `producao-dnb-pesado`.

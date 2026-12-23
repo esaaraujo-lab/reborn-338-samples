@@ -154,3 +154,15 @@ stems e cataloga aqui e em `ia-dnb-artistas-djs`.
   gancho cedo e repetição com micro-mudança, sem grade mecânica de 8.
 - 40 stems novos (8 compassos, parse validado); banco em
   `Midi/stems-midi.json`, vertente dnb.
+
+## Rodada madrugada 23/12/2026 — crossbreed / PRSPCT
+- **Crossbreed (DJ Hidden, Eye-D, Sinister Souls, Hallucinator, The
+  Outside Agency, Deathmachine, Sei2ure, Mystification; 174–177):**
+  mesma bateria two-step do neuro (909 kick 1/11 + snare 5/13, 808 ghost
+  sem bd, 707 hats ímpares), mas 303-2 pedal reese mais presente e
+  distorcido no timbre (cutoff 42, reso 78, notas 2–4 steps casando com
+  kick/snare) e 303-1 blip/stab agressiva em resposta. Assinatura:
+  hardcore empresta o kick e a distorção, DnB empresta o break e o sub;
+  arranjo darkside com respiros cinematográficos, sem virar gabber.
+- 40 stems novos (8 compassos, parse validado); banco em
+  `Midi/stems-midi.json`, vertente dnb.

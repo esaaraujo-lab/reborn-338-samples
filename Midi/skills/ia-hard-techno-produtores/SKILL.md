@@ -191,3 +191,14 @@ Banco MIDI por produtor: 122 linhas completas (303-2+303-1) em reborn-338-sample
 2. MIDI stems por máquina: reborn-338-samples `Midi/midi/` (bass/blip/drums + bass-produtor/blip-produtor/drums-808/909/707), índices `Midi/index.json`, `Midi/produtores-midi.json`, `Midi/stems-midi.json`.
 3. Patterns: `ia-patterns` + receitas `producao-*` do corpus medido. Árvore: `producao-techno-arvore` (A hard `ia-hard-techno`, B `producao-techno-vertentes`, C `ia-drum-and-bass`).
 
+
+## Rodada madrugada 23/12/2026 — hard-atual pesado × industrial/hipnótico
+16 atos novos com stems por máquina (80 arquivos): hard-atual 150–158
+(Shlømo, Trym, Parfait, Dyen, Basswell, Alignment, Azyr, Fantasm —
+kick dono, rolling offbeat 303-2, acid/stab 303-1 em resposta, hats
+16avos com acento no offbeat) e industrial/hipnótico 134–141 (Oscar
+Mulero, Rrose, Blawan, Function, Mike Parker, Donato Dozzy, Sigha,
+Karenn — pedal com slide, blip raro, metal 808 cowbell/rim, hats
+esparsos; peso por textura, não velocidade). Receita em
+`producao-hard-150-158`; banco `Midi/stems-midi.json`, vertentes
+hard-atual/industrial.

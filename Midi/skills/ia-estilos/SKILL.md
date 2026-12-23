@@ -406,7 +406,7 @@ máquina-legível p/ remasterização: `songs/CLASSIFICACAO-FINAL.json` no
 rb-songs (estilo vencedor, pontuação completa, path final). Commits
 rb-songs: lotes 9e29147..649d989 + INDICE/mapa a0c56ea.
 
-## Autoalimentacao diaria 
+## Autoalimentacao diaria (o produtor, 21/12/2026)
 Esta skill de estilos e a `skill-master-reborn` sao autoalimentadas:
 toda musica/mod/kit/desenvolvimento consulta o ramo certo antes e
 devolve aprendizado novo depois. Na madrugada diaria: buscar artistas
@@ -415,7 +415,7 @@ MIDI por maquina (303-2/303-1/808/909/707) e registrar aqui e na master,
 publicando sanitizado no reborn-338-samples. Ramo pesado novo:
 `producao-dnb-pesado`.
 
-**Autorizacao permanente :** "Sempre permitir
+**Autorizacao permanente (o produtor, 21/12/2026 00:25):** "Sempre permitir
 commitar as novas skills e midis" — commit/push de skills e MIDIs novos
 no reborn-338-samples e espelhos sem confirmacao a cada vez.
 
@@ -425,3 +425,9 @@ Hardgroove (138–144, percussão swingada/toms) e peak-time/hipnótico
 `producao-techno-classico`; DnB pesado ganha neuro técnico × jump-up
 foghorn (8 atos) em `producao-dnb-pesado`. 120 stems novos; banco Midi
 941 .mid, stems-midi 723, 169 produtores.
+
+## Rodada madrugada 23/12/2026
+Hard-atual pesado (150–158) e industrial/hipnótico (134–141) ganham 16
+atos e receita em `producao-hard-150-158`; DnB pesado ganha crossbreed/
+PRSPCT (8 atos, 174–177) em `producao-dnb-pesado`. 120 stems novos;
+banco Midi 1061 .mid, stems-midi 843, 193 produtores.
