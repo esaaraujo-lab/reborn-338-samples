@@ -381,6 +381,13 @@ pelo render.
 - Entrega completa no mesmo pacote: `.rbs` baixável com nome final +
   render de prova + QC medido (§6.6) + o que mudou por máquina. Nada de
   só-ouvir nem nome curto para caçar depois.
+- **Cada RBS novo vira um kit 808+909 no Reborn (23/12/2026, regra
+  permanente):** toda faixa nova gera o kit próprio do par 808+909
+  dela, publicado no índice drum-kits deste repositório
+  (`esaaraujo-lab/reborn-338-samples`) com `listed: true`,
+  masterizado por voz, RKIT certo/GLOB sem banner (gate E-KIT-11) —
+  entra sozinho nos apps pelo índice online, sem release nova.
+  Registrar o kit no relatório da entrega (nome, índice, commit).
 
 ## Skills relacionadas
 
