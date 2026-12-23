@@ -229,3 +229,17 @@ clímax quando possível: RMS por máquina na ordem kick > baixo >
 lead > hats) e o desvio, se houver. Os três reels juntos = drums
 (reel 1 club + reel 2 two-step) + mix (reel 3); registrar sempre o
 que veio de cada um, nunca como "estilo genérico".
+
+### Regra permanente — cada RBS novo vira kit 808/909 (23/12/2026)
+
+Toda faixa .rbs nova gera kit próprio **"Especial <Nome da faixa>
+808/909"** no Reborn: slots completos (808: 24, 909: 21),
+masterizado por voz (treatment [0,0,0] quando os samples já vêm
+tratados do pack), `listed:true`, publicado no índice
+`drum-kits/index.json` do reborn-338-samples com commit/push
+confirmado — mesmo quando a faixa nasceu com kit de outra faixa
+(modelo: Club Loop 175 nasceu com Especial Eb@ss Circuito e ganhou
+Especial Club Loop 175 808/909, que entrou no RKIT/GLOB do próprio
+.rbs sem banner, prova refeita). O kit da faixa é a identidade
+sonora dela na biblioteca; reutilizar kit alheio sem gerar o próprio
+é incompleto.

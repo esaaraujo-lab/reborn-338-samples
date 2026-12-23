@@ -405,3 +405,9 @@ pelo render.
   ghost/ride/velocity + tabela de mix gain staging kick>baixo>lead>
   hats>FX), modelo "Club Loop 175"; reusar sempre que o pedido for
   DnB club/two-step com mix hierarquizada.
+
+- **Regra permanente (23/12/2026): cada RBS novo vira kit 808/909**
+  próprio ("Especial <faixa> 808/909", slots completos, listed:true,
+  índice drum-kits do reborn-338-samples commit/push) e entra no
+  RKIT/GLOB da faixa sem banner — detalhe em
+  `producao-dnb-two-step` §7.
