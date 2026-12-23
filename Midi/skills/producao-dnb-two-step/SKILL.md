@@ -159,3 +159,46 @@ e acrescenta três detalhes que o corpus KS não isolava:
 2. MIDI stems por máquina: reborn-338-samples `Midi/midi/` (bass/blip/drums + bass-produtor/blip-produtor/drums-808/909/707), índices `Midi/index.json`, `Midi/produtores-midi.json`, `Midi/stems-midi.json`.
 3. Patterns: `ia-patterns` + receitas `producao-*` do corpus medido. Árvore: `producao-techno-arvore` (A hard `ia-hard-techno`, B `producao-techno-vertentes`, C `ia-drum-and-bass`).
 
+
+## 7. Club 175 + two-step clássico — fusão de dois reels (23/12/2026)
+
+Fontes: dois reels lidos em 23/12/2026 (grade 16 steps, não copiar pattern literal de
+6 compassos como loop mecânico — usar como assinatura variando por seção):
+
+- **Reel 1 — @gauravgjr "CLUB READY LOOP 175"** (DnB 175 BPM, 6
+  compassos, 3 camadas enxutas): snare deslocado/sincopado nos steps
+  **6, 9, 12, 15** (semicolcheias ímpares do segundo tempo em diante),
+  hats offbeat constantes nos steps pares **2,4,6,8,10,12,14**, kick
+  esparso/club. Groove enxuto: o deslocamento do snare é a assinatura.
+- **Reel 2 — @youniquemusicnet "BEAT BASICS - DNB"** (174 BPM,
+  two-step clássico em camadas): kick steps **0 e 10** (beat 1 e entre
+  3 e 4), snare beats 2/4 (steps **4 e 12**), hats entre cada beat
+  (offbeat), extras ghost snare quieto + ride por cima, velocity dos
+  hats forte/fraco alternando.
+
+**Fusão declarada (modelo: "Club Loop 175", 175 BPM, C menor, 306
+compassos ≈7:00, kit Especial Eb@ss Circuito 808/909):**
+
+- **909 dona kick/snare:** base two-step clássico do reel 2 (bd 0/10,
+  sd 4/12, ride em 0/4/8/12 ou contratempo, hats offbeat pares com
+  velocity alternada X/x — reel 1 + reel 2). Seção club dedicada usa a
+  assinatura pura do reel 1 (sd 6/9/12/15, bd esparso 0/10); padrão de
+  fusão mistura sd 4/12 forte com 6/15 fraco. Clímax único: sd
+  4/6/9/12/15 (os dois snares juntos), hats 16avos, crash no 0.
+- **808 sem kick (nunca briga):** ghost snare deslocado do reel 1
+  (steps 6/9/15, fraco, accent lane no clímax/seção club), hats nos
+  steps ímpares complementando o offbeat par do 909, rim/cowbell/
+  clap/toms de fill como percussão. É a camada que carrega a
+  assinatura club sem tirar a âncora 2/4 do 909.
+- **303-2 grave/reese** (square, pedal C menor frígio, slides) +
+  **303-1 acid** (saw, oitava acima); knobs assimétricos a cada 1–3
+  compassos seguindo a energia da seção.
+- **Arranjo:** intro DJ (kick+hats/sub) → two-step → seção club →
+  fusão → build → respiro → clímax único escalonado (entradas
+  303-1/303-2/808/909 em compassos consecutivos) → descompressão →
+  outro DJ. Frases irregulares 3/5/7/11/13 dessincronizadas por
+  máquina, zero gap múltiplo de 8, zero sincronia total.
+- Masterização DnB por canal/voz nos chunks (MBUS/MSTR/VSTR), RKIT
+  808/909 do kit, GLOB = kit 909 resolvível (E-KIT-11), INFO sem links.
+- 707 só se couber no chassis; no modelo não entrou (chassis JSON/orb
+  sem 707) — declarado, não forçado.
