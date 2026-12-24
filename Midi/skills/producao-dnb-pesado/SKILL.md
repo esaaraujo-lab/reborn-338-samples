@@ -166,3 +166,15 @@ stems e cataloga aqui e em `ia-dnb-artistas-djs`.
   arranjo darkside com respiros cinematográficos, sem virar gabber.
 - 40 stems novos (8 compassos, parse validado); banco em
   `Midi/stems-midi.json`, vertente dnb.
+
+## Rodada madrugada 24/12/2026 — neuro pesado atual
+- **Neuro atual (Buunshin, IMANU, gyrofield, L33, Bredren, Arkaik,
+  Fre4knc, Waeys; 172–175):** 303-2 pedal reese de notas longas
+  (2–4 steps) casando com kick/snare, cutoff 42/reso 78 como ponto de
+  partida do timbre modulado; 303-1 blip/stab em chamada-resposta
+  (nunca dobrando o reese). Drums two-step: 909 kick 1/11 + snare 5/13
+  + hats 16avos, 808 ghost sem bd, 707 hats ímpares. Assinatura:
+  bass design mutante por frase curta (1–2 compassos), não loop de 16;
+  respiro antes do drop seguinte é parte do peso.
+- 40 stems novos (8 compassos, parse validado); banco em
+  `Midi/stems-midi.json`, vertente dnb.

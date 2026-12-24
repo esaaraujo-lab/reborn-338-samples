@@ -202,3 +202,13 @@ Karenn — pedal com slide, blip raro, metal 808 cowbell/rim, hats
 esparsos; peso por textura, não velocidade). Receita em
 `producao-hard-150-158`; banco `Midi/stems-midi.json`, vertentes
 hard-atual/industrial.
+
+## Rodada madrugada 24/12/2026 — hard-atual/schranz bounce × industrial/hipnótico
+16 atos novos com stems por máquina (80 arquivos): hard-atual 150–158
+(Vendex, Airod, Jacidorex, Cloudy, Sikoti, Omaks, XRTM, Schacke —
+kick dono saturado, rolling offbeat 303-2, acid/stab 303-1 em resposta;
+Cloudy = bounce/groove com schranz, Schacke = trance-acid declarado) e
+industrial/hipnótico 135–141 (Dasha Rush, Adriana Lopez, Kr!z, Zadig,
+Marcal, Arnaud Le Texier, Henning Baer, Jeroen Search — pedal com
+slide, blip raro, metal 808, peso por textura). Receita em
+`producao-hard-150-158`; banco `Midi/stems-midi.json`.

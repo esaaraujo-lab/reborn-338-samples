@@ -114,3 +114,9 @@ DJ Hidden, Eye-D, Sinister Souls, Hallucinator, The Outside Agency,
 Deathmachine, Sei2ure, Mystification — hardcore × DnB: reese distorcido
 como parede, break cortado pelo kick, atmosfera darkside/cinematográfica.
 Receita e gates em `producao-dnb-pesado`.
+
+## Rodada madrugada 24/12/2026 — neuro pesado atual
+8 atos pesados novos com stems por máquina (40 arquivos, 172–175 BPM):
+Buunshin, IMANU, gyrofield, L33, Bredren, Arkaik, Fre4knc, Waeys —
+neurofunk atual: reese modulado como tema, break preciso, peso pelo
+design de baixo e pelo espaço. Receita e gates em `producao-dnb-pesado`.

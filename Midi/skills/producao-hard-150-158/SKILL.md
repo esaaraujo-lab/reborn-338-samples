@@ -139,3 +139,19 @@ Servant, Tommy Four Seven, Shifted (132–150, kick quebrado, metal
   nunca grade mecânica de 8 compassos.
 - 80 stems novos (8 compassos, parse validado), vertentes
   hard-atual/industrial em `Midi/stems-midi.json`.
+
+## Autoalimentação — madrugada 24/12/2026
+- **Hard-atual/schranz bounce (Vendex, Airod, Jacidorex, Cloudy, Sikoti,
+  Omaks, XRTM, Schacke; 150–158):** mesma receita hard-atual (303-2
+  rolling offbeat grave, 303-1 acid/stab em resposta, 909 kick dono +
+  hats 16avos acentuados, 808 ghost sem dobrar kick, 707 open hat
+  offbeat). Variações de assinatura: bounce/groove dentro do schranz
+  (Cloudy) pede swing no hat sem afrouxar o kick; trance-acid (Schacke)
+  declara a mistura e mantém o baixo rolante na raiz.
+- **Industrial/hipnótico (Dasha Rush, Adriana Lopez, Kr!z, Zadig,
+  Marcal, Arnaud Le Texier, Henning Baer, Jeroen Search; 135–141):**
+  pedal frígio com slide, blip raro, metal 808 cowbell/rim, hats
+  esparsos; EBM/marcha metálica (Dasha Rush) e groove torto (Marcal)
+  como tempero, hipnose por micro-variação.
+- 80 stems novos (8 compassos, parse validado), vertentes
+  hard-atual/industrial em `Midi/stems-midi.json`.

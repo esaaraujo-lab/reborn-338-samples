@@ -611,11 +611,37 @@ stems longos EDMWorkFiles/CLA (extrair one-shots de KICK/HH/Sn/Toms),
 
 ## Big beat — Chemical Brothers "It Doesn't Matter" (fontes, 23/12/2026)
 
-Fontes: Lothar and the Hand People — "It Comes On Anyhow" (1968): chant,
-theremin, bleeps (crédito oficial); 2nd Chapter of Acts — "The Devil's
-Lost Again" (1974): break de bateria acústica funky; George Harrison —
-"No Time or Space" (1969): FX Moog. Kit Especial It Doesn't Matter v3
-mapeia por elemento (break nos slots de bateria, FX theremin/Moog nos
-stabs/cowbell/maraca/claves) com samples reais da biblioteca por medição,
-masterizados por voz. Áudio original não extraído/publicado; chant não
-reproduzido. Cruza com producao-drums-808-909.
+Fontes identificadas por tutoriais/créditos/Whosampled: (1) Lothar and the
+Hand People — "It Comes On Anyhow" (1968): chant vocal, theremin, bleeps/
+swoops, piano preparado (único crédito oficial em Dig Your Own Hole);
+(2) 2nd Chapter of Acts — "The Devil's Lost Again" (1974): break de
+bateria acústica funky (drums); (3) George Harrison — "No Time or Space"
+(1969, Electronic Sound/Moog): FX de ruído Moog (~5:44 da faixa).
+Método do kit Especial It Doesn't Matter v3: mapear por elemento —
+drums acústicos/funky do break nos slots de bateria, FX theremin/Moog
+nos slots de stab/cowbell/maraca/claves — com samples reais da biblioteca
+selecionados por medição e masterizados por voz. Áudio das gravações
+originais não é baixado/extraído/publicado; chant não reproduzido; nada
+é chamado de "original". Tabela fonte por slot em
+`~/workspace/your_files/Kit v3 Especial It Doesnt Matter - fonte por slot.md`.
+Cruza com `producao-drums-808-909` e `ia-producao-musical`.
+
+## PETDuo Drive 23/12/2026 (23:03)
+Pack do Drive "Definition Of Hard Techno DOHT Hardtechno Resistance by
+PETDuo WAV MiDi" (653 arquivos; 305 shots analisados, fonte clipando
++3 dBFS) virou **Especial PETDuo Drive 808/909** (24/21 slots,
+masterização por voz, índice 812→814, commit 4508a44 em
+reborn-338-samples). Kick dono 61,9 Hz = Si1. Faixa-prova 155 BPM
+Si menor frígio, 271 compassos. Detalhe/fonte por slot:
+`ia-pet-duo-hardtechno` §Kits PETDuo Drive.
+
+## Rodada madrugada 24/12/2026 — autoalimentação
+24 atos novos catalogados com stems por máquina (120 arquivos):
+hard-atual/schranz bounce 150–158 (Vendex, Airod, Jacidorex, Cloudy,
+Sikoti, Omaks, XRTM, Schacke), industrial/hipnótico 135–141 (Dasha
+Rush, Adriana Lopez, Kr!z, Zadig, Marcal, Arnaud Le Texier, Henning
+Baer, Jeroen Search) e DnB neuro pesado 172–175 (Buunshin, IMANU,
+gyrofield, L33, Bredren, Arkaik, Fre4knc, Waeys). Banco Midi: 1181
+.mid, stems-midi 963, 217 produtores. Detalhe/receitas:
+`ia-hard-techno-produtores`, `producao-hard-150-158`,
+`ia-dnb-artistas-djs`, `producao-dnb-pesado`.
