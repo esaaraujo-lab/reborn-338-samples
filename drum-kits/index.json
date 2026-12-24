@@ -1,7 +1,7 @@
 {
  "format": "reborn-drum-kit-mastering-index",
  "version": 2,
- "generated": "2026-12-23T20:00:00Z",
+ "generated": "2026-12-24T02:30:00Z",
  "algorithm": {
   "slots": "[gain_db, hpf_hz, drive] por voz 808/909 presente e mensuravel (peak > -60 dB); 303 fora",
   "gain_db": "alvo_peak(papel)-peak_db, clamp [-12,12]; alvo BD -1, SD/CP -2, toms -3, hats/cymbals -6, resto -3; crest<8 reduz gain em (8-crest)*0.5",
@@ -14,7 +14,7 @@
  "counts": {
   "mods_total": 869,
   "mods_playable": 788,
-  "kits": 812
+  "kits": 814
  },
  "kits": [
   {
@@ -345619,6 +345619,510 @@
    ],
    "donor_count": 1,
    "uso": "kit proprio de faixa nova (regra 23/12: cada RBS novo vira kit 808+909 proprio); samples do Drive masterizados por voz, slots derivados declarados na skill ia-estilos"
+  },
+  {
+   "name": "Especial PETDuo Drive 808",
+   "file": "Especial PETDuo Drive 808.rbm",
+   "slots": {
+    "808": {
+     "BD": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/ce79b4c5649868f2314a5023f02588a6795494821d70c65646e082171673cf2e.aif",
+      "sha256": "ce79b4c5649868f2314a5023f02588a6795494821d70c65646e082171673cf2e",
+      "size": 30388
+     },
+     "SD1": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/aafc3b42609cab92ac11271a62148cc05ce894125bf1cc042c82b168283c1492.aif",
+      "sha256": "aafc3b42609cab92ac11271a62148cc05ce894125bf1cc042c82b168283c1492",
+      "size": 35334
+     },
+     "SD2": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/1f55ba6632e6a5d437965f1fd11e126475c964e252409fe9a22154ab87673208.aif",
+      "sha256": "1f55ba6632e6a5d437965f1fd11e126475c964e252409fe9a22154ab87673208",
+      "size": 32328
+     },
+     "SD3": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/6ed34ec5a6f51fc586da38b1569db0a97536c175140b585786a0f9553b3e4ec8.aif",
+      "sha256": "6ed34ec5a6f51fc586da38b1569db0a97536c175140b585786a0f9553b3e4ec8",
+      "size": 24110
+     },
+     "SD4": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/439c5b583d1ba0509cd8f64f4a1f15892bc15044f61ee461926e3e70cd1899f5.aif",
+      "sha256": "439c5b583d1ba0509cd8f64f4a1f15892bc15044f61ee461926e3e70cd1899f5",
+      "size": 30124
+     },
+     "SD5": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/4d4507f70fb535e68df46ed1c5c4b5e5c56375e406d26323763f9f0f18ca4253.aif",
+      "sha256": "4d4507f70fb535e68df46ed1c5c4b5e5c56375e406d26323763f9f0f18ca4253",
+      "size": 26514
+     },
+     "N1": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/10d501d832a7d6dc899daa221d7ae987592b5334c57f874ea6fd1f7716065fce.aif",
+      "sha256": "10d501d832a7d6dc899daa221d7ae987592b5334c57f874ea6fd1f7716065fce",
+      "size": 35334
+     },
+     "N2": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/3494f24c8f878f37ed2b9c8172a68d387550125df01e538b7eae2f0df463dd5b.aif",
+      "sha256": "3494f24c8f878f37ed2b9c8172a68d387550125df01e538b7eae2f0df463dd5b",
+      "size": 44154
+     },
+     "N3": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/702ea7d2af202da69d12328ceab2cf6fb72c97e729dbf6537df27442483fd250.aif",
+      "sha256": "702ea7d2af202da69d12328ceab2cf6fb72c97e729dbf6537df27442483fd250",
+      "size": 22104
+     },
+     "N4": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/ac61d449e292f54d370dc6a534fc6c9ef04b3630f569fef05e887d3b8c0a0b1c.aif",
+      "sha256": "ac61d449e292f54d370dc6a534fc6c9ef04b3630f569fef05e887d3b8c0a0b1c",
+      "size": 22104
+     },
+     "CB": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/e461adf99f591db2fd99f0ba7068d4c3d4168a6b796a1f0be4f0c99690a1ee27.aif",
+      "sha256": "e461adf99f591db2fd99f0ba7068d4c3d4168a6b796a1f0be4f0c99690a1ee27",
+      "size": 26514
+     },
+     "CH": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/362db7752e47f25572f4fb01d47ae24003dccea9af454f394d032b43253def4e.aif",
+      "sha256": "362db7752e47f25572f4fb01d47ae24003dccea9af454f394d032b43253def4e",
+      "size": 7992
+     },
+     "OH": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/283b72c1b88eb630e3069fc666d097b8a3ce349d619c483580c222349d9331af.aif",
+      "sha256": "283b72c1b88eb630e3069fc666d097b8a3ce349d619c483580c222349d9331af",
+      "size": 35560
+     },
+     "CY": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/d703ac854082d511e727287083c86f55533e08df6017e72186ca43c12603d02c.aif",
+      "sha256": "d703ac854082d511e727287083c86f55533e08df6017e72186ca43c12603d02c",
+      "size": 83844
+     },
+     "CL": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/878478893cfadeea0709daea64495c0eeb5f543dd2a240c04b5de45249e6d72b.aif",
+      "sha256": "878478893cfadeea0709daea64495c0eeb5f543dd2a240c04b5de45249e6d72b",
+      "size": 13284
+     },
+     "CP": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/f659470ceef4b9ed14e5e05536223632389b1da35d080528bd80fb3f3cd3abb8.aif",
+      "sha256": "f659470ceef4b9ed14e5e05536223632389b1da35d080528bd80fb3f3cd3abb8",
+      "size": 44154
+     },
+     "HC": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/4155ed8efcee8df5601bd2bd691d6b093a305562bdbfc3c6340d867e78e0854d.aif",
+      "sha256": "4155ed8efcee8df5601bd2bd691d6b093a305562bdbfc3c6340d867e78e0854d",
+      "size": 18178
+     },
+     "HT": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/28c0b6c7a2fa86bf2c62891c541bce0df56b929a2ecb448e8eb9c791b6f4723b.aif",
+      "sha256": "28c0b6c7a2fa86bf2c62891c541bce0df56b929a2ecb448e8eb9c791b6f4723b",
+      "size": 26514
+     },
+     "LC": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/1eeb11dee289f253e6464fb59ea18feb031a0a9810da00aa57ea3fdd622382ca.aif",
+      "sha256": "1eeb11dee289f253e6464fb59ea18feb031a0a9810da00aa57ea3fdd622382ca",
+      "size": 44154
+     },
+     "LT": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/3f361dfdfc06dc3cfb4aa4ae9624fa827214ff989c4c91ce35be49cd9a35566d.aif",
+      "sha256": "3f361dfdfc06dc3cfb4aa4ae9624fa827214ff989c4c91ce35be49cd9a35566d",
+      "size": 39744
+     },
+     "MA": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/00668f4113c52a8a69ebb2680eb7c700c235ed40d22b9472a69488d59a576439.aif",
+      "sha256": "00668f4113c52a8a69ebb2680eb7c700c235ed40d22b9472a69488d59a576439",
+      "size": 35334
+     },
+     "MC": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/65bbdf54afe12502aaac887332bf4027683024414303aad2a36fdc8092d45771.aif",
+      "sha256": "65bbdf54afe12502aaac887332bf4027683024414303aad2a36fdc8092d45771",
+      "size": 39744
+     },
+     "MT": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/80b4750043760f1baf419b3a226c40bb85c905d60444527437f3d1baa691bf74.aif",
+      "sha256": "80b4750043760f1baf419b3a226c40bb85c905d60444527437f3d1baa691bf74",
+      "size": 30922
+     },
+     "RS": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/2233c0dd5ae7593678ab7887c93da1bb1dc960129ae06083153f0cc0c9ac04ea.aif",
+      "sha256": "2233c0dd5ae7593678ab7887c93da1bb1dc960129ae06083153f0cc0c9ac04ea",
+      "size": 12402
+     }
+    }
+   },
+   "metrics": {
+    "808": {
+     "slots": 24,
+     "peak_db": -3.5,
+     "rms_db": -14.61,
+     "crest": 12.51,
+     "centroid_hz": 4858,
+     "sub60": 0.0808,
+     "dc_max": 0.001
+    }
+   },
+   "listed": true,
+   "origin": "drive-petduo-hardtechno-2026-12-23",
+   "branch": "hard-techno",
+   "donors": [
+    "Definition Of Hard Techno DOHT Hardtechno Resistance by PETDuo WAV MiDi (Google Drive)"
+   ],
+   "donor_count": 1,
+   "uso": "kit proprio PETDuo hardtechno (ordem 23/12/2026): samples novos do Drive masterizados por voz, kit completo 808+909; fonte por slot na skill ia-pet-duo-hardtechno"
+  },
+  {
+   "name": "Especial PETDuo Drive 909",
+   "file": "Especial PETDuo Drive 909.rbm",
+   "slots": {
+    "909": {
+     "BD1": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/a268b0c449ed60c73af359a6de18ddfdfbdefd1a05376bb201be572afaaf506b.aif",
+      "sha256": "a268b0c449ed60c73af359a6de18ddfdfbdefd1a05376bb201be572afaaf506b",
+      "size": 52974
+     },
+     "BD2": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/ce79b4c5649868f2314a5023f02588a6795494821d70c65646e082171673cf2e.aif",
+      "sha256": "ce79b4c5649868f2314a5023f02588a6795494821d70c65646e082171673cf2e",
+      "size": 30388
+     },
+     "BD3": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/a4b14fad60f21a070fec7c345e322baa11ccf793f9f7b4cdefa2e36684fb97ec.aif",
+      "sha256": "a4b14fad60f21a070fec7c345e322baa11ccf793f9f7b4cdefa2e36684fb97ec",
+      "size": 61792
+     },
+     "BD4": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/d90ab8575806e8ea11990e376727fa019df0e8983d186ca4d6bd1728506a6702.aif",
+      "sha256": "d90ab8575806e8ea11990e376727fa019df0e8983d186ca4d6bd1728506a6702",
+      "size": 52974
+     },
+     "SD1": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/aafc3b42609cab92ac11271a62148cc05ce894125bf1cc042c82b168283c1492.aif",
+      "sha256": "aafc3b42609cab92ac11271a62148cc05ce894125bf1cc042c82b168283c1492",
+      "size": 35334
+     },
+     "SD2": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/1f55ba6632e6a5d437965f1fd11e126475c964e252409fe9a22154ab87673208.aif",
+      "sha256": "1f55ba6632e6a5d437965f1fd11e126475c964e252409fe9a22154ab87673208",
+      "size": 32328
+     },
+     "SD3": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/6ed34ec5a6f51fc586da38b1569db0a97536c175140b585786a0f9553b3e4ec8.aif",
+      "sha256": "6ed34ec5a6f51fc586da38b1569db0a97536c175140b585786a0f9553b3e4ec8",
+      "size": 24110
+     },
+     "SD4": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/439c5b583d1ba0509cd8f64f4a1f15892bc15044f61ee461926e3e70cd1899f5.aif",
+      "sha256": "439c5b583d1ba0509cd8f64f4a1f15892bc15044f61ee461926e3e70cd1899f5",
+      "size": 30124
+     },
+     "SD5": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/da5c89ffdc5099af193ec9f88354052ddb16e64f4dfc50fc1fa0575c45b6a418.aif",
+      "sha256": "da5c89ffdc5099af193ec9f88354052ddb16e64f4dfc50fc1fa0575c45b6a418",
+      "size": 26514
+     },
+     "SDN1": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/31508cfac3837b7fa499bb5fdfabd84fe1ffa2fef93995b9160e5b8daa8777e6.aif",
+      "sha256": "31508cfac3837b7fa499bb5fdfabd84fe1ffa2fef93995b9160e5b8daa8777e6",
+      "size": 24486
+     },
+     "SDN2": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/b8b3373f30b2677197277fdff9bff3e4b256388a489050f6cd95326a5db27d9c.aif",
+      "sha256": "b8b3373f30b2677197277fdff9bff3e4b256388a489050f6cd95326a5db27d9c",
+      "size": 35334
+     },
+     "SDN3": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/f78796ae5ce19e70fe7a8e32e0e0f22df603900c013d8accf958762e5c119e2a.aif",
+      "sha256": "f78796ae5ce19e70fe7a8e32e0e0f22df603900c013d8accf958762e5c119e2a",
+      "size": 27486
+     },
+     "LT": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/3f361dfdfc06dc3cfb4aa4ae9624fa827214ff989c4c91ce35be49cd9a35566d.aif",
+      "sha256": "3f361dfdfc06dc3cfb4aa4ae9624fa827214ff989c4c91ce35be49cd9a35566d",
+      "size": 39744
+     },
+     "MT": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/80b4750043760f1baf419b3a226c40bb85c905d60444527437f3d1baa691bf74.aif",
+      "sha256": "80b4750043760f1baf419b3a226c40bb85c905d60444527437f3d1baa691bf74",
+      "size": 30922
+     },
+     "HT": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/9350a8d6bdf7935589658db3c398bf6827bb2e4fcda6fe7f344ffec5fe88c89c.aif",
+      "sha256": "9350a8d6bdf7935589658db3c398bf6827bb2e4fcda6fe7f344ffec5fe88c89c",
+      "size": 26514
+     },
+     "CHH": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/362db7752e47f25572f4fb01d47ae24003dccea9af454f394d032b43253def4e.aif",
+      "sha256": "362db7752e47f25572f4fb01d47ae24003dccea9af454f394d032b43253def4e",
+      "size": 7992
+     },
+     "OHH": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/283b72c1b88eb630e3069fc666d097b8a3ce349d619c483580c222349d9331af.aif",
+      "sha256": "283b72c1b88eb630e3069fc666d097b8a3ce349d619c483580c222349d9331af",
+      "size": 35560
+     },
+     "CCY": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/cdf4411c3c0b0ce48386b14bf311438067984e83464ab0c1ef86cbadaf30385d.aif",
+      "sha256": "cdf4411c3c0b0ce48386b14bf311438067984e83464ab0c1ef86cbadaf30385d",
+      "size": 86260
+     },
+     "RCY": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/5556cd767ea2abd170d3111678b5885b97f7056c30d5d2c03147eaa6ae2e8400.aif",
+      "sha256": "5556cd767ea2abd170d3111678b5885b97f7056c30d5d2c03147eaa6ae2e8400",
+      "size": 61792
+     },
+     "RS": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/2233c0dd5ae7593678ab7887c93da1bb1dc960129ae06083153f0cc0c9ac04ea.aif",
+      "sha256": "2233c0dd5ae7593678ab7887c93da1bb1dc960129ae06083153f0cc0c9ac04ea",
+      "size": 12402
+     },
+     "HC": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/7b40b4e9ed35d029da751fa02750118e4df20cafbff9fa237995359eb71d1de9.aif",
+      "sha256": "7b40b4e9ed35d029da751fa02750118e4df20cafbff9fa237995359eb71d1de9",
+      "size": 39744
+     }
+    }
+   },
+   "metrics": {
+    "909": {
+     "slots": 21,
+     "peak_db": -2.0,
+     "rms_db": -14.55,
+     "crest": 12.29,
+     "centroid_hz": 5133,
+     "sub60": 0.0744,
+     "dc_max": 0.001
+    }
+   },
+   "listed": true,
+   "origin": "drive-petduo-hardtechno-2026-12-23",
+   "branch": "hard-techno",
+   "donors": [
+    "Definition Of Hard Techno DOHT Hardtechno Resistance by PETDuo WAV MiDi (Google Drive)"
+   ],
+   "donor_count": 1,
+   "uso": "kit proprio PETDuo hardtechno (ordem 23/12/2026): samples novos do Drive masterizados por voz, kit completo 808+909; fonte por slot na skill ia-pet-duo-hardtechno"
   }
  ]
 }
