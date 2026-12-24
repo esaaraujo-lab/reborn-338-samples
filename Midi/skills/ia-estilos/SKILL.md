@@ -608,3 +608,14 @@ total = 0, gate check-demo-kit PASS, RKIT/GLOB sem banner (E-KIT-11),
 provas MP3 −11,1/−10,2 LUFS, TP −0,69/−0,78. Próximos lotes:
 stems longos EDMWorkFiles/CLA (extrair one-shots de KICK/HH/Sn/Toms),
 5_PRACTICE STEMS, e só depois mp3 de curso (não é sample).
+
+## Big beat — Chemical Brothers "It Doesn't Matter" (fontes, 23/12/2026)
+
+Fontes: Lothar and the Hand People — "It Comes On Anyhow" (1968): chant,
+theremin, bleeps (crédito oficial); 2nd Chapter of Acts — "The Devil's
+Lost Again" (1974): break de bateria acústica funky; George Harrison —
+"No Time or Space" (1969): FX Moog. Kit Especial It Doesn't Matter v3
+mapeia por elemento (break nos slots de bateria, FX theremin/Moog nos
+stabs/cowbell/maraca/claves) com samples reais da biblioteca por medição,
+masterizados por voz. Áudio original não extraído/publicado; chant não
+reproduzido. Cruza com producao-drums-808-909.
