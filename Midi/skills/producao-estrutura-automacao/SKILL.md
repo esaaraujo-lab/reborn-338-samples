@@ -81,6 +81,22 @@ frases irregulares e automação assimétrica. Estilos:
 - Entradas escalonadas no clímax (Terracotta 219–232), saídas
   também escalonadas no respiro — nada liga/desliga em bloco.
 
+### 6. Drop pelo vazio (reel @enxame_school, 25/12/2026)
+- O drop não começa no drop: riser sobe (303 filtrada entrando
+  no break, cutoff/level assimétricos a cada 1–3 compassos),
+  o grave some (level do 303-2 caindo, 909 sem bd, 808 sem a
+  parede de ch), a caixa acelera (fill → roll flam no último
+  compasso do build) e por **1 compasso não sobra nada**
+  (todas as máquinas off).
+- É o vazio que faz o grave bater forte na volta: retorno
+  escalonado no compasso seguinte (909+303s, 808 um compasso
+  depois), timbres/levels restaurados aos valores originais.
+- Tirar antes de colocar: aplicar sobre faixa existente sem
+  deslocar compassos nem reescrever bassline/kit — só
+  enabled/pattern livre/level/cutoff na janela do build.
+- Caso medido: Puta (Drop), build 163–167, vazio 168, drop
+  169 (808 em 170), kit Especial Puta Drop 808/909.
+
 ## QC medido antes de entregar
 - [ ] Gaps de troca por máquina medidos no mapa: sem múltiplos
       de 8 religiosos, frases 3/5/7/11/13 presentes.
