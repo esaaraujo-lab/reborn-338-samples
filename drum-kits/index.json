@@ -1,7 +1,7 @@
 {
  "format": "reborn-drum-kit-mastering-index",
  "version": 2,
- "generated": "2026-12-24T02:30:00Z",
+ "generated": "2026-12-25T22:25:08Z",
  "algorithm": {
   "slots": "[gain_db, hpf_hz, drive] por voz 808/909 presente e mensuravel (peak > -60 dB); 303 fora",
   "gain_db": "alvo_peak(papel)-peak_db, clamp [-12,12]; alvo BD -1, SD/CP -2, toms -3, hats/cymbals -6, resto -3; crest<8 reduz gain em (8-crest)*0.5",
@@ -14,7 +14,7 @@
  "counts": {
   "mods_total": 869,
   "mods_playable": 788,
-  "kits": 814
+  "kits": 816
  },
  "kits": [
   {
@@ -326934,7 +326934,7 @@
    "listed": false
   },
   {
-   "name": "\u00c7oNaNbox 2.0",
+   "name": "ÇoNaNbox 2.0",
    "file": "CoNaNBox.rbm",
    "slots": {
     "808": {
@@ -346123,6 +346123,514 @@
    ],
    "donor_count": 1,
    "uso": "kit proprio PETDuo hardtechno (ordem 23/12/2026): samples novos do Drive masterizados por voz, kit completo 808+909; fonte por slot na skill ia-pet-duo-hardtechno"
+  },
+  {
+   "name": "Especial Puta Drop 808",
+   "file": "Especial Puta Drop 808.rbm",
+   "style": "acid techno",
+   "camelot": "11A",
+   "slots": {
+    "808": {
+     "BD": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/961a1bbc04af2b94f3325456947b1685adcb3d2d464317be96a65a45582df4e5.aif",
+      "sha256": "961a1bbc04af2b94f3325456947b1685adcb3d2d464317be96a65a45582df4e5",
+      "size": 35600
+     },
+     "SD1": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/5a3e1a62ce4f39917dbd2911372be1ccbe94f25a2987519b1a8e918ed7e3afbf.aif",
+      "sha256": "5a3e1a62ce4f39917dbd2911372be1ccbe94f25a2987519b1a8e918ed7e3afbf",
+      "size": 15090
+     },
+     "SD2": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/67c3602c1906c9d9c4be794b1521d4a1ec50f27dbdee8c20db151860073c1849.aif",
+      "sha256": "67c3602c1906c9d9c4be794b1521d4a1ec50f27dbdee8c20db151860073c1849",
+      "size": 282296
+     },
+     "SD3": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/580ca8025f17b50dd631b138795d35526c14a5b71a08c8ea9224f428ab2572c0.aif",
+      "sha256": "580ca8025f17b50dd631b138795d35526c14a5b71a08c8ea9224f428ab2572c0",
+      "size": 26516
+     },
+     "SD4": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/4702ccc1794055b6e697e1cd971d997e58fdb6fe4dcf7bcafe9af92734997e8d.aif",
+      "sha256": "4702ccc1794055b6e697e1cd971d997e58fdb6fe4dcf7bcafe9af92734997e8d",
+      "size": 23450
+     },
+     "SD5": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/98bf2c3966d3c13564a01498e839cf545f78314d714d8dde2243eb56c99228db.aif",
+      "sha256": "98bf2c3966d3c13564a01498e839cf545f78314d714d8dde2243eb56c99228db",
+      "size": 44154
+     },
+     "N1": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/e5eeaede406428ef6a785d6900c678e5ee58c329c7ec85950944b82499d13e09.aif",
+      "sha256": "e5eeaede406428ef6a785d6900c678e5ee58c329c7ec85950944b82499d13e09",
+      "size": 35334
+     },
+     "N2": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/6b8b617f143e4419e984e19592db0bb9333056fd3b67fd273d960eb0bbaf3c7b.aif",
+      "sha256": "6b8b617f143e4419e984e19592db0bb9333056fd3b67fd273d960eb0bbaf3c7b",
+      "size": 84640
+     },
+     "N3": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/d70cfb5fc8901b47075e1854910aea45c8c0cff3ef650db408e3e6f2f4263e0d.aif",
+      "sha256": "d70cfb5fc8901b47075e1854910aea45c8c0cff3ef650db408e3e6f2f4263e0d",
+      "size": 13794
+     },
+     "N4": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/4c78c423cd18949004198d7a9188438f3ca1d615fff0192d882adc4c4626663a.aif",
+      "sha256": "4c78c423cd18949004198d7a9188438f3ca1d615fff0192d882adc4c4626663a",
+      "size": 24994
+     },
+     "CB": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/4c16b33d3d00ccaa3a2139bbe0e428b788415f81e1a3538fa9b929e6349a219f.aif",
+      "sha256": "4c16b33d3d00ccaa3a2139bbe0e428b788415f81e1a3538fa9b929e6349a219f",
+      "size": 302454
+     },
+     "CH": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/bbfc042eea2b28a6985427ae993ff0da256ab17d0a1e47ecaa6c8f281cde57af.aif",
+      "sha256": "bbfc042eea2b28a6985427ae993ff0da256ab17d0a1e47ecaa6c8f281cde57af",
+      "size": 9352
+     },
+     "CL": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/8f22bce462bf8ceec11704cd4f196a86c7ef51ae7e4a40169873be993cd7fdfb.aif",
+      "sha256": "8f22bce462bf8ceec11704cd4f196a86c7ef51ae7e4a40169873be993cd7fdfb",
+      "size": 152186
+     },
+     "CP": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/b1b4956d4ecf163743ad8a3bc307eac0b0ee180317cde1f38d2e2f611843598d.aif",
+      "sha256": "b1b4956d4ecf163743ad8a3bc307eac0b0ee180317cde1f38d2e2f611843598d",
+      "size": 105894
+     },
+     "CY": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/634b2ed4aaa8bced69a0cdaf10c474ba56b3080cfa923c87f96361c5ece5a49f.aif",
+      "sha256": "634b2ed4aaa8bced69a0cdaf10c474ba56b3080cfa923c87f96361c5ece5a49f",
+      "size": 134550
+     },
+     "HC": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/217bc2a7ec5548f80c756744f0f05cf0ea913d0fe43fb840d92ee3e1af55f8c1.aif",
+      "sha256": "217bc2a7ec5548f80c756744f0f05cf0ea913d0fe43fb840d92ee3e1af55f8c1",
+      "size": 152186
+     },
+     "HT": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/c463398bc8515c1cabf5a18b392a221a4801ff5c6d371d99a9548364ac185387.aif",
+      "sha256": "c463398bc8515c1cabf5a18b392a221a4801ff5c6d371d99a9548364ac185387",
+      "size": 144394
+     },
+     "LC": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/ea769d62580ca3d8259af1e92fd0e5121700cb8ff4addca8d2e954cc42a6fce2.aif",
+      "sha256": "ea769d62580ca3d8259af1e92fd0e5121700cb8ff4addca8d2e954cc42a6fce2",
+      "size": 255866
+     },
+     "LT": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/71d58a5ef5d3c801f72182890a36e2eb5e940fe7f3977b59d2ac7f91674f2a29.aif",
+      "sha256": "71d58a5ef5d3c801f72182890a36e2eb5e940fe7f3977b59d2ac7f91674f2a29",
+      "size": 118962
+     },
+     "MA": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/c48df6a29adca3dd0f4099c59e57759762433377e28c6e4f5fa9271a915b7ed7.aif",
+      "sha256": "c48df6a29adca3dd0f4099c59e57759762433377e28c6e4f5fa9271a915b7ed7",
+      "size": 129980
+     },
+     "MC": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/b91bf2d41113113f4ac2b34b143636c9b696d334536c580dcd5b075bf1fc13ee.aif",
+      "sha256": "b91bf2d41113113f4ac2b34b143636c9b696d334536c580dcd5b075bf1fc13ee",
+      "size": 149994
+     },
+     "MT": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/05f169edcd4387d1ddce3ad814b8c9a098058a8779d6865613db1d29174a7b6f.aif",
+      "sha256": "05f169edcd4387d1ddce3ad814b8c9a098058a8779d6865613db1d29174a7b6f",
+      "size": 158814
+     },
+     "OH": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/901af77e75a16f3628caf2320a44ac0ab5c1066e1fb6b2bf448782db4cba8c29.aif",
+      "sha256": "901af77e75a16f3628caf2320a44ac0ab5c1066e1fb6b2bf448782db4cba8c29",
+      "size": 20216
+     },
+     "RS": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/0051ea7aa60b04e356afe988e60ac2edeabb6f8d2d3ef95fbdd5fc1d69db084b.aif",
+      "sha256": "0051ea7aa60b04e356afe988e60ac2edeabb6f8d2d3ef95fbdd5fc1d69db084b",
+      "size": 11452
+     }
+    }
+   },
+   "metrics": {
+    "808": {
+     "slots": 24,
+     "peak_db": -1.78,
+     "rms_db": -17.88,
+     "crest": 15.17,
+     "centroid_hz": 1219,
+     "sub60": 0.0539,
+     "dc_max": 0.0002
+    }
+   },
+   "listed": true,
+   "origin": "especial-puta-drop-2026-12-25",
+   "branch": "acid-techno-drop",
+   "donors": [
+    "DnB - Black Tie Atmospheric Fire"
+   ],
+   "donor_count": 1,
+   "uso": "808 da Puta (Drop) 143 BPM: riser 163-167, vazio 168, retorno 169; samples masterizados por voz do kit doador"
+  },
+  {
+   "name": "Especial Puta Drop 909",
+   "file": "Especial Puta Drop 909.rbm",
+   "style": "acid techno",
+   "camelot": "11A",
+   "slots": {
+    "909": {
+     "BD1": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/295595bf726f0de42a984af0f16c9e85c3179cd6723532337fe3589205c04a04.aif",
+      "sha256": "295595bf726f0de42a984af0f16c9e85c3179cd6723532337fe3589205c04a04",
+      "size": 34246
+     },
+     "BD2": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/7c3c388de5ccc4e0daf02fda75517ce06b34b4be5ef8ca3dd3d800d1069e5835.aif",
+      "sha256": "7c3c388de5ccc4e0daf02fda75517ce06b34b4be5ef8ca3dd3d800d1069e5835",
+      "size": 35334
+     },
+     "BD3": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/3ab5cdde197b15b619b01850fac10122642e746e968c9b8df1ebbc4138c849cc.aif",
+      "sha256": "3ab5cdde197b15b619b01850fac10122642e746e968c9b8df1ebbc4138c849cc",
+      "size": 30884
+     },
+     "BD4": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/457576c9d124590bd4113bf96303186cc6cc448cbe70ac01892d266ed608dd90.aif",
+      "sha256": "457576c9d124590bd4113bf96303186cc6cc448cbe70ac01892d266ed608dd90",
+      "size": 33172
+     },
+     "SD1": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/b368a1847f1ff192b6351f4b42a65528a423543784ece54fd864b6d67511e2d6.aif",
+      "sha256": "b368a1847f1ff192b6351f4b42a65528a423543784ece54fd864b6d67511e2d6",
+      "size": 35336
+     },
+     "SD2": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/1546d9ec7b51bfd5285e039be9f42399fbaa526d6153d9c5817e7bb277a64887.aif",
+      "sha256": "1546d9ec7b51bfd5285e039be9f42399fbaa526d6153d9c5817e7bb277a64887",
+      "size": 18976
+     },
+     "SD3": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/e21b38f66f89663a118c22f71dfd72e0b71b67d95e57bd7b85744d3c3bb3bce0.aif",
+      "sha256": "e21b38f66f89663a118c22f71dfd72e0b71b67d95e57bd7b85744d3c3bb3bce0",
+      "size": 25654
+     },
+     "SD4": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/9a0c41448e159d0c6e40b35678fcd3c77a990b1c96068cc0b83043e0d5b7f114.aif",
+      "sha256": "9a0c41448e159d0c6e40b35678fcd3c77a990b1c96068cc0b83043e0d5b7f114",
+      "size": 35730
+     },
+     "SD5": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/60b168b73a25f5da57367f5aae0d0b7bd4a62c642548674a6aa3664610f79b47.aif",
+      "sha256": "60b168b73a25f5da57367f5aae0d0b7bd4a62c642548674a6aa3664610f79b47",
+      "size": 16240
+     },
+     "SDN1": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/0b61dd6052feda00fded3b80a3c7f1b945445319857173c57e5c0452e0c200b7.aif",
+      "sha256": "0b61dd6052feda00fded3b80a3c7f1b945445319857173c57e5c0452e0c200b7",
+      "size": 28312
+     },
+     "SDN2": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/bc91a13d371c311e13a380b8fecd2caab33bab2864e0bb48fec7710bf21f5a67.aif",
+      "sha256": "bc91a13d371c311e13a380b8fecd2caab33bab2864e0bb48fec7710bf21f5a67",
+      "size": 10966
+     },
+     "SDN3": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/9478b9c9b5bb5b4cf6227528afb0acd28245c1a017f2f1ef6d409865233d3d6c.aif",
+      "sha256": "9478b9c9b5bb5b4cf6227528afb0acd28245c1a017f2f1ef6d409865233d3d6c",
+      "size": 70622
+     },
+     "LT": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/d715d8193d78126c7e337d70a897515c0fb77be7da49c29798bdfca8b3dfce4b.aif",
+      "sha256": "d715d8193d78126c7e337d70a897515c0fb77be7da49c29798bdfca8b3dfce4b",
+      "size": 165796
+     },
+     "MT": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/7e761b71e81aa31c59c9184eba0d1e4845d59d71561ce01f3d46211891a9145d.aif",
+      "sha256": "7e761b71e81aa31c59c9184eba0d1e4845d59d71561ce01f3d46211891a9145d",
+      "size": 35774
+     },
+     "HT": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/87e7a91edd3f92905ef7ee904ac976d7ac7c374a4dc009bdb8331a9502415f25.aif",
+      "sha256": "87e7a91edd3f92905ef7ee904ac976d7ac7c374a4dc009bdb8331a9502415f25",
+      "size": 81734
+     },
+     "RS": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/1d0776d6f9b8866447b2d54d08cec1e52368287b829d3c2e60bc8cfb1ab72912.aif",
+      "sha256": "1d0776d6f9b8866447b2d54d08cec1e52368287b829d3c2e60bc8cfb1ab72912",
+      "size": 70614
+     },
+     "HC": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/d9bf1419361b9f784ec2060ad17ccca7f2bef1b96af222173aa2ca017f409ad8.aif",
+      "sha256": "d9bf1419361b9f784ec2060ad17ccca7f2bef1b96af222173aa2ca017f409ad8",
+      "size": 19492
+     },
+     "CHH": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/28f5a6849cd05aad6192b855614c97ccfc9158f346c20aaa45b16f02df50a3b6.aif",
+      "sha256": "28f5a6849cd05aad6192b855614c97ccfc9158f346c20aaa45b16f02df50a3b6",
+      "size": 8800
+     },
+     "OHH": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/22aa074b498c5bd3454bf9f639a40780ef6b9394245d103376eeabf5eea8adad.aif",
+      "sha256": "22aa074b498c5bd3454bf9f639a40780ef6b9394245d103376eeabf5eea8adad",
+      "size": 29940
+     },
+     "CCY": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/7577e6ab2e068e3145352cfe02884e48e33979f5c4d5d5e423cc23c27b4a1e05.aif",
+      "sha256": "7577e6ab2e068e3145352cfe02884e48e33979f5c4d5d5e423cc23c27b4a1e05",
+      "size": 115172
+     },
+     "RCY": {
+      "treatment": [
+       0,
+       0,
+       0
+      ],
+      "file": "pack/db8b2d7e5e3f62a0f3dc7332f5a59441120f1b911e7f3c219f5ef9deb3cf209b.aif",
+      "sha256": "db8b2d7e5e3f62a0f3dc7332f5a59441120f1b911e7f3c219f5ef9deb3cf209b",
+      "size": 29930
+     }
+    }
+   },
+   "metrics": {
+    "909": {
+     "slots": 21,
+     "peak_db": -1.37,
+     "rms_db": -15.65,
+     "crest": 14.39,
+     "centroid_hz": 2486,
+     "sub60": 0.0714,
+     "dc_max": 0.0006
+    }
+   },
+   "listed": true,
+   "origin": "especial-puta-drop-2026-12-25",
+   "branch": "acid-techno-drop",
+   "donors": [
+    "DnB - Black Tie Dancefloor Dream"
+   ],
+   "donor_count": 1,
+   "uso": "909 da Puta (Drop) 143 BPM: riser 163-167, vazio 168, retorno 169; samples masterizados por voz do kit doador"
   }
  ]
 }
