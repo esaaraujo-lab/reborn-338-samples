@@ -13,7 +13,7 @@ resumo rápido de BPM/baixo/bumbo/303 por estilo vive em `ia-estilos`.
 
 ## Arquivos desta skill
 
-- `produtores.md` — **89 atos produtores** (linhas `| P01 |` … `| P89 |`; P65–P88 madrugada 21/12/2026, seção G; P89 CEAZY perfil 25/12/2026, seção H),
+- `produtores.md` — **89 atos produtores** (linhas `| P01 |` … `| P89 |`; P65–P88 madrugada 21/12/2026, seção G; P89 hard-zaag perfil 25/12/2026, seção H),
   agrupados por família, com estilo, peso, BPM típico, assinatura e técnica
   Reborn por ato.
 - `djs.md` — **30 DJs** (linhas `| D01 |` … `| D30 |`): técnica de set,
@@ -226,7 +226,7 @@ textura; Ancient Methods = EBM/war funk, Claudio PRC/Svreca = hipnose
 profunda/clínica). Receita em `producao-hard-150-158`; banco
 `Midi/stems-midi.json`.
 
-## Perfil 25/12/2026 — CEAZY (@ceazy_techno, Delhi)
+## Perfil 25/12/2026 — hard zaag
 Ficha P89 em `produtores.md` §H. Auditoria de 23 reels sem escuta
 direta (tonalidade/síntese exata não acessíveis, inferências
 marcadas na skill): bio Hard Techno/Hardstyle/ZAAG, parceiro
@@ -236,5 +236,5 @@ industrial protagonista em variantes Stomper/Puncher/Jumper por
 seção, cauda saw = baixo sem stem separado, 150–160 núcleo
 (168 Yard Man, 180 zaag, rampa 160→180), breakdown
 piano/pad/vocal x drop industrial, drop 8 compassos sem hats.
-Receita completa por máquina em `producao-ceazy`; stems ceazy
+Receita completa por máquina em `producao-hard-zaag`; stems hard-zaag
 160 BPM vertente schranz no banco.

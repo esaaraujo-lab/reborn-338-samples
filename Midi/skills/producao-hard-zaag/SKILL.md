@@ -1,15 +1,14 @@
 ---
-name: producao-ceazy
-description: "Assinatura CEAZY (@ceazy_techno, Delhi) auditada em 23 reels (25/12/2026): schranz/industrial x hardstyle/uptempo zaag, remix melódico emotivo com kick industrial protagonista em variantes nomeadas (Stomper/Puncher/Jumper), cauda zaag saw saturada fazendo papel de baixo, BPM 150–160 núcleo com rampas 160→180, breakdown piano/pad/vocal x drop industrial — receita por máquina 303-2/303-1/808/909/707, arranjo irregular e QC."
+name: producao-hard-zaag
+description: "Hard zaag auditado em perfil techno, 23 reels (25/12/2026): schranz/industrial x hardstyle/uptempo zaag, remix melódico emotivo com kick industrial protagonista em variantes nomeadas (Stomper/Puncher/Jumper), cauda zaag saw saturada fazendo papel de baixo, BPM 150–160 núcleo com rampas 160→180, breakdown piano/pad/vocal x drop industrial — receita por máquina 303-2/303-1/808/909/707, arranjo irregular e QC."
 ---
 
-# producao-ceazy — schranz/industrial x zaag emotivo, kick protagonista
+# producao-hard-zaag — schranz/industrial x zaag emotivo, kick protagonista
 
-Skill de artista do ramo A HARD (mega árvore em
-`skill-master-reborn`): CEAZY, Delhi, bio Hard
-Techno/Hardstyle/ZAAG; parceiro de cena @beyondbelief.ofc
-(schranz/hardtekk/groove/hardbounce). Fundamento de estilo em
-`ia-hard-techno` e `ia-estilos` §9; ficha do ato em
+Skill de estilo do ramo A HARD (mega árvore em
+`skill-master-reborn`), sem nome de artista (25/12/2026): hard techno/hardstyle/zaag, vizinhança
+schranz/hardtekk/groove/hardbounce. Fundamento de estilo em
+`ia-hard-techno` e `ia-estilos` §9; ficha do estilo em
 `ia-hard-techno-produtores`; parede schranz em
 `producao-schranz`; hard atual 150–158 em
 `producao-hard-150-158` (vizinho, não duplicar: lá o pedal é
@@ -23,7 +22,7 @@ e `producao-roda-de-notas`.
 
 ## Origem e limites (declarar sempre)
 
-- Auditoria de 25/12/2026 sobre 23 reels do perfil via
+- Auditoria de 25/12/2026 sobre 23 reels de perfil techno via
   instagram-cli: captions, lanes/stems nomeados nos vídeos de
   produção, BPM declarado nas peças e estrutura visível.
 - **Sem escuta direta do áudio**: tonalidade exata, síntese
@@ -62,16 +61,12 @@ e `producao-roda-de-notas`.
 
 ## BPM e referências observadas
 
-- Núcleo **150–160 BPM**; extremos observados: 168 (Yard Man)
-  e 180 (zaag/uptempo); gesto de **rampa 160→180** dentro da
-  peça (BEAUZ — No Baile, zaag 160→180).
-- Referências da auditoria (técnica, nunca cópia): KUKO —
-  Tageslicht remix a 160; RÜFÜS — In The Moment a 150–160
-  (melodia emotiva sobre kick industrial); BEAUZ — No Baile
-  zaag com rampa 160→180; Yard Man a 168; Devil and Angel com
-  support de Vendex (vizinho de cena do hard-atual bounce —
-  ver `producao-hard-150-158` e ficha Vendex em
-  `ia-hard-techno-produtores`).
+- Núcleo **150–160 BPM**; extremos observados: 168 e 180
+  (zaag/uptempo); gesto de **rampa 160→180** dentro da peça.
+- Referências da auditoria só como técnica, sem nomes:
+  remix a 160; melodia emotiva sobre kick industrial a
+  150–160; zaag com rampa 160→180; peça a 168; vizinhança
+  hard-atual bounce (ver `producao-hard-150-158`).
 - BPM sozinho nunca define estilo (`ia-estilos`): 168–180 aqui
   continua four-floor zaag/schranz, não vira DnB nem gabber
   sem o desenho correspondente. Acima de ~165 declarar
@@ -79,7 +74,7 @@ e `producao-roda-de-notas`.
 
 ## Mapa lanes → máquinas Reborn
 
-| Lane CEAZY | Máquina | Papel |
+| Lane do estilo | Máquina | Papel |
 |---|---|---|
 | Kick (Stomper/Puncher/Jumper) | 909 dona + 808 camada tonal | protagonista, variante por seção |
 | Hats | 909 ch + 707 oh/ch | offbeat; some 8 compassos no drop |
@@ -144,8 +139,7 @@ e `producao-roda-de-notas`.
 
 - **Puncher** *(inferência)*: kick tonal curto e socado —
   camada 808 afinada na raiz sob o Stomper ou dona sozinha em
-  seção de bounce/groove (vizinhança hardbounce do parceiro
-  @beyondbelief.ofc). Um desenho de kick por vez: Puncher
+  seção de bounce/groove (vizinhança hardbounce). Um desenho de kick por vez: Puncher
   sozinho ou colado no four-floor, nunca rival deslocado.
 - **Jumper** *(inferência)*: variante saltitante — kick com
   antecipação/ghost (steps 3/7/11/15 como tempero) ou troca
@@ -209,7 +203,7 @@ entrada antecipada de uma lane) para não virar carimbo.
 ## Stems MIDI desta assinatura
 
 Banco `Midi/stems-midi.json` do reborn-338-samples, produtor
-`ceazy`, vertente `schranz`, 160 BPM, 8 compassos, 5 stems
+`hard-zaag`, vertente `schranz`, 160 BPM, 8 compassos, 5 stems
 originais por máquina (303-2 cauda/baixo, 303-1 lead/arp, 808
 Puncher/ghost, 909 Stomper/hats, 707 hats offbeat) — assinatura
 de estilo, nunca transcrição. Índices `Midi/index.json`

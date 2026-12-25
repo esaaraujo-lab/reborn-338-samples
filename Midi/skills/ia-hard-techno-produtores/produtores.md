@@ -132,13 +132,13 @@ de cada ato abaixo em `Midi/midi/` do reborn-338-samples, índice
 | P87 | Neil Landstrumm | acid techno UK | 4 | 142–152 | acid aspero, funk de máquina (Brighton) | 303-1 densa com slide/accent, ghost snare 808 |
 | P88 | Jerome Hill | acid techno UK | 4 | 138–148 | acid de squat, loop cru | loop cru 909/707, acid em respostas curtas |
 
-## H. Perfil 25/12/2026 — CEAZY (auditoria de perfil, sem escuta direta)
+## H. Perfil 25/12/2026 — hard zaag (auditoria de perfil, sem escuta direta)
 
 Stems MIDI originais por máquina (303-2/303-1/808/909/707, 8 compassos,
 160 BPM, vertente schranz) em `Midi/midi/` do reborn-338-samples, índice
-`Midi/stems-midi.json`. Receita completa em `producao-ceazy`; limites da
+`Midi/stems-midi.json`. Receita completa em `producao-hard-zaag`; limites da
 auditoria (23 reels, sem áudio direto) declarados lá.
 
 | # | Produtor | Estilo | Peso | BPM | Assinatura sonora | Técnica → Reborn |
 |---|---|---|---|---|---|---|
-| P89 | CEAZY | schranz/industrial x zaag emotivo | 5 | 150–160 (168–180 extremos) | kick protagonista em variantes nomeadas Stomper/Puncher/Jumper por seção, cauda saw saturada como baixo, remix melódico emotivo x drop industrial | 303-2 cauda/baixo saw sem stem rival, 303-1 lead/arp emotivo, 909 Stomper dono, 808 Puncher tonal/Jumper antecipação, 707 hats offbeat; drop 8 compassos sem hats, rampa 160→180 no build |
+| P89 | hard-zaag | schranz/industrial x zaag emotivo | 5 | 150–160 (168–180 extremos) | kick protagonista em variantes nomeadas Stomper/Puncher/Jumper por seção, cauda saw saturada como baixo, remix melódico emotivo x drop industrial | 303-2 cauda/baixo saw sem stem rival, 303-1 lead/arp emotivo, 909 Stomper dono, 808 Puncher tonal/Jumper antecipação, 707 hats offbeat; drop 8 compassos sem hats, rampa 160→180 no build |
