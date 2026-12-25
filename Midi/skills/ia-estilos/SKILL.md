@@ -187,8 +187,8 @@ ver DnB × hard (§4); schranz × industrial techno (schranz é loop percussivo
 cru e mais rápido); peak-time techno × hard techno (fronteira fina: distorção
 do kick e rumble decidem — na dúvida, confiança média e anotar).
 Fronteira zaag/uptempo emotiva (kick com cauda saw = baixo, variantes
-de kick por seção, 150–160 com rampa até 180): assinatura CEAZY em
-`producao-ceazy` — declarar mistura hardstyle/zaag, não schranz puro.
+de kick por seção, 150–160 com rampa até 180): assinatura hard-zaag em
+`producao-hard-zaag` — declarar mistura hardstyle/zaag, não schranz puro.
 
 ## 10. Dubstep / Riddim — 138–142 (half-time 70), snare no 3
 
@@ -563,7 +563,9 @@ Papéis medidos no lote 1 (agrupamento por função, não por nome):
 ### Cruzamentos obrigatórios
 
 `producao-drums-808-909` (esqueleto×camada, um kick dono),
-`producao-estrutura-automacao` (FX de transição por seção),
+`producao-estrutura-automacao` (FX de transição por seção; §6
+drop pelo vazio — riser, grave some, caixa acelera, 1 compasso
+vazio, retorno escalonado; caso Puta (Drop) 25/12/2026),
 `producao-dnb-two-step` §7 e `producao-dnb-pesado` (famílias DnB),
 `producao-hard-150-158` (família hard), `producao-techno-classico`,
 `ia-hard-drums-bass` (fusão), `ia-producao-musical` §6 (produção e
@@ -660,12 +662,12 @@ QZB, Visages, Monty, Screamarts). Banco Midi: 1301 .mid, stems-midi
 1083, 241 produtores. Detalhe/receitas: `ia-hard-techno-produtores`,
 `producao-hard-150-158`, `ia-dnb-artistas-djs`, `producao-dnb-pesado`.
 
-## Perfil 25/12/2026 — CEAZY (@ceazy_techno)
+## Perfil 25/12/2026 — hard zaag
 Auditoria de 23 reels (sem escuta direta, limites declarados):
 schranz/industrial x hardstyle/uptempo zaag, remix melódico emotivo
 com kick industrial protagonista (variantes Stomper/Puncher/Jumper
 por seção), cauda zaag saw saturada como baixo sem stem separado,
 150–160 núcleo, 168/180 extremos, rampa 160→180, drop 8 compassos
-sem hats. Skill de artista `producao-ceazy`; stems ceazy 160 BPM
+sem hats. Skill de estilo `producao-hard-zaag`; stems hard-zaag 160 BPM
 (vertente schranz) no banco. Banco Midi: 1306 .mid, stems-midi
 1088, 242 produtores.

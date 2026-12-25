@@ -96,6 +96,28 @@ frases irregulares e automação assimétrica. Estilos:
   enabled/pattern livre/level/cutoff na janela do build.
 - Caso medido: Puta (Drop), build 163–167, vazio 168, drop
   169 (808 em 170), kit Especial Puta Drop 808/909.
+- Revisão 25/12/2026 contra o vídeo (@enxame_school
+  DhViytXJSju, 46 s): a legenda é a fonte da técnica — riser
+  sobe, grave some, caixa acelera, 1 compasso de nada, vazio
+  faz o grave bater na volta, "tirar antes de colocar".
+  Sem transcrição do áudio falado (mídia não exposta pela
+  API); nada além da legenda foi atribuído ao vídeo.
+- Receita em compassos relativos ao drop D: D−6..D−3 riser
+  (cutoff/level sobem, grave começa a cair), D−4..D−2 grave
+  some de vez (bd fora, level do baixo →0), D−2 caixa
+  acelera (fill), D−1 roll flam, **D−1..D vazio total de
+  1 compasso**, D retorno do grave+909+303s, D+1 camada
+  restante (808). Janela total 5–7 compassos, frases
+  irregulares — nunca build de 8/16 religoso.
+- Erros que matam o drop: vazio com delay/PCF vazando alto
+  (baixar send ou aceitar cauda curta declarada), retorno
+  com tudo junto no mesmo compasso, riser sem tirar o grave
+  (só somar = platô), caixa acelerando sem o vazio depois
+  (roll vira fill comum), drop repetido idêntico na faixa.
+- QC do drop: energia RMS do compasso vazio ≪ build e drop
+  (medir no render), grave presente em D e ausente em
+  D−2..D−1, roll só em D−1, retorno escalonado conferido
+  no mapa de eventos.
 
 ## QC medido antes de entregar
 - [ ] Gaps de troca por máquina medidos no mapa: sem múltiplos
