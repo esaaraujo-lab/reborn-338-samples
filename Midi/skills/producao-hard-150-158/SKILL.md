@@ -155,3 +155,22 @@ Servant, Tommy Four Seven, Shifted (132–150, kick quebrado, metal
   como tempero, hipnose por micro-variação.
 - 80 stems novos (8 compassos, parse validado), vertentes
   hard-atual/industrial em `Midi/stems-midi.json`.
+
+## Autoalimentação — madrugada 25/12/2026
+- **Hard-atual/hard rave (Novah, Vieze Asbak, Raxeller, Holy Priest,
+  KUKO, Nicolas Julian, KLOFAMA, Toxic Machinery; 152–160):** mesma
+  receita hard-atual (303-2 rolling offbeat grave, 303-1 acid/stab em
+  resposta, 909 kick dono + hats 16avos acentuados, 808 ghost sem dobrar
+  kick, 707 open hat offbeat). Variações: bounce tekno (Vieze Asbak)
+  pede bass emborrachado no offbeat sem afrouxar o kick; acid de pista
+  (Nicolas Julian) sobe a 303-1 para protagonista com cutoff alto;
+  industrial cinematográfico (Raxeller, KLOFAMA, Toxic Machinery)
+  mantém textura metálica no 808 e teto 160 BPM.
+- **Industrial/hipnótico (Ancient Methods, Ansome, UVB, Inhalt der
+  Nacht, Claudio PRC, Kangding Ray, Svreca, Scalameriya; 134–141):**
+  pedal frígio com slide, blip raro, metal 808 cowbell/rim, hats
+  esparsos; EBM/war funk (Ancient Methods) e hardware pots-and-pans
+  (Ansome) como tempero, hipnose profunda/clínica (Claudio PRC, Svreca)
+  por micro-variação.
+- 80 stems novos (8 compassos, parse validado), vertentes
+  hard-atual/industrial em `Midi/stems-midi.json`.

@@ -120,3 +120,11 @@ Receita e gates em `producao-dnb-pesado`.
 Buunshin, IMANU, gyrofield, L33, Bredren, Arkaik, Fre4knc, Waeys —
 neurofunk atual: reese modulado como tema, break preciso, peso pelo
 design de baixo e pelo espaço. Receita e gates em `producao-dnb-pesado`.
+
+## Rodada madrugada 25/12/2026 — neuro pesado × techstep 1985/Critical
+8 atos pesados novos com stems por máquina (40 arquivos, 172–176 BPM):
+Merikan, Agressor Bunx, Synergy, Magnetude, QZB, Visages, Monty,
+Screamarts — neurofunk Eatbrain/Blackout (Agressor Bunx, Screamarts,
+Magnetude) e techstep preciso 1985/Critical (Visages, Monty, QZB):
+reese modulado como tema, break preciso, peso pelo design de baixo e
+pelo espaço. Receita e gates em `producao-dnb-pesado`.

@@ -178,3 +178,16 @@ stems e cataloga aqui e em `ia-dnb-artistas-djs`.
   respiro antes do drop seguinte é parte do peso.
 - 40 stems novos (8 compassos, parse validado); banco em
   `Midi/stems-midi.json`, vertente dnb.
+
+## Rodada madrugada 25/12/2026 — neuro pesado × techstep preciso
+- **Neuro/techstep (Merikan, Agressor Bunx, Synergy, Magnetude, QZB,
+  Visages, Monty, Screamarts; 172–176):** 303-2 pedal reese de notas
+  longas (2–4 steps) casando com kick/snare, cutoff 42/reso 78 como
+  ponto de partida do timbre modulado; 303-1 blip/stab em
+  chamada-resposta (nunca dobrando o reese). Drums two-step: 909 kick
+  1/11 + snare 5/13 + hats 16avos, 808 ghost sem bd, 707 hats ímpares.
+  Assinatura: Eatbrain/Blackout (Agressor Bunx, Screamarts, Magnetude)
+  = bass distorcido e frase curta mutante; 1985/Critical (Visages,
+  Monty, QZB) = precisão, arp/sub groove e peso pelo espaço.
+- 40 stems novos (8 compassos, parse validado); banco em
+  `Midi/stems-midi.json`, vertente dnb.

@@ -645,3 +645,14 @@ gyrofield, L33, Bredren, Arkaik, Fre4knc, Waeys). Banco Midi: 1181
 .mid, stems-midi 963, 217 produtores. Detalhe/receitas:
 `ia-hard-techno-produtores`, `producao-hard-150-158`,
 `ia-dnb-artistas-djs`, `producao-dnb-pesado`.
+
+## Rodada madrugada 25/12/2026 — autoalimentação
+24 atos novos catalogados com stems por máquina (120 arquivos):
+hard-atual/hard rave 152–160 (Novah, Vieze Asbak, Raxeller, Holy
+Priest, KUKO, Nicolas Julian, KLOFAMA, Toxic Machinery),
+industrial/hipnótico 134–141 (Ancient Methods, Ansome, UVB, Inhalt der
+Nacht, Claudio PRC, Kangding Ray, Svreca, Scalameriya) e DnB neuro
+pesado/techstep 172–176 (Merikan, Agressor Bunx, Synergy, Magnetude,
+QZB, Visages, Monty, Screamarts). Banco Midi: 1301 .mid, stems-midi
+1083, 241 produtores. Detalhe/receitas: `ia-hard-techno-produtores`,
+`producao-hard-150-158`, `ia-dnb-artistas-djs`, `producao-dnb-pesado`.

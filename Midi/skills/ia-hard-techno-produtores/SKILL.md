@@ -212,3 +212,16 @@ industrial/hipnótico 135–141 (Dasha Rush, Adriana Lopez, Kr!z, Zadig,
 Marcal, Arnaud Le Texier, Henning Baer, Jeroen Search — pedal com
 slide, blip raro, metal 808, peso por textura). Receita em
 `producao-hard-150-158`; banco `Midi/stems-midi.json`.
+
+## Rodada madrugada 25/12/2026 — hard rave atual × industrial/hipnótico
+16 atos novos com stems por máquina (80 arquivos): hard-atual/hard rave
+152–160 (Novah, Vieze Asbak, Raxeller, Holy Priest, KUKO, Nicolas
+Julian, KLOFAMA, Toxic Machinery — kick dono saturado, rolling offbeat
+303-2, acid/stab 303-1 em resposta; Vieze Asbak = bounce tekno com bass
+emborrachado, Nicolas Julian = acid 303 na frente, Raxeller/KLOFAMA =
+industrial cinematográfico) e industrial/hipnótico 134–141 (Ancient
+Methods, Ansome, UVB, Inhalt der Nacht, Claudio PRC, Kangding Ray,
+Svreca, Scalameriya — pedal com slide, blip raro, metal 808, peso por
+textura; Ancient Methods = EBM/war funk, Claudio PRC/Svreca = hipnose
+profunda/clínica). Receita em `producao-hard-150-158`; banco
+`Midi/stems-midi.json`.
