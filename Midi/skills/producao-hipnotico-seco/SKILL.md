@@ -1,12 +1,12 @@
 ---
-name: producao-meho
-description: "Produção estilo mEHO no Reborn 338, a partir do corpus medido de 49 arquivos únicos: techno hipnótico seco a 140–146 BPM, kick 909 four-on-the-floor dono da parede, sd/ch/oh quase sempre vazios, duas 303 fechadas em pedal com slides ~50%, pattern único por 303, estrutura por seleção de drums e mutes, quase sem automação de knob. Receita de faixa nova sem copiar pattern, correção do estático pela regra de ouro e QC."
+name: producao-hipnotico-seco
+description: "Produção estilo hipnótico-seco no Reborn 338, a partir do corpus medido de 49 arquivos únicos: techno hipnótico seco a 140–146 BPM, kick 909 four-on-the-floor dono da parede, sd/ch/oh quase sempre vazios, duas 303 fechadas em pedal com slides ~50%, pattern único por 303, estrutura por seleção de drums e mutes, quase sem automação de knob. Receita de faixa nova sem copiar pattern, correção do estático pela regra de ouro e QC."
 ---
 
-# Produção mEHO — Reborn 338
+# Produção hipnótico-seco — Reborn 338
 
 Ramo por artista da árvore de produção techno (`producao-techno-arvore`),
-vizinho de `producao-techno-classico` e `producao-minimal-techno`. mEHO é
+vizinho de `producao-techno-classico` e `producao-minimal-techno`. hipnótico-seco é
 hipnose por subtração extrema: parede seca de kick, duas 303 fechadas em
 pedal que nunca mudam de pattern, faixa acontecendo só na entrada/saída
 dos drums. Quem reconhece o estilo é o vazio, não o BPM.
@@ -15,7 +15,7 @@ dos drums. Quem reconhece o estilo é o vazio, não o BPM.
 
 49 arquivos, 49 únicos por SHA-256, 0 cópias. Estilos declarados: Techno
 44, Hard Techno 2, House/Minimal/Trance 1 cada. Análise completa em
-`producao-todos/analise-meho.txt`. Quando há dois valores, são 303-1/303-2.
+`producao-todos/analise-hipnotico-seco.txt`. Quando há dois valores, são 303-1/303-2.
 
 | Métrica | Valor medido |
 |---|---|
@@ -70,7 +70,7 @@ Contagens conferidas nos índices nossos (20/12/2026):
   kits DnB. Plasmafire e minimod existem no índice drum-kits — dá para
   reproduzir o timbre declarado sem sair do acervo.
 
-Quais famílias reproduzem o mEHO:
+Quais famílias reproduzem o hipnótico-seco:
 - **Hard seco (serve):** dos 196 de `ia-hard-kits`, preferir hard techno
   moderno e acid hard com kick 909 seco e curto; industrial/schranz só sem
   kick distorcido ou cauda longa — parede seca não aceita sujeira.
@@ -80,7 +80,7 @@ Quais famílias reproduzem o mEHO:
 - **Standard-like (referência):** na dúvida, Standard ReBirth ou
   Plasmafire/minimod do índice: é o que 23/49 + 3 + 2 do corpus declara.
 
-## 4. Receita — faixa nova estilo mEHO (sem copiar pattern)
+## 4. Receita — faixa nova estilo hipnótico-seco (sem copiar pattern)
 
 Nenhum pattern do corpus é copiado: os números são alvo estatístico, a
 linha é escrita nova (`ia-patterns`). Base em `ia-techno` e
@@ -119,7 +119,7 @@ O defeito do modelo é o estático total: 9/9 eventos de knob e pattern
 - **Clímax por adição mínima:** o pico é 808 cheio + as duas 303 juntas +
   um hat raro, não uma máquina nova. Se o clímax precisa de sd para
   funcionar, a faixa já saiu do estilo.
-- **Contraste:** onde `producao-method-in-the-madness` trabalha variação
+- **Contraste:** onde `producao-sampler-techno` trabalha variação
   e energia, aqui variação é subtração programada — tirar a 303-2 por 5
   compassos vale mais que qualquer fill.
 
@@ -127,7 +127,7 @@ O defeito do modelo é o estático total: 9/9 eventos de knob e pattern
 
 - [ ] BPM 140–146, shuffle 64, duração na casa dos 196 compassos.
 - [ ] 909 bd four-on-the-floor presente como dono; sd/ch/oh vazios ou
-      raros — se sd marca 2 e 4, não é mEHO.
+      raros — se sd marca 2 e 4, não é hipnótico-seco.
 - [ ] 808 é camada que entra/sai, nunca substitui o 909.
 - [ ] Um pattern por 303 (sel 1/1); estrutura só por drums (sel ~20/25)
       e mutes; nenhum pattern copiado do corpus.
@@ -143,7 +143,7 @@ O defeito do modelo é o estático total: 9/9 eventos de knob e pattern
 
 ## 7. Referências cruzadas
 
-`producao-techno-arvore` (mãe), `producao-techno-classico`, `producao-minimal-techno`, `producao-method-in-the-madness` (contraste), `ia-techno`, `ia-producao-musical` §6, `ia-patterns`, `producao-pedal-grave-303`, `producao-drums-808-909`, `producao-estrutura-automacao`, `ia-hard-kits`, `ia-dnb-kits`.
+`producao-techno-arvore` (mãe), `producao-techno-classico`, `producao-minimal-techno`, `producao-sampler-techno` (contraste), `ia-techno`, `ia-producao-musical` §6, `ia-patterns`, `producao-pedal-grave-303`, `producao-drums-808-909`, `producao-estrutura-automacao`, `ia-hard-kits`, `ia-dnb-kits`.
 
 ## Bibliotecas conectadas (kits × MIDI stems × patterns)
 

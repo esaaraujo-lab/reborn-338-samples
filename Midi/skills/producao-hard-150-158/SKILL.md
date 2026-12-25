@@ -8,7 +8,7 @@ description: "Hard 150–158 BPM medido (Black Tie, n=16, 20/12/2026): 909 four-
 Skill de produção do Reborn 338 a partir de análise medida
 (20/12/2026) do repertório Black Tie (aka de artista), n=16.
 Estilo e regra de ouro vêm de `ia-hard-techno`,
-`ia-pet-duo-hardtechno` e `ia-producao-musical` §6; geração de
+`ia-hardtechno-4decks` e `ia-producao-musical` §6; geração de
 patterns, de `ia-patterns`. Irmãs: `producao-drums-808-909`,
 `producao-dnb-two-step`, `producao-halftime-85`,
 `producao-four-floor-melodico`, `producao-pedal-grave-303`,
@@ -67,7 +67,7 @@ kick em variantes Stomper/Puncher/Jumper, cauda = baixo).
 - Frases irregulares de 3/5/7/11/13 compassos, dessincronizadas
   por máquina: cada máquina troca em seu próprio compasso.
 - É a regra de ouro aplicada (`ia-producao-musical` §6,
-  `ia-pet-duo-hardtechno`): produção perfeita que nunca soa
+  `ia-hardtechno-4decks`): produção perfeita que nunca soa
   escrita por IA.
 
 ### Versões antigas — anti-padrão medido, não repetir
@@ -105,7 +105,7 @@ kick em variantes Stomper/Puncher/Jumper, cauda = baixo).
 
 ## Referências cruzadas
 `ia-producao-musical` §6 · `ia-hard-techno` ·
-`ia-pet-duo-hardtechno` · `ia-patterns` · `ia-hard-drums-bass` ·
+`ia-hardtechno-4decks` · `ia-patterns` · `ia-hard-drums-bass` ·
 `ia-drum-and-bass` · `producao-drums-808-909` ·
 `producao-pedal-grave-303` · `producao-four-floor-melodico` ·
 `producao-dnb-two-step` · `producao-halftime-85` ·

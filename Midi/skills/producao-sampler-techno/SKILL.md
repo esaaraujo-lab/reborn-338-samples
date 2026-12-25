@@ -1,25 +1,23 @@
 ---
-name: producao-method-in-the-madness
-description: "Method in the Madness medido (44 faixas únicas por SHA): techno 127–149 BPM, sampler e drums carregam, 303 esparsa fechada/sub como acento, 909 com sd/ch vivos, 808 sincopada; receita sem copiar, evolução para o hard 150–158 Black Tie e QC."
+name: producao-sampler-techno
+description: "sampler-techno medido (44 faixas únicas por SHA): techno 127–149 BPM, sampler e drums carregam, 303 esparsa fechada/sub como acento, 909 com sd/ch vivos, 808 sincopada; receita sem copiar, evolução para o hard 150–158 da casa e QC."
 ---
 
-# producao-method-in-the-madness — produção por artista
+# producao-sampler-techno — produção por artista
 
 Skill de produção do Reborn 338 a partir da análise medida
-`producao-todos/analise-method.txt`. Lugar na árvore: `producao-techno-arvore`; vizinhas
-de vertente: `producao-techno-classico` e `producao-meho`; descendente direta:
+`producao-todos/analise-sampler-techno.txt`. Lugar na árvore: `producao-techno-arvore`; vizinhas
+de vertente: `producao-techno-classico` e `producao-hipnotico-seco`; descendente direta:
 `producao-hard-150-158`. Estilo em `ia-techno` e `ia-hard-techno`; regra de ouro em
 `ia-producao-musical` §6; patterns em `ia-patterns`; bateria em
 `producao-drums-808-909`; estrutura/automação em `producao-estrutura-automacao`.
 
 ## Corpus e proveniência
 
-- 44 faixas únicas por SHA: lote 1 com 19 `MethodintheMad` + lote 2 com 25
-`MethodintheMa` (nome truncado na origem).
-- Hoje arquivadas como `Black Tie - <sufixo>` na pasta do artista em `songs/`, com info
+- 44 faixas únicas por SHA: lote 1 com 19 + lote 2 com 25 arquivos do corpus.
+- Hoje arquivadas com prefixo da casa na pasta do catálogo próprio em `songs/`, com info
 USRI limpa.
-- Black Tie é o aka de artista; esta skill mede o repertório Method in the Madness, não
-copia faixa nenhuma dele.
+- Esta skill mede o repertório sampler-techno do corpus, não copia faixa nenhuma.
 
 ## Números medidos (base, não teto)
 
@@ -62,12 +60,12 @@ mesmo com poucas notas.
 
 Conferências nos índices (20/12/2026):
 
-- `~/workspace/src/rb-mods/mods/`: 871 mods, 450 deles `Black Tie` no nome — acervo de
+- `~/workspace/src/rb-mods/mods/`: 871 mods, 450 deles com nome da casa — acervo de
 onde saem os kits da casa.
 - `ia-hard-kits`: 196 kits hard indexados, um arquivo por kit.
 - `ia-dnb-kits`: 250 kits DnB indexados, idem.
 - `reborn-338-samples/drum-kits` (`index.json`): 869 mods no índice, 788 kits
-masterizados por voz, 446 com Black Tie no nome; por estilo conhecido, 201 hard techno e
+masterizados por voz, 446 com nome da casa; por estilo conhecido, 201 hard techno e
 253 drum & bass. Índices têm cortes diferentes (196 ≠ 201): citar o índice usado, nunca
 misturar as contagens.
 
@@ -84,7 +82,7 @@ mix/master por voz, sem retratar sample já masterizado no pack.
 - Standard é o padrão medido (34/44): só sair dele com motivo de timbre declarado, como
 nos 10 casos restantes.
 
-## Evolução: daqui para o hard 150–158 Black Tie
+## Evolução: daqui para o hard 150–158 da casa
 
 Detalhe completo em `producao-hard-150-158`; o contraste:
 
@@ -140,7 +138,7 @@ todas as máquinas.
 
 ## Referências cruzadas
 
-`producao-techno-arvore` · `producao-techno-classico` · `producao-meho` ·
+`producao-techno-arvore` · `producao-techno-classico` · `producao-hipnotico-seco` ·
 `producao-hard-150-158` · `ia-techno` · `ia-hard-techno` · `ia-producao-musical` §6 ·
 `ia-patterns` · `producao-drums-808-909` · `producao-estrutura-automacao` ·
 `ia-hard-kits` · `ia-dnb-kits`.

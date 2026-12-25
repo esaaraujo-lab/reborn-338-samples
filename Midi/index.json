@@ -28,9 +28,9 @@
    "path": "Midi/skills/ia-hard-techno-produtores/SKILL.md"
   },
   {
-   "name": "ia-pet-duo-hardtechno",
+   "name": "ia-hardtechno-4decks",
    "branch": "artistas",
-   "path": "Midi/skills/ia-pet-duo-hardtechno/SKILL.md"
+   "path": "Midi/skills/ia-hardtechno-4decks/SKILL.md"
   },
   {
    "name": "ia-303-completa",
@@ -163,14 +163,14 @@
    "path": "Midi/skills/producao-hardcore-electro/SKILL.md"
   },
   {
-   "name": "producao-meho",
+   "name": "producao-hipnotico-seco",
    "branch": "producao",
-   "path": "Midi/skills/producao-meho/SKILL.md"
+   "path": "Midi/skills/producao-hipnotico-seco/SKILL.md"
   },
   {
-   "name": "producao-method-in-the-madness",
+   "name": "producao-sampler-techno",
    "branch": "producao",
-   "path": "Midi/skills/producao-method-in-the-madness/SKILL.md"
+   "path": "Midi/skills/producao-sampler-techno/SKILL.md"
   },
   {
    "name": "producao-minimal-techno",
@@ -203,9 +203,9 @@
    "path": "Midi/skills/producao-techno-vertentes/SKILL.md"
   },
   {
-   "name": "producao-elton-matic",
+   "name": "producao-catalogo-proprio",
    "branch": "producao",
-   "path": "Midi/skills/producao-elton-matic/SKILL.md"
+   "path": "Midi/skills/producao-catalogo-proprio/SKILL.md"
   },
   {
    "name": "producao-roda-de-notas",

@@ -17,7 +17,7 @@ diferentes de propósito, mix por voz), nunca cópia de melodia/sample.
 | P06 | Boris S. | schranz melódico tardio | 4 | 150–160 | schranz que admite gancho melódico curto sem perder o loop | stab curto na 303-2 só no drop 2, afinado na raiz; loop continua dono da faixa |
 | P07 | O.B.I. | schranz ferramenta | 4 | 148–160 | loops utilitários, energia de pista sem enfeite | kit 909 cortante + 808 grave separados; troca de kit da 909 no pico em vez de novo pattern |
 | P08 | ViperXXL | schranz/hard techno melódico | 4 | 150–160 | ponte schranz→hard moderno, gancho mais presente | 303-1 riff grave de 4 notas máx.; clap 909 com reverb curta marca 2 e 4 |
-| P09 | PETDuo (duo) | schranz/hard techno, 4 decks | 4 | 150–160 | kick tonal+rumble, bass rolante, percussão metálica, stab/sirene, acid grave | alvo medido em `ia-pet-duo-hardtechno`; aqui só registrar: camadas como decks, bass nos steps entre kicks |
+| P09 | hard 4-decks (duo) | schranz/hard techno, 4 decks | 4 | 150–160 | kick tonal+rumble, bass rolante, percussão metálica, stab/sirene, acid grave | alvo medido em `ia-hardtechno-4decks`; aqui só registrar: camadas como decks, bass nos steps entre kicks |
 | P10 | Frank Kvitta | schranz 3–4 decks | 5 | 150–158 | velocidade e camadas, pressão de festival underground | Live PA: duas instâncias como decks, uma segura o loop e a outra corta; 707 é a camada de corte |
 | P11 | Mario Ranieri | schranz austríaco | 4 | 148–160 | loop duro com identidade de selo próprio (Schubfaktor) | consistência de kit entre faixas: mesmo caráter 808/909, muda pattern e raiz |
 | P12 | DJ Amok | schranz | 4 | 150–160 | ferramenta pesada, foco total em bateria | sem lead/pad; variação só por filtro, mute e troca de kit 707 |

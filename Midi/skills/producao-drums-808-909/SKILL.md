@@ -9,7 +9,7 @@ Skill de produção do Reborn 338 a partir de análise medida (20/12/2026).
 Não redefine estilo: aplica a divisão de trabalho entre as duas drum
 machines dentro do que já decidem `ia-producao-musical` §6 (regra de
 ouro e fluxo), `ia-hard-drums-bass`, `ia-drum-and-bass`,
-`ia-hard-techno`, `ia-patterns` e `ia-pet-duo-hardtechno`. Irmãs:
+`ia-hard-techno`, `ia-patterns` e `ia-hardtechno-4decks`. Irmãs:
 `producao-dnb-two-step`, `producao-halftime-85`,
 `producao-four-floor-melodico`, `producao-pedal-grave-303`,
 `producao-hard-150-158`, `producao-estrutura-automacao`.
@@ -107,7 +107,7 @@ ouro e fluxo), `ia-hard-drums-bass`, `ia-drum-and-bass`,
 ## Referências cruzadas
 `ia-producao-musical` §6 (regra de ouro) · `ia-hard-drums-bass` ·
 `ia-drum-and-bass` · `producao-dnb-two-step` · `producao-halftime-85` ·
-`ia-hard-techno` · `ia-pet-duo-hardtechno` · `ia-patterns` ·
+`ia-hard-techno` · `ia-hardtechno-4decks` · `ia-patterns` ·
 `producao-four-floor-melodico` · `producao-pedal-grave-303` ·
 `producao-hard-150-158` · `producao-estrutura-automacao`.
 

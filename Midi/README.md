@@ -14,7 +14,7 @@ medições agregadas — sem melodias/samples copiados de artistas.
    `skills/ia-hard-techno`, `skills/ia-techno`, `skills/ia-drum-and-bass`.
 2. **Referência de artista** — `skills/ia-hard-techno-produtores`
    (88 produtores + DJs por família/peso/BPM, com `produtores.md`/`djs.md`),
-   `skills/ia-pet-duo-hardtechno` (assinatura medida: 155 BPM, grave
+   `skills/ia-hardtechno-4decks` (assinatura medida: 155 BPM, grave
    dominante, bass antecipando nos steps 3/7/11/15).
 3. **303** — `skills/ia-303-completa`, `skills/ia-synth-303`,
    `skills/ia-tb303-roland`, `skills/ia-manual-rebirth` (manual convertido),
@@ -57,7 +57,7 @@ para agentes lerem sem varrer a árvore.
 
 ## Árvore massiva de produção (corpus medido)
 
-Master navegável: `skills/producao-techno-arvore` (3216 únicos techno/vertentes + referências DnB/hard + artistas). Vertentes: `producao-schranz`, `producao-acid-303`, `producao-minimal-techno`, `producao-techno-classico`, `producao-hardcore-electro`. Artistas: `producao-meho`, `producao-method-in-the-madness`. Famílias: `producao-dnb-two-step`, `producao-halftime-85`, `producao-four-floor-melodico`, `producao-pedal-grave-303`, `producao-drums-808-909`, `producao-hard-150-158`, `producao-estrutura-automacao`.
+Master navegável: `skills/producao-techno-arvore` (3216 únicos techno/vertentes + referências DnB/hard + artistas). Vertentes: `producao-schranz`, `producao-acid-303`, `producao-minimal-techno`, `producao-techno-classico`, `producao-hardcore-electro`. Artistas: `producao-hipnotico-seco`, `producao-sampler-techno`. Famílias: `producao-dnb-two-step`, `producao-halftime-85`, `producao-four-floor-melodico`, `producao-pedal-grave-303`, `producao-drums-808-909`, `producao-hard-150-158`, `producao-estrutura-automacao`.
 
 ## Banco MIDI por produtor/vertente (incorporado às máquinas)
 
@@ -75,9 +75,9 @@ C: `skills/ia-drum-and-bass` + `produtores-dnb.md` + ramo massivo 21/12/2026 (`f
 `midi/bass-produtor|blip-produtor|drums-808|909|707/` (821 .mid no banco; stems-midi.json 603, incl. 120 DnB pesado + 120 hard/techno madrugada 21/12/2026, atos P65–P88).
 Toda skill liga kits (drum-kits) × MIDI stems (Midi/) × patterns (ia-patterns).
 
-## Ramo Black Tie + kits especiais (20/12/2026)
+## Ramo catálogo próprio + kits especiais (20/12/2026)
 
-`skills/producao-elton-matic` — catalogo proprio medido (109 RBS unicos, familias Black Tie/Method/DnB/K's Groove), indice `drum-kits/index.json` (802 kits: 788 mods + 14 especiais `listed:true` por ramo A hard/schranz/PETDuo, B techno/acid/minimal, C DnB two-step/halftime, Hard DnB, mEHO/Method; samples do pack masterizado, treatment [0,0,0]). Kits por maquina sao intencionais — resolver na mix/master por voz, nunca trocar.
+`skills/producao-catalogo-proprio` — catalogo proprio medido (109 RBS unicos, familias casa/sampler-techno/DnB/referencia), indice `drum-kits/index.json` (802 kits: 788 mods + 14 especiais `listed:true` por ramo A hard/schranz/hard 4-decks, B techno/acid/minimal, C DnB two-step/halftime, Hard DnB, hipnótico-seco/sampler-techno; samples do pack masterizado, treatment [0,0,0]). Kits por maquina sao intencionais — resolver na mix/master por voz, nunca trocar.
 
 ## No teoria + tecnicas (20/12/2026)
 

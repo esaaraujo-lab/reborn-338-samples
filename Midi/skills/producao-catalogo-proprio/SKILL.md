@@ -1,9 +1,9 @@
 ---
-name: producao-elton-matic
-description: "Ramo Elton Matic / Black Tie (20/12/2026): analise medida de todas as musicas proprias e referencias da pasta (109 RBS unicos), mods/samples do indice drum-kits, 14 kits especiais por ramo A/B/C/Hard DnB/artistas reaproveitando samples masterizados do pack, conexao as 3 bibliotecas (kits, MIDI, patterns). Kits por maquina dele sao intencionais — nunca trocar; resolver mix/master por voz. Regra de ouro em ia-producao-musical."
+name: producao-catalogo-proprio
+description: "Ramo catálogo próprio / casa (20/12/2026): analise medida de todas as musicas proprias e referencias da pasta (109 RBS unicos), mods/samples do indice drum-kits, 14 kits especiais por ramo A/B/C/Hard DnB/artistas reaproveitando samples masterizados do pack, conexao as 3 bibliotecas (kits, MIDI, patterns). Kits por maquina dele sao intencionais — nunca trocar; resolver mix/master por voz. Regra de ouro em ia-producao-musical."
 ---
 
-# producao-elton-matic — ramo do produtor (Black Tie)
+# producao-catalogo-proprio — ramo do produtor (casa)
 
 Metodo e regra de ouro (frases irregulares 3/5/7/11/13 dessincronizadas,
 knobs 303 assimetricos, bassline fiel no remix, QC medido de trocas):
@@ -13,20 +13,20 @@ catalogo proprio e a ponte kits especiais <-> musicas novas/remixes.
 
 ## 1. Corpus analisado (20/12/2026, todas as partes)
 
-Pasta `songs/Elton Matic/` (incl. `BlackTie/`, `Terracota/`): **119
-arquivos, 110 unicos SHA-256 (9 duplicados, todos copias raiz x BlackTie/
+Pasta do catálogo próprio em `songs/` (incl. subpastas por aka): **119
+arquivos, 110 unicos SHA-256 (9 duplicados, todos copias raiz x subpasta do aka/
 das versoes DJ/FX), 109 RBS unicos analisados** com o analisador
 (`composer/target/release/analyze`: BPM/compassos/shuffle/mod, 303-1/2
 patterns/notas/slides/accents/pedal/params, 808/909 patterns e pattern
 dominante bd/sd/ch/oh, TRAK eventos e sel/gaps por maquina, mixer) + 1 MIDI.
-Ficha completa por faixa: `producao-todos/analise-elton-matic.txt`.
+Ficha completa por faixa: `producao-todos/analise-catalogo-proprio.txt`.
 
 | Familia | n | BPM med (faixa) | Compassos med | Mod dominante |
 |---|---|---|---|---|
-| Black Tie proprias (DJ/normal/PETDuo/FX) | 16 | 155 (127-170) | 272 | DnB - Black Tie Ragga Jungle Nova (10) |
-| Method (prefixo Black Tie - *) | 44 | 142,5 (127-149) | 240 | Standard ReBirth (34) |
+| Proprias (DJ/normal/hard 4-decks/FX) | 16 | 155 (127-170) | 272 | mod ragga jungle da casa (10) |
+| Sampler-techno (prefixo da casa) | 44 | 142,5 (127-149) | 240 | Standard ReBirth (34) |
 | DnB/Hard DnB referencias (>=160) | 23 | 176 (160-190) | 235 | Pitch Black Edition 2.0 (7) |
-| K's Groove | 21 | 125 (60-170) | 164 | variado (4 DnB, 17 four-floor) |
+| Referencia DnB/four-floor | 21 | 125 (60-170) | 164 | variado (4 DnB, 17 four-floor) |
 | Outras proprias/refs | 5 | 144 (132-158) | 184 | Standard/Pitch Black |
 
 Global (109): BPM med 144, compassos med 235, shuffle med 48.
@@ -37,7 +37,7 @@ pedal med 60% (top C 84/109) — 303-2 segura o grave, 303-1 responde.
 303-1 39, 303-2 30, 808 27, 909 43 — estrutura viva, nao grade.
 Pattern dominante mais comum: 909 four-floor `X...X...X...X...` com
 ch/oh vivos (13) e 808 camada `bd x... / sd ..x.....x / oh 16avos`
-(12, o desenho Black Tie); 808 vazia em 27 (909/303 carregam);
+(12, o desenho da casa); 808 vazia em 27 (909/303 carregam);
 two-step 909 `bd X.....X.X.....X. sd 2/4` em 4+3 (Terracotta/Ebass).
 
 **Kits por maquina sao intencionais** (ordem 20/12): kit 808 != kit 909
@@ -67,7 +67,7 @@ dobra; 707 fora do indice, biblioteca propria):
   de fabrica do app; Pitch Black ausente — limite declarado, nao
   inventar sample). Os demais 39 estao (Ragga Jungle Nova/Ultra,
   Orbit 2.0, IQ mod, minimod, Trancer, Millennium, Wrath Cannon...).
-- Familias do indice: DnB 250, Black Tie 196, Hard Drum & Bass 24,
+- Familias do indice: DnB 250, casa 196, Hard Drum & Bass 24,
   comunidade o resto. `listed`: comunidade `false`, nossos/especiais
   `true` (picker filtrado, frente de dev 20/12).
 
@@ -86,23 +86,23 @@ indice nao suporta (biblioteca propria).
 
 | Kit | Ramo | Maq | Doadores (mods reais das faixas/corpus) |
 |---|---|---|---|
-| Especial Hard Schranz 909/808 | A-hard-schranz | 909+808 | Schranz, Wrath Eruption, Atomic Riot, Black Tie Hard * |
-| Especial PETDuo 155 909/808 | A-petduo | 909+808 | Ragga Jungle Nova/Ultra, Wrath Eruption, Atomic Riot |
+| Especial Hard Schranz 909/808 | A-hard-schranz | 909+808 | Schranz, Wrath Eruption, Atomic Riot, hard da casa * |
+| Especial 4-decks 155 909/808 | A-hard-4decks | 909+808 | Ragga Jungle Nova/Ultra, Wrath Eruption, Atomic Riot |
 | Especial Techno Classico 909 | B-techno | 909 | TechnoBox mkII, Millennium, Trancer, Nord Beat, Techno |
 | Especial Acid 303 808 | B-acid | 808 | Acid Glyph, Poison-Box, Millennium, Acid Eruption |
 | Especial Minimal 909 | B-minimal | 909 | minimod, TechnoBox mkII, Millennium |
 | Especial DnB Two-Step 909/808 | C-dnb-two-step | 909+808 | IQ mod, Orbit 2.0, Ragga Nova/Ultra, Rollers Nebula |
 | Especial Halftime 85 808 | C-halftime | 808 | Trancer, 030 microdot v100, Millennium, IQ mod |
 | Especial Hard DnB 909/808 | C-hard-dnb | 909+808 | 24 Hard Drum & Bass * + Orbit 2.0 |
-| Especial mEHO Seco 909 | artista-meho | 909 | consenso canonico do indice (faixas em Standard) |
+| Especial hipnótico-seco 909 | hipnotico-seco | 909 | consenso canonico do indice (faixas em Standard) |
 | Especial Method Sampler 808 | artista-method | 808 | consenso canonico do indice (faixas em Standard) |
 
 Uso: musica nova/remix escolhe o par do ramo (909 esqueleto + 808
 camada, um kick dono), pattern da familia (`producao-hard-150-158`,
 `producao-schranz`, `producao-techno-classico`, `producao-acid-303`,
 `producao-minimal-techno`, `producao-dnb-two-step`,
-`producao-halftime-85`, `ia-hard-drums-bass`, `producao-meho`,
-`producao-method-in-the-madness`) e QC da regra de ouro antes de
+`producao-halftime-85`, `ia-hard-drums-bass`, `producao-hipnotico-seco`,
+`producao-sampler-techno`) e QC da regra de ouro antes de
 entregar. Kit especial nao substitui kit indicado pelo produtor numa
 faixa existente — e biblioteca para faixa nova.
 

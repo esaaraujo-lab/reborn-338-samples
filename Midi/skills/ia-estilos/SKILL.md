@@ -26,7 +26,7 @@ cadeias de master por estilo → `reborn-masterizacao` (`estilos/`); síntese/mi
    densidade, distorção) → BPM como apoio. Sinal forte de groove vence
    keyword fraca de nome; keyword explícita de subestilo ("schranz", "goa",
    "jungle") vence BPM fora da faixa típica.
-3. **Schranz é Hard Techno** (decisão do Elton): catalogar como
+3. **Schranz é Hard Techno** (decisão do o produtor): catalogar como
    `hard techno / schranz`, nunca como família separada.
 4. **Confiança:** **alta** = 2+ sinais independentes concordam (ex.: pasta +
    groove, ou keyword + baixo característico); **média** = 1 sinal forte ou
@@ -269,7 +269,7 @@ do sub limpo — o sub dá o peso, o reese dá o movimento rolante e rosnado, a
 
 ## Leitura de notação — classificar pelo som escrito (16/12/2026)
 
-Ordem do Elton: **não mexer nas já catalogadas**; aprofundar estilos para
+Ordem do o produtor: **não mexer nas já catalogadas**; aprofundar estilos para
 catalogar as **futuras** pelo tipo de som — mod carregado, BPM e bassline.
 Convenção: compasso 4/4 = steps 1–16; tempos 1,5,9,13; offbeats 3,7,11,15.
 Classificar pelo trecho principal (kick+bass), nunca intro/breakdown.
@@ -318,7 +318,7 @@ reclassificação.
 
 ## Reclassificação por tipo de batida medido (20/12/2026)
 
-Ordem do Elton: algumas de Hard não são Hard Techno e estão na pasta com
+Ordem do o produtor: algumas de Hard não são Hard Techno e estão na pasta com
 170 BPM ou mais — reclassificar analisando o tipo de batida. Método
 reproduzível: histograma de steps ponderado por compassos de uso de cada
 pattern (timeline de pattern select), lanes bd/sd/ch/oh das 808+909
@@ -344,8 +344,7 @@ densidades. Regras de alta confiança aplicadas (71 movimentos):
   BPM ≥170 nas demais pastas), 1.524 parseáveis RB40.
 - BPM nunca decide sozinho; schranz é Hard Techno; reverse bass =
   Hardstyle só como proposta (sem pasta); four-floor 170+ melódico só
-  vira Trance/Goa com sinal explícito, não por BPM. Elton Matic e demos
-  Black Tie fora do escopo. Commits rb-songs: 4ce60a2, 8c83a80,
+  vira Trance/Goa com sinal explícito, não por BPM. catálogo próprio e demos da casa fora do escopo. Commits rb-songs: 4ce60a2, 8c83a80,
   e463952, INDICE bed276c/fd62381 (6.735 = disco).
 
 ## Relacionadas
@@ -363,16 +362,16 @@ Validação v3 (16/12, amostra estratificada 813 rótulos originais, CV 5-fold):
 música/notação só 25,0% (14 classes, rótulos herdados ruidosos), texto+notação
 53,6% (centróide), afinidade mod→estilo piorou (51,0%) e ficou desligada —
 mod se reusa entre estilos (pureza mod→estilo 44,1%). Som do kit testado
-sobre `tools/mods-elton-matic/analise-808/medidas.jsonl` (845 mods × 46
+sobre `tools/mods-catalogo-proprio/analise-808/medidas.jsonl` (845 mods × 46
 slots, já medidos): GroupKFold por mod, agregado por grupo de voz ≈40 dims
 = 27,4% vs maioria 29,5% — kit sozinho não classifica estilo; valor é prior
 fraco/desempate p/ mod raro ou novo, com peso pequeno e validação
-GroupKFold-by-mod (CV aleatório vaza identidade). Excluir Black Tie do
+GroupKFold-by-mod (CV aleatório vaza identidade). Excluir o catálogo próprio do
 treino de som (estilo puro por construção).
 
 ## Segunda passada — pontuação cruzada (20/12/2026)
 
-Ordem do Elton: cruzar todos os dados dos estilos para reclassificação
+Ordem do o produtor: cruzar todos os dados dos estilos para reclassificação
 mais fiel; batida estilo DnB com BPM baixo entra em Rap/Hip-Hop
 (interpretação registrada: "bom baixo" = BPM baixo); buscar amen break
 para catalogar DnB; Hard Techno com BPM baixo não é Hard.
@@ -409,7 +408,7 @@ máquina-legível p/ remasterização: `songs/CLASSIFICACAO-FINAL.json` no
 rb-songs (estilo vencedor, pontuação completa, path final). Commits
 rb-songs: lotes 9e29147..649d989 + INDICE/mapa a0c56ea.
 
-## Autoalimentacao diaria (Elton, 21/12/2026)
+## Autoalimentacao diaria (o produtor, 21/12/2026)
 Esta skill de estilos e a `skill-master-reborn` sao autoalimentadas:
 toda musica/mod/kit/desenvolvimento consulta o ramo certo antes e
 devolve aprendizado novo depois. Na madrugada diaria: buscar artistas
@@ -418,7 +417,7 @@ MIDI por maquina (303-2/303-1/808/909/707) e registrar aqui e na master,
 publicando sanitizado no reborn-338-samples. Ramo pesado novo:
 `producao-dnb-pesado`.
 
-**Autorizacao permanente (Elton, 21/12/2026 00:25):** "Sempre permitir
+**Autorizacao permanente (o produtor, 21/12/2026 00:25):** "Sempre permitir
 commitar as novas skills e midis" — commit/push de skills e MIDIs novos
 no reborn-338-samples e espelhos sem confirmacao a cada vez.
 
@@ -474,7 +473,7 @@ de produção e fusão em `producao-dnb-two-step` §7, modelo "Club Loop
 
 ## Expansão 23/12/2026 16:55 — kit por RBS + biblioteca de samples do Drive
 
-Ordem do Elton: "Expande a skill de estilo". Esta seção amarra estilo,
+Ordem do o produtor: "Expande a skill de estilo". Esta seção amarra estilo,
 biblioteca de samples e kit numa regra só; detalhe de produção em
 `ia-producao-musical` §6.7, master em `skill-master-reborn`,
 masterização por voz em `reborn-masterizacao-voz-kits-mods`, sistema
@@ -631,14 +630,14 @@ originais não é baixado/extraído/publicado; chant não reproduzido; nada
 `~/workspace/your_files/Kit v3 Especial It Doesnt Matter - fonte por slot.md`.
 Cruza com `producao-drums-808-909` e `ia-producao-musical`.
 
-## PETDuo Drive 23/12/2026 (23:03)
+## Hard 4-decks, biblioteca Drive 23/12/2026 (23:03)
 Pack do Drive "Definition Of Hard Techno DOHT Hardtechno Resistance by
-PETDuo WAV MiDi" (653 arquivos; 305 shots analisados, fonte clipando
-+3 dBFS) virou **Especial PETDuo Drive 808/909** (24/21 slots,
+pacote WAV/MIDI" (653 arquivos; 305 shots analisados, fonte clipando
++3 dBFS) virou **kits Especial 4-decks Drive 808/909** (nome no índice mantido) (24/21 slots,
 masterização por voz, índice 812→814, commit 4508a44 em
 reborn-338-samples). Kick dono 61,9 Hz = Si1. Faixa-prova 155 BPM
 Si menor frígio, 271 compassos. Detalhe/fonte por slot:
-`ia-pet-duo-hardtechno` §Kits PETDuo Drive.
+`ia-hardtechno-4decks` §Kits hard 4-decks Drive.
 
 ## Rodada madrugada 24/12/2026 — autoalimentação
 24 atos novos catalogados com stems por máquina (120 arquivos):
@@ -671,3 +670,5 @@ por seção), cauda zaag saw saturada como baixo sem stem separado,
 sem hats. Skill de estilo `producao-hard-zaag`; stems hard-zaag 160 BPM
 (vertente schranz) no banco. Banco Midi: 1306 .mid, stems-midi
 1088, 242 produtores.
+
+**Regra permanente (25/12/2026): skill nova sem nome de artista, só estilo** — nome, título e referências pelo estilo/assinatura; stems/geradores renomeados, grep zero do nome.

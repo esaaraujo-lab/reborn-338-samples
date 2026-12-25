@@ -89,7 +89,7 @@ Ordem 20/12/2026: buscar artistas de Drum and Bass, sets de DJs famosos e skill 
 Atmospheric 1 · Liquid/Deep 2 · Jungle/Rollers/Drumfunk 3 · Ragga/Jump Up/Dancefloor/Halftime 4 · Neurofunk/Techstep/Darkstep/Hardstep 5.
 
 ## Ver tambem
-`ia-drum-and-bass` (estilo) · `ia-dnb-kits` (250 kits individuais) · `ia-hard-drums-bass` (fusao) · `ia-hard-techno-produtores` (lado hard) · `ia-pet-duo-hardtechno` (energia de set) · `ia-producao-musical` (metodo/regra de ouro).
+`ia-drum-and-bass` (estilo) · `ia-dnb-kits` (250 kits individuais) · `ia-hard-drums-bass` (fusao) · `ia-hard-techno-produtores` (lado hard) · `ia-hardtechno-4decks` (energia de set) · `ia-producao-musical` (metodo/regra de ouro).
 
 ## Madrugada 21/12/2026 — peso 5 expandido
 24 artistas pesados novos catalogados com stems MIDI por maquina

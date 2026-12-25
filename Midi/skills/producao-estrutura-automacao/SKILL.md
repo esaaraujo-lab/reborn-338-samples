@@ -9,7 +9,7 @@ Skill de produção do Reborn 338 a partir de análise medida
 comparada (20/12/2026). A regra de ouro é de
 `ia-producao-musical` §6; aqui ela vira método: mapa de compassos,
 frases irregulares e automação assimétrica. Estilos:
-`ia-hard-techno`, `ia-pet-duo-hardtechno`, `ia-hard-drums-bass`,
+`ia-hard-techno`, `ia-hardtechno-4decks`, `ia-hard-drums-bass`,
 `ia-drum-and-bass`; geração: `ia-patterns`. Irmãs:
 `producao-drums-808-909`, `producao-hard-150-158`,
 `producao-dnb-two-step`, `producao-halftime-85`,
@@ -137,7 +137,7 @@ frases irregulares e automação assimétrica. Estilos:
 
 ## Referências cruzadas
 `ia-producao-musical` §6 · `ia-patterns` · `ia-hard-techno` ·
-`ia-pet-duo-hardtechno` · `ia-hard-drums-bass` ·
+`ia-hardtechno-4decks` · `ia-hard-drums-bass` ·
 `ia-drum-and-bass` · `producao-drums-808-909` ·
 `producao-hard-150-158` · `producao-dnb-two-step` ·
 `producao-halftime-85` · `producao-four-floor-melodico` ·

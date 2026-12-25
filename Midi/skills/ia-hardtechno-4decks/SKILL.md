@@ -1,18 +1,18 @@
 ---
-name: ia-pet-duo-hardtechno
-description: "Assinatura sonora PETDuo medida em áudio (14 faixas + 3 sets do canal oficial, 20/12/2026, decisão de produção) e adaptação completa ao Reborn 338: BPM por era, espectro-alvo, perfil de steps, tipos de som exatos (kick tonal+rumble, bass rolante, percussão metálica, stab/sirene, vocal chop, acid grave), arranjo de pista, técnica 4 decks como camadas no Live PA, receitas por máquina 303/808/909/707, masterização por voz e checklist QC. Usar ao criar/corrigir música hard techno/schranz do o produtor mirando a pista 2027. Não copiar melodias/samples do PETDuo: reproduzir o TIPO de som e a função, com material próprio."
+name: ia-hardtechno-4decks
+description: "Assinatura sonora hard 4-decks medida em áudio (14 faixas + 3 sets do canal oficial, 20/12/2026, decisão de produção) e adaptação completa ao Reborn 338: BPM por era, espectro-alvo, perfil de steps, tipos de som exatos (kick tonal+rumble, bass rolante, percussão metálica, stab/sirene, vocal chop, acid grave), arranjo de pista, técnica 4 decks como camadas no Live PA, receitas por máquina 303/808/909/707, masterização por voz e checklist QC. Usar ao criar/corrigir música hard techno/schranz do o produtor mirando a pista 2027. Não copiar melodias/samples do hard 4-decks: reproduzir o TIPO de som e a função, com material próprio."
 ---
 
-# PETDuo — assinatura hard techno/schranz adaptada ao Reborn 338
+# hard 4-decks — assinatura hard techno/schranz adaptada ao Reborn 338
 
 Skill monstruosa criada por decisão de produção: analisar as músicas e
-sets do canal oficial https://m.youtube.com/user/petduomusic, extrair o áudio,
+sets de referência, extrair o áudio,
 medir as faixas e os sets, e transformar a assinatura em procedimento Reborn.
 **Regra de ouro:** os tipos de som e as funções são reproduzidos com precisão;
-melodias, samples e gravações do PETDuo NÃO são copiados nem redistribuídos.
+melodias, samples e gravações do hard 4-decks NÃO são copiados nem redistribuídos.
 Áudio extraído é só para medição local e é apagado depois (quota da VM);
 nunca entra em repo, kit ou release. Medições ficam em
-`Midi/skills/ia-pet-duo-hardtechno/ (medições resumidas na skill)`.
+`Midi/skills/ia-hardtechno-4decks/ (medições resumidas na skill)`.
 
 Ler junto: `ia-hard-techno` (subestilos/kick/rumble),
 `ia-hard-techno-midi-db` (banco MIDI/stems executável desta assinatura),
@@ -24,9 +24,8 @@ aquela dá o MÉTODO), `reborn-masterizacao` (cadeias), `reborn-samples`
 
 ## 1. Quem são e por que a assinatura é essa
 
-- PETDuo = Anne Gelfei + David Elie Merlino, São Paulo 1997, Berlim desde
-  2006, Cause Records desde 2008 (fonte: petduo.com). Pioneiros do hard
-  techno/schranz brasileiro; influências EBM/industrial/rock experimental.
+- Assinatura de duo hard techno/schranz em 4 decks, influências
+  EBM/industrial/rock experimental.
 - Performance-assinatura: **4 decks simultâneos** (antes 6, dois mixers):
   faixas são sobrepostas, cortadas e reconstruídas ao vivo — não é mixagem
   de transição, é **camada sobre camada com cortes secos**. Isso explica a
@@ -44,7 +43,7 @@ Método: yt-dlp do canal oficial, áudio opus local; BPM pelo intervalo mediano
 dos picos do kick (banda 35–130 Hz); espectro Welch; cromagrama 40 Hz–2 kHz;
 energia RMS por blocos de 16 compassos; perfil de onset por step (16 steps,
 fase alinhada no kick) nas 9 faixas a 155 BPM. Dados brutos:
-`Midi/skills/ia-pet-duo-hardtechno/ (medições resumidas na skill)analise-faixas.json`, `analise-sets.json`,
+`Midi/skills/ia-hardtechno-4decks/ (medições resumidas na skill)analise-faixas.json`, `analise-sets.json`,
 `perfil-steps-155.json`, `videos200.txt` (200 vídeos catalogados).
 
 ### 2.1 Faixas (14)
@@ -80,7 +79,7 @@ de nível; respira por breakdown curto dentro da faixa e volta no mesmo nível.
 |---|---|---|---|
 | Resistohr (techno) | 130–135 | groove, espaço, hipnose | abertura de set, faixa de transição |
 | Transição | 146–150 | hard com groove, bass mais presente | pista aquecendo; faixa de referência do o produtor a 150 mora aqui |
-| **PETDuo moderno (Cause)** | **155 cravado** | assinatura atual: 9/9 faixas recentes exatamente 155 | **alvo padrão pista 2027** |
+| **Hard 4-decks moderno** | **155 cravado** | assinatura atual: 9/9 faixas recentes exatamente 155 | **alvo padrão pista 2027** |
 | Schranz/Hard Education | 158–164 | loop industrial, melodia mínima | pico de set, faixa-ferramenta |
 
 - 155 não é "mais ou menos": é o centro gravitacional. Faixa nova mirando a
@@ -254,7 +253,7 @@ fade-out (o fim é strip seco para o DJ virar a próxima).
 
 ## 9. Técnica 4 decks → Live PA Reborn (a camada é a unidade)
 
-O set PETDuo é composição ao vivo por empilhamento. Tradução:
+O set hard 4-decks é composição ao vivo por empilhamento. Tradução:
 - Instância A = faixa principal (kick dono + bass). Instância B = camada
   (percussão metálica + stab/acid de outra faixa no mesmo BPM/Camelot).
 - Nunca dois kicks donos ao mesmo tempo: ao empilhar, cortar o grave de
@@ -306,9 +305,9 @@ Procedimento completo em `reborn-correcao-masterizacao-rbs`; alvos daqui:
 
 ## 12. Fontes e limites
 
-- Canal oficial PETDuo (200 vídeos catalogados; 14 faixas + 3 sets com
+- Canal de referência (200 vídeos catalogados; 14 faixas + 3 sets com
   áudio extraído e medido localmente em 20/12/2026). Site oficial
-  petduo.com (história/setup 4 decks/Cause Records).
+  fonte oficial do setup 4 decks.
 - Limites honestos: medição sobre opus do YouTube (loudness/espectro
   aproximados, não master); cromagrama indica centro provável, não
   transcrição; perfil de steps é média de 9 faixas (assinatura, não

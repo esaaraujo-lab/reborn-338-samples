@@ -18,7 +18,7 @@ resumo rápido de BPM/baixo/bumbo/303 por estilo vive em `ia-estilos`.
   Reborn por ato.
 - `djs.md` — **30 DJs** (linhas `| D01 |` … `| D30 |`): técnica de set,
   seleção, energia e tradução para arranjo/Live PA.
-- `produtores-classicos.md` — **expansão mega skill (20/12/2026)**: obrigatórios verificados (PETDuo, O.B.I., Chris Liebing, Cristian Varela, DJ Mahatma = Andreas Wiegand → Andomat 3000) + Detroit pioneiros, Berlin/dub, minimal/microhouse/romeno, acid clássico, hardgroove/Espanha e atual — cada um com ramo do corpus .rbs (`producao-*`).
+- `produtores-classicos.md` — **expansão mega skill (20/12/2026)**: obrigatórios verificados (hard 4-decks, O.B.I., Chris Liebing, Cristian Varela, DJ Mahatma = Andreas Wiegand → Andomat 3000) + Detroit pioneiros, Berlin/dub, minimal/microhouse/romeno, acid clássico, hardgroove/Espanha e atual — cada um com ramo do corpus .rbs (`producao-*`).
 - Este `SKILL.md` — método de contagem, mapa de famílias, matriz de tradução
   por máquina e regras de kit/mix por voz.
 
@@ -32,7 +32,7 @@ grep -c '^| D[0-9][0-9] |.*overlap' djs.md  # overlap declarado
 
 ## Método de contagem (sem duplicar de forma enganosa)
 
-- **Unidade = ato**, não pessoa: duo conta 1 (ex.: PETDuo, 999999999,
+- **Unidade = ato**, não pessoa: duo conta 1 (ex.: hard 4-decks, 999999999,
   Funk Assault, Brutalismus 3000). Declarado na linha quando é duo/grupo.
 - **Produtores: 89 atos** em `produtores.md`, cada um uma única vez.
 - **DJs: 30 nomes** em `djs.md`, dos quais **22 são contados só como DJ
@@ -60,7 +60,7 @@ velocidade e agressividade média), para casar referência com alvo:
 
 Regra: peso 5 por 6 minutos sem variação de densidade cansa e achata a
 master; peso alto pede arranjo com respiros (breakdown curto, queda de
-camadas), como detalhado em `ia-hard-techno` §4 e `ia-pet-duo-hardtechno`.
+camadas), como detalhado em `ia-hard-techno` §4 e `ia-hardtechno-4decks`.
 
 ## Mapa de famílias
 
@@ -127,8 +127,8 @@ Regras que valem para qualquer referência desta curadoria:
    checklist por slot de `ia-hard-techno` §6.
 5. Corrigir/masterizar pelo método de `reborn-correcao-masterizacao-rbs`
    (mix por voz, LUFS/TP medidos), com o alvo sonoro da família escolhida.
-   Para a assinatura PETDuo medida em áudio, o alvo detalhado é
-   `ia-pet-duo-hardtechno` — não repetir as medições aqui.
+   Para a assinatura hard 4-decks medida em áudio, o alvo detalhado é
+   `ia-hardtechno-4decks` — não repetir as medições aqui.
 
 ## Anti-cópia
 
@@ -140,7 +140,7 @@ amostrados de fonte própria/livre, afinados na raiz do kit.
 ## Skills relacionadas (sem duplicar)
 
 - `ia-hard-techno` — subestilos, kick=rumble/baixo, harmonia, checklist.
-- `ia-pet-duo-hardtechno` — assinatura PETDuo medida (alvo concreto).
+- `ia-hardtechno-4decks` — assinatura hard 4-decks medida (alvo concreto).
 - `ia-estilos` — resumo rápido por estilo (BPM/baixo/bumbo/303).
 - `ia-303-completa` — síntese, sequenciador e notação da 303.
 - `ia-manual-rebirth` — comportamento do RB-338 original.
@@ -168,7 +168,7 @@ Guias de gênero e listas usados para conferir famílias, BPM e nomes
 - Lista ampla de DJs/artistas hard techno (conferência de nomes do circuito):
   https://hardtechnolivesets.com/hard-techno-djs-list/
 - História do schranz em discos: https://maximschunk.com/news/schranz-records-that-explain-hard-techno
-- PETDuo oficial (formação, 4 decks, Cause Records): https://petduo.com/
+- Referência oficial do setup 4 decks (fonte da medição).
 - Técnica de rumble (cadeia reverb→distorção→filtro→sidechain):
   https://crystalkarat.com/blog/techno-rumble-kick
 
@@ -179,8 +179,8 @@ produtor aqui (família/era/peso) → receita da vertente em `producao-*`
 (schranz/acid/minimal/clássico/hardcore-electro/hard-150-158) → transversal
 (`producao-pedal-grave-303`, `producao-drums-808-909`,
 `producao-estrutura-automacao`) → corpus medido que prova o trait
-(3216 únicos techno/vertentes, 49 mEHO, 44 Method, 21 K's Groove).
-PETDuo medido em `ia-pet-duo-hardtechno`; método/regra de ouro em
+(3216 únicos techno/vertentes, 49 hipnótico-seco, 44 sampler-techno, 21 referência DnB).
+hard 4-decks medido em `ia-hardtechno-4decks`; método/regra de ouro em
 `ia-producao-musical` §6. Produtor é referência de técnica, nunca cópia.
 
 Banco MIDI por produtor: 122 linhas completas (303-2+303-1) em reborn-338-samples `Midi/midi/bass-produtor/` + `blip-produtor/`, índice `Midi/produtores-midi.json` com knobs/FX por item.
