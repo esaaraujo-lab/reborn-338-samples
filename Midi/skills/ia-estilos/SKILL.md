@@ -186,6 +186,9 @@ linhas ácidas rápidas por cima. Harmonia: menor pedal, 4A–9A. Sinais:
 ver DnB × hard (§4); schranz × industrial techno (schranz é loop percussivo
 cru e mais rápido); peak-time techno × hard techno (fronteira fina: distorção
 do kick e rumble decidem — na dúvida, confiança média e anotar).
+Fronteira zaag/uptempo emotiva (kick com cauda saw = baixo, variantes
+de kick por seção, 150–160 com rampa até 180): assinatura CEAZY em
+`producao-ceazy` — declarar mistura hardstyle/zaag, não schranz puro.
 
 ## 10. Dubstep / Riddim — 138–142 (half-time 70), snare no 3
 
@@ -656,3 +659,13 @@ pesado/techstep 172–176 (Merikan, Agressor Bunx, Synergy, Magnetude,
 QZB, Visages, Monty, Screamarts). Banco Midi: 1301 .mid, stems-midi
 1083, 241 produtores. Detalhe/receitas: `ia-hard-techno-produtores`,
 `producao-hard-150-158`, `ia-dnb-artistas-djs`, `producao-dnb-pesado`.
+
+## Perfil 25/12/2026 — CEAZY (@ceazy_techno)
+Auditoria de 23 reels (sem escuta direta, limites declarados):
+schranz/industrial x hardstyle/uptempo zaag, remix melódico emotivo
+com kick industrial protagonista (variantes Stomper/Puncher/Jumper
+por seção), cauda zaag saw saturada como baixo sem stem separado,
+150–160 núcleo, 168/180 extremos, rampa 160→180, drop 8 compassos
+sem hats. Skill de artista `producao-ceazy`; stems ceazy 160 BPM
+(vertente schranz) no banco. Banco Midi: 1306 .mid, stems-midi
+1088, 242 produtores.

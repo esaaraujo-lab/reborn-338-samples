@@ -14,6 +14,8 @@ patterns, de `ia-patterns`. Irmãs: `producao-drums-808-909`,
 `producao-four-floor-melodico`, `producao-pedal-grave-303`,
 `producao-estrutura-automacao`. Contexto vizinho:
 `ia-hard-drums-bass` e `ia-drum-and-bass` (não é DnB: é four-floor).
+Artista vizinho 150–160: `producao-ceazy` (schranz x zaag,
+kick em variantes Stomper/Puncher/Jumper, cauda = baixo).
 
 ## Números medidos (base, não teto)
 

@@ -16,7 +16,9 @@ fronteira com DnB/hard em `ia-hard-drums-bass`. Master da árvore:
 `producao-hardcore-electro`. Transversais:
 `producao-hard-150-158`, `producao-pedal-grave-303`,
 `producao-drums-808-909`, `producao-estrutura-automacao`,
-`producao-four-floor-melodico`.
+`producao-four-floor-melodico`. Artista da fronteira zaag:
+`producao-ceazy` (kick em variantes por seção, cauda saw =
+baixo — lá, não aqui).
 
 ## Números medidos (base, não teto)
 
