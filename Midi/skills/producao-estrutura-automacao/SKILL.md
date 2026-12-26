@@ -119,6 +119,26 @@ frases irregulares e automação assimétrica. Estilos:
   D−2..D−1, roll só em D−1, retorno escalonado conferido
   no mapa de eventos.
 
+## 7. Vida anti-quadrado (caso Puta, 26/12/2026)
+Diagnóstico medido do RB "sem vida": shuffle global parado
+(64) com 0/120 patterns com a flag ligada, accent lane XXXX em
+tudo (velocity máxima sempre), trocas em 16/32 compassos,
+retorno do drop quadrado no tempo 1. Receita sem quebrar o 4x4:
+- Shuffle global ~42 (s=7 ticks, ~15% do 16th) com flag ligada
+  nas baterias e no 303-1; 303-2/bassline reta como âncora —
+  kick/snare nos tempos não movem, offbeat atrasa = contratempo.
+- Accent dinâmico: accent só nos tempos e ghost escolhido,
+  variante diferente por pattern, nunca XXXX.
+- Ghost/contratempo: sd ghost steps 8/15, cp step 11, respiro
+  tirando rs/oh de um tempo — esqueleto four-floor intacto.
+- Drop com antecipação: compasso vazio vira silêncio + cp
+  step 11 + bd antecipado step 15 + sd flam step 16 da 909;
+  retorno escalonado dentro do compasso (808 no tempo 3).
+- Frases vivas: variante/fill 1 compasso antes da troca
+  quadrada, sem mover a grade nem o bassline do autor.
+QC: RMS por step do compasso de antecipação (silêncio ≪ step 15),
+bassline byte-idêntico quando é do autor, TP sem clipping.
+
 ## QC medido antes de entregar
 - [ ] Gaps de troca por máquina medidos no mapa: sem múltiplos
       de 8 religiosos, frases 3/5/7/11/13 presentes.
