@@ -672,3 +672,15 @@ sem hats. Skill de estilo `producao-hard-zaag`; stems hard-zaag 160 BPM
 1088, 242 produtores.
 
 **Regra permanente (25/12/2026): skill nova sem nome de artista, só estilo** — nome, título e referências pelo estilo/assinatura; stems/geradores renomeados, grep zero do nome.
+
+## Rodada madrugada 26/12/2026 — autoalimentação
+24 atos novos catalogados com stems por máquina (120 arquivos):
+schranz clássico/atual 150–160 (PETDuo, Jason Little, Golpe, DJ Lukas,
+Waldhaus, Withecker, Leo Laker, Fatima Hajji), acid techno de Londres
+143–149 (Chris/Aaron/Julian Liberator, D.A.V.E. The Drummer, The
+Geezer, Sterling Moss, DDR, Rowland The Bastard) e DnB
+rollers/jump-up 174–175 (Serum, Voltage, Bladerunner, T>I, Upgrade,
+A.M.C, Dutta, Basslayerz). Banco Midi: 1426 .mid, stems-midi 1208,
+266 produtores. Detalhe/receitas: `ia-hard-techno-produtores`,
+`producao-schranz`, `producao-acid-303`, `ia-dnb-artistas-djs`,
+`producao-dnb-pesado`.

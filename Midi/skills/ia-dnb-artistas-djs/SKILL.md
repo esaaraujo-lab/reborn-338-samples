@@ -128,3 +128,12 @@ Screamarts — neurofunk Eatbrain/Blackout (Agressor Bunx, Screamarts,
 Magnetude) e techstep preciso 1985/Critical (Visages, Monty, QZB):
 reese modulado como tema, break preciso, peso pelo design de baixo e
 pelo espaço. Receita e gates em `producao-dnb-pesado`.
+
+## Rodada madrugada 26/12/2026 — rollers/jump-up × DJ tool
+8 atos pesados novos com stems por máquina (40 arquivos, 174–175 BPM):
+Serum, Voltage, Bladerunner, T>I, Upgrade, A.M.C, Dutta, Basslayerz —
+rolling jump-up (Serum/Voltage/Bladerunner, trio de rollers: bassline
+elástica, gancho cedo), jump-up bouncy/melódico (Upgrade, Dutta,
+Basslayerz) e roller minimalista de DJ tool (T>I: drums primeiro,
+swagger fora da grade) com neuro de pista técnico (A.M.C). Receita e
+gates em `producao-dnb-pesado`.

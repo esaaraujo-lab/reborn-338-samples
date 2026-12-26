@@ -152,3 +152,14 @@ stems por máquina no banco): Patrick DSP, Hardtrax, Torsten Kanzler,
 Marco Remus, Eric Sneo (groove de baterista), Instigator. Assinatura
 comum confirmada: loop comprimido/metálico, pedal 303-2 com
 antecipação 3/7/11/15, ride/hats 909 como parede, melodia mínima.
+
+## Autoalimentação — madrugada 26/12/2026
+Novos atos schranz catalogados (stems por máquina no banco): PETDuo,
+Jason Little, Golpe, DJ Lukas, Waldhaus, Withecker, Leo Laker, Fatima
+Hajji (150–160). Assinatura confirmada: loop comprimido como parede,
+pedal 303-2 denso com antecipação 3/7/11/15 (cutoff 50/reso 70),
+303-1 só stab/blip curto em resposta, hats 16avos 909 sem respiro,
+808 ghost/tom e 707 open hat offbeat. Variações: tribal/industrial
+(Fatima Hajji) entra pela percussão, não pela melodia; live de
+hardware (Leo Laker) = menos camadas, loop mais pelado e mutação
+manual por frase.

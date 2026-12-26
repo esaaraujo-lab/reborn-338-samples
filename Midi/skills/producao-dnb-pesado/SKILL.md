@@ -191,3 +191,15 @@ stems e cataloga aqui e em `ia-dnb-artistas-djs`.
   Monty, QZB) = precisão, arp/sub groove e peso pelo espaço.
 - 40 stems novos (8 compassos, parse validado); banco em
   `Midi/stems-midi.json`, vertente dnb.
+
+## Rodada madrugada 26/12/2026 — rollers/jump-up × DJ tool
+- **Rollers/jump-up (Serum, Voltage, Bladerunner, T>I, Upgrade, A.M.C,
+  Dutta, Basslayerz; 174–175):** jump-up = 303-2 foghorn sustentado
+  (3–6 steps, raiz/quinta) em chamada-resposta com 303-1 esparsa;
+  roller de DJ tool (T>I) = 303-2 pedal reese longo casando kick/snare
+  e groove de percussão antes do baixo. Drums two-step: 909 kick 1/11
+  + snare 5/13 + hats 16avos, 808 ghost sem bd, 707 hats ímpares.
+  Assinatura: gancho cedo e bassline como tema; peso pelo espaço entre
+  foghorn e snare, nunca dobrando o baixo com a 303-1.
+- 40 stems novos (8 compassos, parse validado); banco em
+  `Midi/stems-midi.json`, vertente dnb.

@@ -238,3 +238,15 @@ seção, cauda saw = baixo sem stem separado, 150–160 núcleo
 piano/pad/vocal x drop industrial, drop 8 compassos sem hats.
 Receita completa por máquina em `producao-hard-zaag`; stems hard-zaag
 160 BPM vertente schranz no banco.
+
+## Rodada madrugada 26/12/2026 — schranz clássico/atual × acid Londres
+16 atos novos com stems por máquina (80 arquivos): schranz 150–160
+(PETDuo, Jason Little, Golpe, DJ Lukas, Waldhaus, Withecker, Leo Laker,
+Fatima Hajji — loop comprimido/metálico, pedal 303-2 com antecipação
+3/7/11/15, hats 909 como parede; PETDuo = quatro decks como um
+instrumento, Fatima Hajji = percussão tribal/industrial, Leo Laker =
+live pelado de hardware) e acid techno de Londres 143–149 (Chris,
+Aaron e Julian Liberator, D.A.V.E. The Drummer, The Geezer, Sterling
+Moss, DDR, Rowland The Bastard — 303-1 protagonista densa com
+slide/accent sobre kick duro, 303-2 pedal na raiz). Receitas em
+`producao-schranz` e `producao-acid-303`; banco `Midi/stems-midi.json`.
