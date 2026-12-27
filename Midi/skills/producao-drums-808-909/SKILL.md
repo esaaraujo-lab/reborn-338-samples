@@ -145,3 +145,39 @@ máquina), ou se GLOB estiver fora do índice drum-kits / diferente
 do kit da 808. Provado 21/12: demo Chemical Brothers v2 corrigida
 PASS, a antiga (sem RKIT, GLOB do mod solto) FAIL, RKIT trocado
 sintético FAIL.
+## Pipeline de sample real para kit — buscar, ouvir, encaixar (27/12/2026)
+
+Método auditado de reel de sound design, adaptado ao Reborn (funil
+descartado). Três etapas, nesta ordem, quando falta sample para um slot
+ou elemento de kit:
+
+1. **Buscar candidatos reais (Openverse):** API pública sem chave,
+   `https://api.openverse.org/v1/audio/?q=<termo em inglês>&license=cc0&page_size=10`
+   (filtros `length=shortest`, `source=freesound`,
+   `category=sound_effect`). Só **CC0/PDM** entra em kit nosso; CC BY só
+   com crédito registrado na tabela fonte-por-slot; NC/ND nunca. O
+   Openverse não verifica licença: conferir na página de origem
+   (`foreign_landing_url`) antes de baixar, e registrar
+   título/criador/licença/fonte/data. Sem conta: ~20 buscas/min,
+   200/dia — buscar por elemento, não em massa.
+2. **Ouvir por medição, não por nome (Earshot):** candidato só entra
+   depois de medido — espectro, decay, tonalidade, ataque, papel no
+   slot — e comparado aos donors da nossa biblioteca; o nome do arquivo
+   não prova nada. Se nenhum candidato serve, sintetizar/masterizar por
+   voz e declarar, nunca forçar sample errado. Upload para nuvem de
+   análise não usar com material nosso.
+3. **Encaixar no tempo e no nível (princípio Real SFX):** sample entra
+   pelo início audível, não pelo início do arquivo (trim do silêncio de
+   ataque); nível casado com o elemento que substitui, voz a voz;
+   tonalidade afinada à nota da seção quando o slot é tonal
+   (CB/CL/stab); e **ducking** — elemento novo abaixa sob kick/303
+   grave em vez de competir (sidechain/volume por voz na masterização).
+   QC final lista os momentos para o ouvido conferir, medição não
+   substitui escuta.
+
+Aplicação no Reborn: kit novo ou slot faltante segue
+buscar CC0 → medir/ouvir → encaixar/masterizar por voz → publicar no
+índice listed com tabela fonte-por-slot. Sample de gravação comercial
+continua proibido como donor; fonte identificada sem sample lícito =
+elemento recriado por medição e declarado, como no caso v3 acima.
+Cruzado com `ia-estilos` e `skill-master-reborn`.
