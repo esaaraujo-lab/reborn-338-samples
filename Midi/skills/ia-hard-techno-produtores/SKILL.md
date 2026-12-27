@@ -250,3 +250,15 @@ Aaron e Julian Liberator, D.A.V.E. The Drummer, The Geezer, Sterling
 Moss, DDR, Rowland The Bastard — 303-1 protagonista densa com
 slide/accent sobre kick duro, 303-2 pedal na raiz). Receitas em
 `producao-schranz` e `producao-acid-303`; banco `Midi/stems-midi.json`.
+
+## Rodada madrugada 27/12/2026 — hard atual neo-rave × schranz clássico
+16 atos novos com stems por máquina (80 arquivos): hard-atual 148–158
+(Restricted, blk., Odymel, Mischluft, Funk Tribu, Narciss, In Verruf,
+Alt8 — kick saturado dono, 303-2 rolling offbeat, euforia trance/rave
+por cima sem trocar o dono do bumbo; Restricted = rawstyle/industrial
+com drops múltiplos) e schranz clássico alemão 148–155 (DJ Amok,
+Weichentechnikk, Tomash Gee, Chris Noise, Felix Kröcher, Klaudia
+Gawlas, Linda Pearl, Greg Notill — loop comprimido como bloco de
+fricção, pedal antecipado 3/7/11/15, melodia mínima). Receitas em
+`producao-hard-150-158` e `producao-schranz`; banco
+`Midi/stems-midi.json`.

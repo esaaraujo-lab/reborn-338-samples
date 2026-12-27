@@ -684,3 +684,15 @@ A.M.C, Dutta, Basslayerz). Banco Midi: 1426 .mid, stems-midi 1208,
 266 produtores. Detalhe/receitas: `ia-hard-techno-produtores`,
 `producao-schranz`, `producao-acid-303`, `ia-dnb-artistas-djs`,
 `producao-dnb-pesado`.
+
+## Rodada madrugada 27/12/2026 — autoalimentação
+24 atos novos catalogados com stems por máquina (120 arquivos):
+hard-atual neo-rave/trance 148–158 (Restricted, blk., Odymel,
+Mischluft, Funk Tribu, Narciss, In Verruf, Alt8), schranz clássico
+alemão 148–155 (DJ Amok, Weichentechnikk, Tomash Gee, Chris Noise,
+Felix Kröcher, Klaudia Gawlas, Linda Pearl, Greg Notill) e DnB
+jump-up atual 174–176 (Mozey, Simula, SOTA, K Motionz, Disrupta,
+Annix, AC13, skantia). Banco Midi: 1546 .mid, stems-midi 1328,
+290 produtores. Detalhe/receitas: `ia-hard-techno-produtores`,
+`producao-hard-150-158`, `producao-schranz`, `ia-dnb-artistas-djs`,
+`producao-dnb-pesado`.

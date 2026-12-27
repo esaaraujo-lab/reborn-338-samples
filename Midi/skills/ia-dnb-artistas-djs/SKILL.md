@@ -137,3 +137,12 @@ elástica, gancho cedo), jump-up bouncy/melódico (Upgrade, Dutta,
 Basslayerz) e roller minimalista de DJ tool (T>I: drums primeiro,
 swagger fora da grade) com neuro de pista técnico (A.M.C). Receita e
 gates em `producao-dnb-pesado`.
+
+## Rodada madrugada 27/12/2026 — jump-up atual × dancefloor técnico
+8 atos pesados novos com stems por máquina (40 arquivos, 174–176 BPM):
+Mozey, Simula, SOTA, K Motionz, Disrupta, Annix, AC13, skantia —
+jump-up atual de festival/arena (SOTA, K Motionz, AC13: foghorn,
+gancho cedo), melódico (Mozey), deep/minimal (Simula: sub e espaço),
+roller sujo de Bristol (Disrupta), clássico britânico (Annix) e
+dancefloor técnico de Newcastle (skantia). Receita e gates em
+`producao-dnb-pesado`.

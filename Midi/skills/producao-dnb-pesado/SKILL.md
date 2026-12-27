@@ -203,3 +203,14 @@ stems e cataloga aqui e em `ia-dnb-artistas-djs`.
   foghorn e snare, nunca dobrando o baixo com a 303-1.
 - 40 stems novos (8 compassos, parse validado); banco em
   `Midi/stems-midi.json`, vertente dnb.
+
+## Rodada madrugada 27/12/2026 — jump-up atual × dancefloor técnico
+- **Jump-up atual (Mozey, Simula, SOTA, K Motionz, Disrupta, Annix,
+  AC13, skantia; 174–176):** 303-2 foghorn sustentado (3–6 steps,
+  raiz/quinta) em chamada-resposta com 303-1 esparsa; drums two-step
+  909 kick 1/11 + snare 5/13 + hats 16avos, 808 ghost sem bd, 707 hats
+  ímpares. Variações: melódico/de arena (Mozey, AC13) = gancho cedo e
+  bass cantante; deep/minimal (Simula) = sub pesado e espaço; técnico
+  (skantia) = minimalismo techy, peso pelo design, double-drop.
+- 40 stems novos (8 compassos, parse validado); banco em
+  `Midi/stems-midi.json`, vertente dnb.

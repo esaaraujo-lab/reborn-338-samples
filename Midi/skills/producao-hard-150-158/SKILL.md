@@ -176,3 +176,16 @@ Servant, Tommy Four Seven, Shifted (132–150, kick quebrado, metal
   por micro-variação.
 - 80 stems novos (8 compassos, parse validado), vertentes
   hard-atual/industrial em `Midi/stems-midi.json`.
+
+## Autoalimentação — madrugada 27/12/2026
+- **Hard-atual neo-rave/trance (Restricted, blk., Odymel, Mischluft,
+  Funk Tribu, Narciss, In Verruf, Alt8; 148–158):** kick saturado dono,
+  303-2 rolling offbeat 2/6/10/14 (cutoff 48/reso 72), 303-1 stab/blip
+  eufórico em resposta, 909 hats 16avos parede, 808 ghost/tom, 707 open
+  hat offbeat. Variações: rawstyle/industrial/hardcore (Restricted) =
+  kick de parede e drops múltiplos, cauda do kick vira baixo; rave
+  romântica/trance (Odymel, Funk Tribu, Mischluft, Narciss) = melodia
+  luminosa por cima sem afrouxar a base; acid de rave (Alt8) sobe a
+  303-1 rasgada. Euforia nunca troca o dono do bumbo.
+- 40 stems novos (8 compassos, parse validado), vertente hard-atual em
+  `Midi/stems-midi.json`.

@@ -163,3 +163,13 @@ pedal 303-2 denso com antecipação 3/7/11/15 (cutoff 50/reso 70),
 (Fatima Hajji) entra pela percussão, não pela melodia; live de
 hardware (Leo Laker) = menos camadas, loop mais pelado e mutação
 manual por frase.
+
+## Autoalimentação — madrugada 27/12/2026
+Novos atos schranz clássico alemão catalogados (stems por máquina no
+banco): DJ Amok, Weichentechnikk, Tomash Gee, Chris Noise, Felix
+Kröcher, Klaudia Gawlas, Linda Pearl, Greg Notill (148–155).
+Assinatura confirmada: loop comprimido/metálico como bloco de fricção,
+pedal 303-2 denso com antecipação 3/7/11/15 (cutoff 50/reso 70), 303-1
+só stab/blip curto, hats 16avos 909 sem respiro, 808 ghost/tom, 707
+open hat offbeat; melodia mínima — a parede é o tema. É a raiz que o
+hard atual de festival herdou sem citar.
