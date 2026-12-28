@@ -325,5 +325,5 @@ dos kits Especial por ramo: pico recuperado hard 4,2 dB, DnB 1,2, minimal
 1,7, techno 2,3, acid 1,7 (RMS −0,3 a −2,6). Script idempotente
 `scripts/premix_gain_staging.py` + relatório `drum-kits/premix-2026-12-28.json`
 no reborn-338-samples. Masterização por estilo ajustada junto
-(`reborn-masterizacao` §6.6). Ouvido do Elton no app é a prova final; voz que
+(`reborn-masterizacao` §6.6). Ouvido final no app é a prova final; voz que
 sumir se resolve subindo o alvo do ramo no script, nunca voltando o kit todo.
