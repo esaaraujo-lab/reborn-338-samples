@@ -134,3 +134,17 @@ os medidos; não extrapolar para fora dessa faixa sem medir de novo.
 2. MIDI stems por máquina: reborn-338-samples `Midi/midi/` (bass/blip/drums + bass-produtor/blip-produtor/drums-808/909/707), índices `Midi/index.json`, `Midi/produtores-midi.json`, `Midi/stems-midi.json`.
 3. Patterns: `ia-patterns` + receitas `producao-*` do corpus medido. Árvore: `producao-techno-arvore` (A hard `ia-hard-techno`, B `producao-techno-vertentes`, C `ia-drum-and-bass`).
 
+
+## Autoalimentação — madrugada 28/12/2026
+- **Peak-time driving atual (Space 92, Eli Brown, Layton Giordani, Bart
+  Skils, Nicole Moudaber, Pan-Pot, KASIA, YellowHeads; 132–138):**
+  303-2 rolling offbeat 2/6/10/14 (cutoff 52/reso 70), 303-1 stab
+  resposta oitava acima, 909 four-floor + open hat offbeat, 808 camada
+  esparsa, 707 offbeat. Variações: acid/rave (Space 92, Bart Skils) =
+  303-1 protagonista com cutoff alto; arena pesada (Eli Brown, Pan-Pot)
+  = bass insistente e drop grande; driving melódico (Layton Giordani,
+  KASIA) = euforia controlada, groove antes da melodia; escuro
+  hipnótico (Nicole Moudaber) = pedal e stab curto. Assinatura:
+  rolling nunca para, gancho entra por cima.
+- 40 stems novos (8 compassos, parse validado), vertente peak-time em
+  `Midi/stems-midi.json`.

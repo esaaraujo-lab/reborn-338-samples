@@ -262,3 +262,17 @@ Gawlas, Linda Pearl, Greg Notill — loop comprimido como bloco de
 fricção, pedal antecipado 3/7/11/15, melodia mínima). Receitas em
 `producao-hard-150-158` e `producao-schranz`; banco
 `Midi/stems-midi.json`.
+
+## Autoalimentação — madrugada 28/12/2026
+- **Hard-atual industrial/rave (Luciid, Anfisa Letyago, SNTS, David
+  Temessi, Tham, Mha Iri, Clara Cuve, WarinD; 150–155):** kick saturado
+  dono, 303-2 rolling offbeat 2/6/10/14 (cutoff 48/reso 72), 303-1
+  stab/blip eufórico em resposta, 909 hats 16avos parede, 808 ghost/tom,
+  707 open hat offbeat. Variações: industrial escuro (SNTS, Tham,
+  WarinD) = loop metálico sem melodia, pressão contínua; schranz
+  estendido (David Temessi) = parede de loop longa, mistura de DJ tool;
+  neo-rave/melódico (Mha Iri, Anfisa Letyago, Clara Cuve) = gancho
+  luminoso por cima sem afrouxar a base; groove pesado (Luciid) =
+  bounce duro com stab de rave. Euforia nunca troca o dono do bumbo.
+- 40 stems novos (8 compassos, parse validado), vertente hard-atual em
+  `Midi/stems-midi.json`.

@@ -696,3 +696,15 @@ Annix, AC13, skantia). Banco Midi: 1546 .mid, stems-midi 1328,
 290 produtores. Detalhe/receitas: `ia-hard-techno-produtores`,
 `producao-hard-150-158`, `producao-schranz`, `ia-dnb-artistas-djs`,
 `producao-dnb-pesado`.
+
+## Rodada madrugada 28/12/2026 — autoalimentação
+24 atos novos catalogados com stems por máquina (120 arquivos):
+hard-atual industrial/rave 150–155 (Luciid, Anfisa Letyago, SNTS,
+David Temessi, Tham, Mha Iri, Clara Cuve, WarinD), peak-time driving
+132–138 (Space 92, Eli Brown, Layton Giordani, Bart Skils, Nicole
+Moudaber, Pan-Pot, KASIA, YellowHeads) e DnB neuro/dancefloor 174
+(Camo & Krooked, Metrik, Grafix, Delta Heavy, Culture Shock, Hybris,
+Mindscape, Dose). Banco Midi: 1666 .mid, stems-midi 1448,
+314 produtores. Detalhe/receitas: `ia-hard-techno-produtores`,
+`producao-hard-150-158`, `producao-four-floor-melodico`,
+`ia-dnb-artistas-djs`, `producao-dnb-pesado`.
