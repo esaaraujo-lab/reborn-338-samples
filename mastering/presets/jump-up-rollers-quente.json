@@ -1,7 +1,8 @@
 {
   "calibration": {
     "lufs_club_target": -6.5,
-    "method": "variante 19/12/2026 (skill reborn-masterizacao §6.5): master_bus do preset-base com a cadeia da variante aplicada; sem medicao propria; teto true-peak nunca acima do base"
+    "method": "variante 19/12/2026 (skill reborn-masterizacao §6.5): master_bus do preset-base com a cadeia da variante aplicada; sem medicao propria; teto true-peak nunca acima do base",
+    "premix_2026_12_28": "familia dnb: glue -12.0 dB, mb [-12.0, -13.0, -12.0], clip teto 1.5 dB (pre-mix 8b; scripts/mastering_premix_adjust.py)"
   },
   "concept_origin": [
     "Waves — glue tipo SSL G-Master Buss + truque Pultec boost+cut simultâneo no grave (conceito clássico público)",
@@ -54,7 +55,7 @@
     "mb_release_ms": 400.0,
     "mb_threshold_db": [
       -12.0,
-      -12.0,
+      -13.0,
       -12.0
     ],
     "mb_xover_high_hz": 2000.0,

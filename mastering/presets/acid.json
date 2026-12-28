@@ -32,7 +32,8 @@
       "plr_med": 13.35,
       "true_peak_med": 0.08
     },
-    "method": "censo rb-songs/rb-mods + amostra renderizada estratificada por estilo (14/12/2026)"
+    "method": "censo rb-songs/rb-mods + amostra renderizada estratificada por estilo (14/12/2026)",
+    "premix_2026_12_28": "familia geral: glue -12.0 dB, mb [-12.0, -12.0, -11.0], clip teto 2.0 dB (pre-mix 8b; scripts/mastering_premix_adjust.py)"
   },
   "format": "reborn-mastering-preset",
   "id": "acid",
@@ -81,7 +82,7 @@
     "mb_threshold_db": [
       -12.0,
       -12.0,
-      -12.0
+      -11.0
     ],
     "mb_xover_high_hz": 2000.0,
     "mb_xover_low_hz": 120.0,

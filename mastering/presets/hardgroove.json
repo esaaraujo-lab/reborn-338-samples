@@ -32,7 +32,8 @@
       "plr_med": 11.78,
       "true_peak_med": 0.43
     },
-    "method": "censo rb-songs/rb-mods + amostra renderizada estratificada por estilo (14/12/2026)"
+    "method": "censo rb-songs/rb-mods + amostra renderizada estratificada por estilo (14/12/2026)",
+    "premix_2026_12_28": "familia hard: glue -14.0 dB, mb [-14.0, -13.0, -12.0], clip teto 2.5 dB (pre-mix 8b; scripts/mastering_premix_adjust.py)"
   },
   "format": "reborn-mastering-preset",
   "id": "hardgroove",
@@ -54,7 +55,7 @@
     "glue_makeup_db": 1.0,
     "glue_ratio": 1.75,
     "glue_release_ms": 250.0,
-    "glue_threshold_db": -12.0,
+    "glue_threshold_db": -14.0,
     "img_bypass": false,
     "img_mono_hz": 120.0,
     "img_width": 1.07,
@@ -79,8 +80,8 @@
     ],
     "mb_release_ms": 400.0,
     "mb_threshold_db": [
-      -12.0,
-      -12.0,
+      -14.0,
+      -13.0,
       -12.0
     ],
     "mb_xover_high_hz": 2000.0,

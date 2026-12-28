@@ -1,7 +1,8 @@
 {
   "calibration": {
     "lufs_club_target": -5.5,
-    "method": "variante 19/12/2026 (skill reborn-masterizacao §6.5): master_bus do preset-base com a cadeia da variante aplicada; sem medicao propria; teto true-peak nunca acima do base"
+    "method": "variante 19/12/2026 (skill reborn-masterizacao §6.5): master_bus do preset-base com a cadeia da variante aplicada; sem medicao propria; teto true-peak nunca acima do base",
+    "premix_2026_12_28": "familia hard: glue -14.0 dB, mb [-14.0, -13.0, -12.0], clip teto 2.5 dB (pre-mix 8b; scripts/mastering_premix_adjust.py)"
   },
   "concept_origin": [
     "FabFilter Pro-L 2 — estilos Aggressive/Punchy (quase-clipping, EDM/club) (conceito público do manual)",
@@ -28,7 +29,7 @@
     "glue_makeup_db": 1.5,
     "glue_ratio": 2.0,
     "glue_release_ms": 250.0,
-    "glue_threshold_db": -12.0,
+    "glue_threshold_db": -14.0,
     "img_bypass": false,
     "img_mono_hz": 110.0,
     "img_width": 1.15,
@@ -53,8 +54,8 @@
     ],
     "mb_release_ms": 300.0,
     "mb_threshold_db": [
-      -12.0,
-      -12.0,
+      -14.0,
+      -13.0,
       -12.0
     ],
     "mb_xover_high_hz": 1000.0,

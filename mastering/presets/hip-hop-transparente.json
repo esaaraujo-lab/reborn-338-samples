@@ -1,7 +1,8 @@
 {
   "calibration": {
     "lufs_club_target": -11.0,
-    "method": "variante 15/12/2026 (skill reborn-masterizacao §6.5): master_bus do preset-base com a cadeia da variante aplicada; sem medicao propria"
+    "method": "variante 15/12/2026 (skill reborn-masterizacao §6.5): master_bus do preset-base com a cadeia da variante aplicada; sem medicao propria",
+    "premix_2026_12_28": "familia geral: glue -12.0 dB, mb [-12.0, -12.0, -11.0], clip teto 2.0 dB (pre-mix 8b; scripts/mastering_premix_adjust.py)"
   },
   "concept_origin": [
     "FabFilter Pro-L 2 — estilos Transparent/Safe (limiter invisível, sem pumping/cor) e Pro-Q — EQ dinâmico + mid/side (conceito público do manual)",
@@ -55,7 +56,7 @@
     "mb_threshold_db": [
       -12.0,
       -12.0,
-      -12.0
+      -11.0
     ],
     "mb_xover_high_hz": 1000.0,
     "mb_xover_low_hz": 120.0,

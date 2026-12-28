@@ -310,3 +310,20 @@ substituída pela equivalente possível, dita como equivalente.
 1. Kits/samples: reborn-338-samples `drum-kits/` + índice drum-kits (802 kits, especiais por ramo `listed:true`), `ia-hard-kits` (196), `ia-dnb-kits` (250).
 2. MIDI stems por máquina: reborn-338-samples `Midi/midi/` (bass/blip/drums + bass-produtor/blip-produtor/drums-808/909/707), índices `Midi/index.json`, `Midi/produtores-midi.json`, `Midi/stems-midi.json`.
 3. Patterns: `ia-patterns` + receitas `producao-*` do corpus medido. Árvore: `producao-techno-arvore` (A hard `ia-hard-techno`, B `producao-techno-vertentes`, C `ia-drum-and-bass`); teoria `producao-roda-de-notas`/`reborn-teoria-musical`, técnicas `producao-tecnicas`.
+
+### Correção rodada nos kits/mods + masterização (28/12/2026)
+
+Medidos os 499 kits listados autorais (21.825 slots, 4.424 samples únicos):
+antes, mediana relativa ao BD — snare −0,6, clap −0,4, hats −3,3, ride/crash
+−3,2/−3,8, toms −2,0/−2,3, percussão −1,2. Tudo no nível do kick: a
+hierarquia §8b não existia nos kits. Correção só por atenuação em
+`treatment[0]` do índice (index-driven, sem mexer no app, BD intacto, voz
+já abaixo do alvo intocada, comunidade não tocada): 19.343 slots corrigidos,
+499/499 kits; depois snare −4 (DnB −2,5), hats −7 (hard −8, minimal −6),
+ride/crash −8 (DnB/minimal −7), toms −6, percussão/noise −8. Soma de clímax
+dos kits Especial por ramo: pico recuperado hard 4,2 dB, DnB 1,2, minimal
+1,7, techno 2,3, acid 1,7 (RMS −0,3 a −2,6). Script idempotente
+`scripts/premix_gain_staging.py` + relatório `drum-kits/premix-2026-12-28.json`
+no reborn-338-samples. Masterização por estilo ajustada junto
+(`reborn-masterizacao` §6.6). Ouvido do Elton no app é a prova final; voz que
+sumir se resolve subindo o alvo do ramo no script, nunca voltando o kit todo.

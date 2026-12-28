@@ -7,1216 +7,1216 @@
       "name": "Acid",
       "style": "acid",
       "file": "mastering/presets/acid.json",
-      "sha256": "53ddd296006f963cd8e62cb19f193eab912d773c08ea0e974d9b82d8b2700370",
-      "size": 2053
+      "sha256": "64c009a8e0f609f5c660e3edb66bce0baebb669cecd9da12babd342e64666c3c",
+      "size": 2204
     },
     {
       "id": "acoustic-jazz",
       "name": "Acoustic / Jazz",
       "style": "acoustic-jazz",
       "file": "mastering/presets/acoustic-jazz.json",
-      "sha256": "fa8fc164710adda440d139f925a6b7bc9ca157e3ac85089c5ef4adcec607d4fc",
-      "size": 2089
+      "sha256": "85ea523b10f0adab4137790bb92d716c212eb1fded8feb81f171547d44e9e2f8",
+      "size": 2238
     },
     {
       "id": "ambient-downtempo",
       "name": "Ambient / Downtempo",
       "style": "ambient-downtempo",
       "file": "mastering/presets/ambient-downtempo.json",
-      "sha256": "181c7ba5b3d824ccf1c34d68a0c7dd8a0d29420f402863a7b9a0738c2c8b333a",
-      "size": 2101
+      "sha256": "e7c1fed4f8b4e179e210ecd6e0fb36089088a30f8a2ad6c26d52d177dd990699",
+      "size": 2250
     },
     {
       "id": "atmospheric-dnb",
       "name": "Atmospheric DnB",
       "style": "atmospheric-dnb",
       "file": "mastering/presets/atmospheric-dnb.json",
-      "sha256": "d5fa7a0d0f4f97c4eed1dde974f6100689a7f2050d45bf7a116ca4f8c4c4cf27",
-      "size": 2089
+      "sha256": "5d72e9d406aa6f1776efef64942c18a881f79bd2b806d5851ef9dd0b5d273a28",
+      "size": 2238
     },
     {
       "id": "breakbeat",
       "name": "Breakbeat",
       "style": "breakbeat",
       "file": "mastering/presets/breakbeat.json",
-      "sha256": "9c082672d7d5c012328d5adce08b57fd5a6a02035f79e3917518028b9ee89f9d",
-      "size": 2066
+      "sha256": "645e7e7b38d385db74dd84db161d160c8eab163c5e00663c0ecf684e60682fe8",
+      "size": 2217
     },
     {
       "id": "deep-house",
       "name": "Deep House",
       "style": "deep-house",
       "file": "mastering/presets/deep-house.json",
-      "sha256": "69b1645e627227be8eb7b19966b1fc0f2ad5135f5f849dd71b32298a38267846",
-      "size": 2069
+      "sha256": "202566f32e6123207f623ad744fab67aea1256aea074871b9bd4b5caf7336447",
+      "size": 2218
     },
     {
       "id": "detroit-techno",
       "name": "Detroit Techno",
       "style": "detroit-techno",
       "file": "mastering/presets/detroit-techno.json",
-      "sha256": "449d4d333122f94c854bb1d0de19f9baf3f37b5c7a5cb45f5404b5461a0910db",
-      "size": 2083
+      "sha256": "3b72081c5c39cf87fe08993e9b17e05fd88fbc4ee035453d66568cdcda3ae732",
+      "size": 2234
     },
     {
       "id": "drum-and-bass",
       "name": "Drum and Bass",
       "style": "drum-and-bass",
       "file": "mastering/presets/drum-and-bass.json",
-      "sha256": "22cb1180c6bd4840da6992a203c69b8e191e6a480d3d7dd2f2161ec2c355d480",
-      "size": 2089
+      "sha256": "f2831e899f252caa1f7caeea5ba2a390f84690a503aa03f269e42f9c9529d547",
+      "size": 2238
     },
     {
       "id": "dub-techno",
       "name": "Dub Techno",
       "style": "dub-techno",
       "file": "mastering/presets/dub-techno.json",
-      "sha256": "3af81f453ba59afdc318f9ca65f898154d0ca331566508e4a4eaa05d7e66a5eb",
-      "size": 2079
+      "sha256": "6208e75a78a3dc7b7075a122b1237e8c778020190caeb9b4eeffd2157dee6d28",
+      "size": 2228
     },
     {
       "id": "dubstep",
       "name": "Dubstep",
       "style": "dubstep",
       "file": "mastering/presets/dubstep.json",
-      "sha256": "d647ae6c358835f1e0e96a1531eb7849fdc3cd91ed1208b8d08b6b7376831fdd",
-      "size": 1517
+      "sha256": "4e0fc66e69daae1ad6faa0a10a551125141c2d4f6084c0001679142b4d66422b",
+      "size": 1666
     },
     {
       "id": "electro",
       "name": "Electro",
       "style": "electro",
       "file": "mastering/presets/electro.json",
-      "sha256": "1a5f4c2c8997ae10facdc08ead9fa90a1ff03d79301be3c9b399bede59459eb7",
-      "size": 2059
+      "sha256": "df4083fba8dbd7b259ba99b60e23821aef931d9921401e76b2ce4bfcb301e8dd",
+      "size": 2210
     },
     {
       "id": "halftime",
       "name": "Halftime",
       "style": "halftime",
       "file": "mastering/presets/halftime.json",
-      "sha256": "5f5e430e594f87646946eeaabd530b9681832f0d467108dfc0eef4ae1d603d3b",
-      "size": 2066
+      "sha256": "0d409e6a0443510e00c8e79a69243147ca1e0a81c22a93c11d15050ec8b7bbb5",
+      "size": 2215
     },
     {
       "id": "hard-techno-schranz",
       "name": "Hard Techno",
       "style": "hard-techno-schranz",
       "file": "mastering/presets/hard-techno-schranz.json",
-      "sha256": "8f88598f3496a0ba930903de1264c8236dc68b760c63498097d4a75fdf0b6b5c",
-      "size": 2096
+      "sha256": "bbc42869c757d83aee34f4117aec74ba796ca400aa0a43db43f14985706d82b8",
+      "size": 2246
     },
     {
       "id": "hardcore-gabber",
       "name": "Hardcore / Gabber",
       "style": "hardcore-gabber",
       "file": "mastering/presets/hardcore-gabber.json",
-      "sha256": "2c13878f0b627e38e3617ae6b46837b486e75d985ae9c1b0dc8fc4c815f054a7",
-      "size": 2091
+      "sha256": "8fe9f534723e5ed46d112f5803bb1907f76d46f2feeba016f0e5435c1da2bc4a",
+      "size": 2241
     },
     {
       "id": "hardgroove",
       "name": "Hardgroove",
       "style": "hardgroove",
       "file": "mastering/presets/hardgroove.json",
-      "sha256": "7a5a700ef21723fcae1397509a939c81893a2bc69552ca57a80073507b4ee674",
-      "size": 2077
+      "sha256": "f9f0dac0942a127860388c033bc107358bb91676036240221bac993cf26076c3",
+      "size": 2227
     },
     {
       "id": "hardstyle",
       "name": "Hardstyle",
       "style": "hardstyle",
       "file": "mastering/presets/hardstyle.json",
-      "sha256": "e0b6a2ba273f81d1c65850ae891dc8c7f1a30fb7a3ab217dd4379d4c52d5ce3f",
-      "size": 2071
+      "sha256": "1ea530791b356cde33d188f5626b60146bd88cf512cc170ce8d1cbf6f1b16017",
+      "size": 2221
     },
     {
       "id": "hip-hop",
       "name": "Hip-Hop",
       "style": "hip-hop",
       "file": "mastering/presets/hip-hop.json",
-      "sha256": "53685f4f13d35d0a7f53f5ff884c9ec5506f502e04f604075ebe024a2b8fc7e5",
-      "size": 2060
+      "sha256": "cad671c7344ca273212431f0e017e8938ea34c8dbcea0615b64a670a4b9bc330",
+      "size": 2211
     },
     {
       "id": "house",
       "name": "House",
       "style": "house",
       "file": "mastering/presets/house.json",
-      "sha256": "06683c112f5cb8200202ba8fa5873607f67ed927a4a256970bc9711148c70bd2",
-      "size": 2052
+      "sha256": "596538214c9763afab972f9bd10f58c9ccb8337d7227280290f0760716142473",
+      "size": 2203
     },
     {
       "id": "idm-glitch",
       "name": "IDM / Glitch",
       "style": "idm-glitch",
       "file": "mastering/presets/idm-glitch.json",
-      "sha256": "4b30a257b08a66642e62ecea029797d698ee29ea065b4f3da3adf3790a70e550",
-      "size": 2071
+      "sha256": "6485e76bc269c3c912b35237ee34000a2dabe8ab244ded056524ef43f6004071",
+      "size": 2221
     },
     {
       "id": "industrial",
       "name": "Industrial",
       "style": "industrial",
       "file": "mastering/presets/industrial.json",
-      "sha256": "09a5a739858b9dd5338cf3273cc344bb949bbb3185c4a01cf5488926c07b8066",
-      "size": 2076
+      "sha256": "9f26090e326d29b842ab10176f3f29f1c7acd86ff577b702611589e52751c298",
+      "size": 2226
     },
     {
       "id": "jump-up-rollers",
       "name": "Jump Up / Rollers",
       "style": "jump-up-rollers",
       "file": "mastering/presets/jump-up-rollers.json",
-      "sha256": "70c4273aa2640e90bd6dfba45f8d21d19e4c77d83e60e3da8005b6bfe47e99bb",
-      "size": 2095
+      "sha256": "95c1c5da3f7ac12384f912b88bb9d3afe593da8e3aac2f3480c09b8fde4a263a",
+      "size": 2244
     },
     {
       "id": "jungle",
       "name": "Jungle",
       "style": "jungle",
       "file": "mastering/presets/jungle.json",
-      "sha256": "3920ea970b609e6924e1cac92ed1169b8d6aeadd2170731fbc6983fce949aeba",
-      "size": 2065
+      "sha256": "63aa53d3249f4b1ddf48face5f2ac8b6e742b2316662cf46ad95efb223149c92",
+      "size": 2214
     },
     {
       "id": "latin-afro",
       "name": "Latin / Afro",
       "style": "latin-afro",
       "file": "mastering/presets/latin-afro.json",
-      "sha256": "6f4da51f6226a3f189d0293f315a0e99b6b14e4fdfadf79f391f3e113a8645a0",
-      "size": 2070
+      "sha256": "6b4795bb6c8c0feea73c50b694f81fcfbdc80d3647370edf9dd982ed136af8e4",
+      "size": 2221
     },
     {
       "id": "liquid-dnb",
       "name": "Liquid DnB",
       "style": "liquid-dnb",
       "file": "mastering/presets/liquid-dnb.json",
-      "sha256": "290b233a8c16c46cd4aa58675b8b97710a0bc49e4f3a0246cbd3ea6b210b6679",
-      "size": 2077
+      "sha256": "477fae5bd47ebc51914f428679653426a9ceafd28674deffb03c2b1b8863c0d4",
+      "size": 2226
     },
     {
       "id": "lo-fi",
       "name": "Lo-Fi",
       "style": "lo-fi",
       "file": "mastering/presets/lo-fi.json",
-      "sha256": "2375f4912b179cb1ccac0541e35d035a0a3d42437310bdeb52aa959062b24123",
-      "size": 1517
+      "sha256": "5eb56df9ec79ff5a6fe57fdef4d0e18881a6b31515ef88375cb98e91de3076a3",
+      "size": 1666
     },
     {
       "id": "melodic-techno-prog-house",
       "name": "Melodic Techno",
       "style": "melodic-techno-prog-house",
       "file": "mastering/presets/melodic-techno-prog-house.json",
-      "sha256": "39ee6d10df9a937686b6d271baa2dc1f795dcdab6b74b4968944ed6b9cf551e3",
-      "size": 2012
+      "sha256": "5a807908f137e9c99a7b776a1df46c7687d47e363e002edab46a3a582f63e211",
+      "size": 2161
     },
     {
       "id": "minimal-deep",
       "name": "Minimal Deep",
       "style": "minimal-deep",
       "file": "mastering/presets/minimal-deep.json",
-      "sha256": "9507fdb290c87904766220939eabb2bbc3a086de30bb4b16a910bf712561a339",
-      "size": 2083
+      "sha256": "8e5f522504340db0a24ee6b37d388b47cc2bc027b5b95b875bad477ad953cfda",
+      "size": 2232
     },
     {
       "id": "neurofunk",
       "name": "Neurofunk",
       "style": "neurofunk",
       "file": "mastering/presets/neurofunk.json",
-      "sha256": "0fce71af49e318dae8a5fe19a7c11934bf86e41542c3fc22cff3c8660238aee1",
-      "size": 2073
+      "sha256": "93f78d48b3b08182d1e0416b82923d61787c5105b7317e993badb55b35431c13",
+      "size": 2222
     },
     {
       "id": "prog-psy",
       "name": "Prog Psy",
       "style": "prog-psy",
       "file": "mastering/presets/prog-psy.json",
-      "sha256": "26c2b998c173abc96ec6d62614b2b0448f6599c73eac954f379b758525801517",
-      "size": 2067
+      "sha256": "4788f858175efd4cd1e1c5d5fc6472c3849ff35111174a88d97ff8918ccd409d",
+      "size": 2218
     },
     {
       "id": "psytrance",
       "name": "Psytrance",
       "style": "psytrance",
       "file": "mastering/presets/psytrance.json",
-      "sha256": "7bc7d6bfece9f712477dc7ee4d3f8bdfd22beef3e7be0c532f41424600bc570a",
-      "size": 2070
+      "sha256": "bcf58a67e6534a9162588d6bbed51744e5f506945f217e858548d17f217bdfd9",
+      "size": 2221
     },
     {
       "id": "schranz",
       "name": "Schranz",
       "style": "schranz",
       "file": "mastering/presets/schranz.json",
-      "sha256": "6afed0342814e6eb6c4b5c1c1d8c68b7f17a762e815a1fec1b401c218eb13b07",
-      "size": 2070
+      "sha256": "d83ac2d2a7a74afef72e3bd75a176f229bdc7a25733e28fb14b117ae87911f7c",
+      "size": 2220
     },
     {
       "id": "synthwave",
       "name": "Synthwave",
       "style": "synthwave",
       "file": "mastering/presets/synthwave.json",
-      "sha256": "40ae7332a49dd563cc52619ac27716e36cc5ea80e9c6cb5dd65d895c2c1e10a8",
-      "size": 2065
+      "sha256": "267af78f36f564c493078ad943051ca36f8618f4e355b4172a817398b977f0ab",
+      "size": 2216
     },
     {
       "id": "tech-house",
       "name": "Tech House",
       "style": "tech-house",
       "file": "mastering/presets/tech-house.json",
-      "sha256": "692527eb28e02f477d5c78edea2fd1137d4c45ca3b4d118e99534afb5bd5c37a",
-      "size": 2068
+      "sha256": "d7160276ff3f333d9170b798da4babe52577232cdb85bcbc6b29f7436f0547e2",
+      "size": 2219
     },
     {
       "id": "techno",
       "name": "Techno",
       "style": "techno",
       "file": "mastering/presets/techno.json",
-      "sha256": "46c6157e2d7c273c41b46f5c20127a477bf6efd7f57d0322a3e0654c4ab7dfb4",
-      "size": 2060
+      "sha256": "61384222d63660b40b3efa8c64f6149ffff88d0c4f3ab30058afc5783d7e0837",
+      "size": 2211
     },
     {
       "id": "techstep",
       "name": "Techstep / Darkstep",
       "style": "techstep",
       "file": "mastering/presets/techstep.json",
-      "sha256": "fd75ef59884dbbc1ca77fec9ed685747b42a1f0845f671fe9467608acfd69f78",
-      "size": 2081
+      "sha256": "81e7cbd7093dc2be363234cf344fea02e7b7a0334232fea6e18838c39fee3d26",
+      "size": 2230
     },
     {
       "id": "trance",
       "name": "Trance",
       "style": "trance",
       "file": "mastering/presets/trance.json",
-      "sha256": "17ac5669d3e0d9d066525128d4ac075ec00af604b336bc0bdd76e703e5cc2099",
-      "size": 2060
+      "sha256": "5e8ee4d20cc90eca916d5c8a93466e18493f404f320df557609e6c9769baea54",
+      "size": 2211
     },
     {
       "id": "trap",
       "name": "Trap",
       "style": "trap",
       "file": "mastering/presets/trap.json",
-      "sha256": "3aa2433036b367007f459f255449aba5ef0bd5d45b57c66c241ef05aed096b4b",
-      "size": 2052
+      "sha256": "2b337fbf08d0a1ebbda402a26668bb63f8b2084be2b1f18e0eecac106d972fb0",
+      "size": 2203
     },
     {
       "id": "uk-garage",
       "name": "UK Garage",
       "style": "uk-garage",
       "file": "mastering/presets/uk-garage.json",
-      "sha256": "46a437072ba3f4839e0adf33544779bbcbef21db5f1513a190a1e664a1bd67b6",
-      "size": 2063
+      "sha256": "3840e66b9c5f63ca6e14b8fce228d62c68b8a2f4804149b808dbf3212e313908",
+      "size": 2214
     },
     {
       "id": "techno-transparente",
       "name": "Techno Transparente",
       "style": "techno",
       "file": "mastering/presets/techno-transparente.json",
-      "sha256": "30cca1501209299f2c691f1bf0507ae8bffc20dc302f89fe6364296eac957b86",
-      "size": 1962
+      "sha256": "24a3b19d0c5b8a24f21224a7feba485bf6f7e6ba5c38da96576639693f6a1604",
+      "size": 2112
     },
     {
       "id": "techno-quente",
       "name": "Techno Quente",
       "style": "techno",
       "file": "mastering/presets/techno-quente.json",
-      "sha256": "61c5d7f0a728f7f90f1ea58b7b472af600e6e3a589dda9fb9898b10122c3d2cb",
-      "size": 1938
+      "sha256": "0579e525c9d9bb5efe426580491d5e1aa1b0850d8b43307c789c5f151d7f009e",
+      "size": 2088
     },
     {
       "id": "techno-alto",
       "name": "Techno Alto",
       "style": "techno",
       "file": "mastering/presets/techno-alto.json",
-      "sha256": "7c4d14451582b65cf5f1eb05c34bad0641dd83326ac56e3144fc60d4b9ff5b87",
-      "size": 1964
+      "sha256": "641722955075fc665949146c100d50e0dfce1bc09cf941e2bbe8dfc131873b13",
+      "size": 2114
     },
     {
       "id": "detroit-techno-transparente",
       "name": "Detroit Techno Transparente",
       "style": "detroit-techno",
       "file": "mastering/presets/detroit-techno-transparente.json",
-      "sha256": "10e303bc6c374413084d7c085955a0a44f913505417948dc4bfcba78f89ad949",
-      "size": 1987
+      "sha256": "262a6873665d157c25cf7f90c719b024e2588ab384d527f390467de12fbe1cbd",
+      "size": 2137
     },
     {
       "id": "detroit-techno-quente",
       "name": "Detroit Techno Quente",
       "style": "detroit-techno",
       "file": "mastering/presets/detroit-techno-quente.json",
-      "sha256": "ee781c83f20cce4c757dd47a546fe13a01509fa3f4aeb40207d49e3fe28491ea",
-      "size": 1962
+      "sha256": "9d32b28b45d2ca2165d81e13773aa89ee8e5dbb6349085eb4942387ecab521be",
+      "size": 2112
     },
     {
       "id": "detroit-techno-alto",
       "name": "Detroit Techno Alto",
       "style": "detroit-techno",
       "file": "mastering/presets/detroit-techno-alto.json",
-      "sha256": "8f90d43c04effecb463ed0be004ed1d7940b6b5763b8f41e7f2fc3b62f9aaeee",
-      "size": 1988
+      "sha256": "5cf8d4914588f9544957977636e629623247c3ccf46f2c78e738fd1317637cef",
+      "size": 2138
     },
     {
       "id": "schranz-transparente",
       "name": "Schranz Transparente",
       "style": "schranz",
       "file": "mastering/presets/schranz-transparente.json",
-      "sha256": "503992a5945ebe77f3f83242615ee83d238fa2ee6ee757796a3852eefa3ba25b",
-      "size": 1969
+      "sha256": "02158cae34eeddfeac440060af34f481fa8569d09326e02e0287a143ade42738",
+      "size": 2118
     },
     {
       "id": "schranz-quente",
       "name": "Schranz Quente",
       "style": "schranz",
       "file": "mastering/presets/schranz-quente.json",
-      "sha256": "026cb02da533e69fae9327053639d606fb5edec18dc476d4e0d9c3a0797a8d34",
-      "size": 1945
+      "sha256": "a227178dc5a77927280d326857358076b822f4c95fa1623893db66285cfee867",
+      "size": 2094
     },
     {
       "id": "schranz-alto",
       "name": "Schranz Alto",
       "style": "schranz",
       "file": "mastering/presets/schranz-alto.json",
-      "sha256": "5177f8d2134da98fc10ee8a2fd1904cff62501b941bb5fc6c94b7446d8764cb1",
-      "size": 1971
+      "sha256": "6b11c61d22a35806b58e605fa62ed5b8dfd4747f90b2be4b30aecb7d1e71783f",
+      "size": 2120
     },
     {
       "id": "drum-and-bass-transparente",
       "name": "Drum and Bass Transparente",
       "style": "drum-and-bass",
       "file": "mastering/presets/drum-and-bass-transparente.json",
-      "sha256": "e4635a7f722a8b9cfbdeb4b73a03556b5690bfe3065bfaa260d7d4c6b21b9b07",
-      "size": 1988
+      "sha256": "0eab2031808c939bcb89daa16f265134a8d53e9dd83771fb30963a7667c2bf8a",
+      "size": 2136
     },
     {
       "id": "drum-and-bass-quente",
       "name": "Drum and Bass Quente",
       "style": "drum-and-bass",
       "file": "mastering/presets/drum-and-bass-quente.json",
-      "sha256": "92e75446d6e2b3003006605d3612250217382e850593621231aa2df905b0a0c9",
-      "size": 1964
+      "sha256": "60d522383646ca1ca3460566361da7875e71910d5bc4e4fca3c20cf553fcf094",
+      "size": 2112
     },
     {
       "id": "drum-and-bass-alto",
       "name": "Drum and Bass Alto",
       "style": "drum-and-bass",
       "file": "mastering/presets/drum-and-bass-alto.json",
-      "sha256": "062ebe9938c25c9097a79f8d135d7b490639185eab63a977184e2069a60bcbfb",
-      "size": 1990
+      "sha256": "ebb1ed7be4e6b6a5a1ee3132898f9fbad53bf752bb4fd437a4a6bc2a685cdf86",
+      "size": 2138
     },
     {
       "id": "jungle-transparente",
       "name": "Jungle Transparente",
       "style": "jungle",
       "file": "mastering/presets/jungle-transparente.json",
-      "sha256": "a063a5f531f01ff02a96383b4dda42708660a08d9b79faeb0bc4ec786daee2c6",
-      "size": 1967
+      "sha256": "9046e317516f3f3ae161450cd045438efb469ef52a6a6dcf3325634770d64a6a",
+      "size": 2115
     },
     {
       "id": "jungle-quente",
       "name": "Jungle Quente",
       "style": "jungle",
       "file": "mastering/presets/jungle-quente.json",
-      "sha256": "d2ea3f8f7b0b8fc9317a325be2a30b9ce0cf69b67fc80e5f28d32b7395777ea5",
-      "size": 1943
+      "sha256": "fe3d02e3982b6131fc8ab72f749b49af20f4f615cd154546bab468808d1350b6",
+      "size": 2091
     },
     {
       "id": "jungle-alto",
       "name": "Jungle Alto",
       "style": "jungle",
       "file": "mastering/presets/jungle-alto.json",
-      "sha256": "dcc8267891130ddb8f3d082483d1ddc208e30058a9820de355cfb066b548b0bf",
-      "size": 1969
+      "sha256": "a16cdd967a08ee46bf562893f4c94ca0ccd5fd2c4f7281892e2787e54560f426",
+      "size": 2117
     },
     {
       "id": "hip-hop-transparente",
       "name": "Hip-Hop Transparente",
       "style": "hip-hop",
       "file": "mastering/presets/hip-hop-transparente.json",
-      "sha256": "289be7300af4192ffeac80d5d6cbaa91ad18df5cd35182e8b363ba7555f94121",
-      "size": 1965
+      "sha256": "13726a56ddbbe836e847a0924eaf1b55c725ed1b592f2fe9e8cba28e7356cd65",
+      "size": 2115
     },
     {
       "id": "hip-hop-quente",
       "name": "Hip-Hop Quente",
       "style": "hip-hop",
       "file": "mastering/presets/hip-hop-quente.json",
-      "sha256": "ba94a234372cd66338b7f7e19c285a0cbb850511988c9089b08b94deba45f700",
-      "size": 1941
+      "sha256": "935c852e6ea2ae77bdabe56587fbf598d22671ce705292de6f1023e20fb0d125",
+      "size": 2091
     },
     {
       "id": "hip-hop-alto",
       "name": "Hip-Hop Alto",
       "style": "hip-hop",
       "file": "mastering/presets/hip-hop-alto.json",
-      "sha256": "c1ea0a6c2b3e9589776abf5014611fd2602e00a056a582cca2ea339cd7c48037",
-      "size": 1966
+      "sha256": "e5360259a959cef24d9f9ed02bee0afa208cf60b6ec81750f8e2232a6b46ef2f",
+      "size": 2116
     },
     {
       "id": "trance-transparente",
       "name": "Trance Transparente",
       "style": "trance",
       "file": "mastering/presets/trance-transparente.json",
-      "sha256": "9e19c656673a8b71b6d02fafaf00ea85f8cc5c0cb510c81dbacba4c3fec87361",
-      "size": 1963
+      "sha256": "f232915c95ca161d5a10a9525213fcd695aadfe3ff42933a6433a858075212e3",
+      "size": 2113
     },
     {
       "id": "trance-quente",
       "name": "Trance Quente",
       "style": "trance",
       "file": "mastering/presets/trance-quente.json",
-      "sha256": "53b9d00b9e523e90e13925db8c2b839c48f48c40018f4a70326990417357ae80",
-      "size": 1938
+      "sha256": "03227cddfc2227e6bd60b6525e21dfe1f42f9d7a5145cbc4fd17451d1febc341",
+      "size": 2088
     },
     {
       "id": "trance-alto",
       "name": "Trance Alto",
       "style": "trance",
       "file": "mastering/presets/trance-alto.json",
-      "sha256": "ecfaa8fd8b0f2b9549c6e1233da16d552cc783638685ec2984e2dd0aececee57",
-      "size": 1964
+      "sha256": "5bf18321208e057cf89c99c57ae35377bc3bf4dffd840a8d59a57ca3825b278e",
+      "size": 2114
     },
     {
       "id": "house-transparente",
       "name": "House Transparente",
       "style": "house",
       "file": "mastering/presets/house-transparente.json",
-      "sha256": "27d1dec973414aafb8d1cf36e31eda33c344ddef7d030d47056edfcf0d3bcfb7",
-      "size": 1958
+      "sha256": "b561662357eb6c243535a44106ea094e59e1e4611fc5a5c86b3ccc88ff977a09",
+      "size": 2108
     },
     {
       "id": "house-quente",
       "name": "House Quente",
       "style": "house",
       "file": "mastering/presets/house-quente.json",
-      "sha256": "ea2743825378358e06fa97fa7ce0a1cc65c535aaf3225e4ddb48e52e6a5f417d",
-      "size": 1934
+      "sha256": "5ef5fb4c0d0ff43c7c8eab32b5bcdaa0fe5199211a8cc4ce4b66468f85bea7a2",
+      "size": 2084
     },
     {
       "id": "house-alto",
       "name": "House Alto",
       "style": "house",
       "file": "mastering/presets/house-alto.json",
-      "sha256": "cc4442de751a4ca83d8055133c131a3a17d9b592c2a86bb77eb61c192801f796",
-      "size": 1960
+      "sha256": "b40c8a8496e9520e96aa8b8ac63421cccacb40561da70c25b26fb00bb4191994",
+      "size": 2110
     },
     {
       "id": "acid-transparente",
       "name": "Acid Transparente",
       "style": "acid",
       "file": "mastering/presets/acid-transparente.json",
-      "sha256": "b28698406e13a8f336669494fdca2f7fd68788c8149dc7f7a26b17638875ea8f",
-      "size": 1956
+      "sha256": "33d6009af840355dde50d9007436c78a1baec6cee97b26c2032d543f3a42490e",
+      "size": 2106
     },
     {
       "id": "acid-quente",
       "name": "Acid Quente",
       "style": "acid",
       "file": "mastering/presets/acid-quente.json",
-      "sha256": "141cb75e2f0ecc6c18436aa4c829aa26c4a9a7ee19718353c3af10c3cf498a3e",
-      "size": 1931
+      "sha256": "1a3d5a19d1dc3f348b9b6cac20c83d58d9adcfedfde0d99c411252a64ee55bd1",
+      "size": 2081
     },
     {
       "id": "acid-alto",
       "name": "Acid Alto",
       "style": "acid",
       "file": "mastering/presets/acid-alto.json",
-      "sha256": "e238ba7ed0e69b81f9e592f901af6730e328c83cb0573dcab26717c6dcb19294",
-      "size": 1957
+      "sha256": "34dfb472e8f4b3bed5cb5f4b4ed48fbd2d7891fc117b13ac6280a19b34e8df25",
+      "size": 2107
     },
     {
       "id": "electro-transparente",
       "name": "Electro Transparente",
       "style": "electro",
       "file": "mastering/presets/electro-transparente.json",
-      "sha256": "793b510059efc803cd12a5ec8c2b3926e985c98a1bfbf3d8a75db93b6158d0ba",
-      "size": 1966
+      "sha256": "22f4fe3114d0db40f2ae8ee727b3f1ff089bee771b018fbfa334847ce6384393",
+      "size": 2116
     },
     {
       "id": "electro-quente",
       "name": "Electro Quente",
       "style": "electro",
       "file": "mastering/presets/electro-quente.json",
-      "sha256": "22c036644fe4d45f6660b0b5cca230c368539c44ff75bd5cc7c4b95b590d409f",
-      "size": 1942
+      "sha256": "10366d74059b374e728e0efb18a9314a228203778341f7333419cf6acf3848d0",
+      "size": 2092
     },
     {
       "id": "electro-alto",
       "name": "Electro Alto",
       "style": "electro",
       "file": "mastering/presets/electro-alto.json",
-      "sha256": "5d4577787be19aafe0d9c4651a8ec9c9d0db81ee02e1c534c5a279172c53d28b",
-      "size": 1968
+      "sha256": "605c03e50c21422d3da09b1f00d01f3b603ea97d2b6a88626fd472751356b42c",
+      "size": 2118
     },
     {
       "id": "ambient-downtempo-transparente",
       "name": "Ambient / Downtempo Transparente",
       "style": "ambient-downtempo",
       "file": "mastering/presets/ambient-downtempo-transparente.json",
-      "sha256": "99c8f934957bd230d5181d3e9dd27c31fac5c7d364d278a7ab04ab36854483fe",
-      "size": 2003
+      "sha256": "acaf4975449155d8855f92e0538cfa15c80da73db8669354a54e258960d6fa22",
+      "size": 2151
     },
     {
       "id": "ambient-downtempo-quente",
       "name": "Ambient / Downtempo Quente",
       "style": "ambient-downtempo",
       "file": "mastering/presets/ambient-downtempo-quente.json",
-      "sha256": "215f9be1ce54907408f42a044c1b126c684903067e998786a950f14c4a43cebe",
-      "size": 1979
+      "sha256": "a11c9607775343b03bc988f3f854274a74d038a42dc7757094bdb16e538959fb",
+      "size": 2128
     },
     {
       "id": "ambient-downtempo-alto",
       "name": "Ambient / Downtempo Alto",
       "style": "ambient-downtempo",
       "file": "mastering/presets/ambient-downtempo-alto.json",
-      "sha256": "372760dc1e4181922001d055e3ce72ca53985075a824958040b6a7ea7cf93ac9",
-      "size": 2004
+      "sha256": "54e54f90f25553533801407ba0207cc23eeef9b5bd2924b8d06495d2412a20de",
+      "size": 2153
     },
     {
       "id": "acoustic-jazz-transparente",
       "name": "Acoustic / Jazz Transparente",
       "style": "acoustic-jazz",
       "file": "mastering/presets/acoustic-jazz-transparente.json",
-      "sha256": "cbdbf5ffa3acef1a4337998f0c43385342c207b1148c81cf35aa08b9ecd229a1",
-      "size": 2026
+      "sha256": "87314bcdaac817e332dd4df0c4bb07ae28e967337ff25f352f62492b2dcbb6f2",
+      "size": 2174
     },
     {
       "id": "acoustic-jazz-quente",
       "name": "Acoustic / Jazz Quente",
       "style": "acoustic-jazz",
       "file": "mastering/presets/acoustic-jazz-quente.json",
-      "sha256": "f3188accdd3d8ecb19ba26a6be0670ceafefadb56b135df84c5801a69b407641",
-      "size": 2002
+      "sha256": "5dff909bb700cfe8d31f3fad9f3e52ab6397827de104e4a3a213a38e3d5b66c7",
+      "size": 2151
     },
     {
       "id": "acoustic-jazz-alto",
       "name": "Acoustic / Jazz Alto",
       "style": "acoustic-jazz",
       "file": "mastering/presets/acoustic-jazz-alto.json",
-      "sha256": "ce64124c4745b00bca1d2c107fe30da289e35320f90e36e9432587d47adb6a1a",
-      "size": 2027
+      "sha256": "192f6b91e17757426aad3424828fd572e3fde7393c31a244182aa5c87898ef52",
+      "size": 2176
     },
     {
       "id": "atmospheric-dnb-transparente",
       "name": "Atmospheric DnB Transparente",
       "style": "atmospheric-dnb",
       "file": "mastering/presets/atmospheric-dnb-transparente.json",
-      "sha256": "fe9f83a194e4b790fc56f643b0be11916a83df78963efb16aa45a9d7d8733a45",
-      "size": 2029
+      "sha256": "d201b051578d4cfe75c848218c946d0022af504ce33b8d2379c51fa77baae158",
+      "size": 2177
     },
     {
       "id": "atmospheric-dnb-quente",
       "name": "Atmospheric DnB Quente",
       "style": "atmospheric-dnb",
       "file": "mastering/presets/atmospheric-dnb-quente.json",
-      "sha256": "c281d73593d03b23bbdb40774e8e4ba7b727570430c005d7719980d9b488184d",
-      "size": 2004
+      "sha256": "9ce221e2b1bc71fd8e7e17d2e8cb2f42445aa59b8f2e5327290ba8ac8133d032",
+      "size": 2152
     },
     {
       "id": "atmospheric-dnb-alto",
       "name": "Atmospheric DnB Alto",
       "style": "atmospheric-dnb",
       "file": "mastering/presets/atmospheric-dnb-alto.json",
-      "sha256": "2f17c2b612765dca1ae7cdd888fd8691c35ca6c06f83349d6a24ddf51d827851",
-      "size": 2030
+      "sha256": "9c636810c7df719c1a1924b81ff735ef0eb30924de4b574be7b7ec1bce6cbe38",
+      "size": 2178
     },
     {
       "id": "breakbeat-transparente",
       "name": "Breakbeat Transparente",
       "style": "breakbeat",
       "file": "mastering/presets/breakbeat-transparente.json",
-      "sha256": "0c685737e07411c8a3ce4b1a97d0fa1e640c993d71d95c74542bf024cb440642",
-      "size": 2008
+      "sha256": "9f688fed43293ad80dd7a6045d7b8201c722d9866b73525193009c130c2267ab",
+      "size": 2158
     },
     {
       "id": "breakbeat-quente",
       "name": "Breakbeat Quente",
       "style": "breakbeat",
       "file": "mastering/presets/breakbeat-quente.json",
-      "sha256": "4f731bef3db2046e0f9664b20e1954eea89ea3f3bab54f64af2fcebf036fddb3",
-      "size": 1984
+      "sha256": "d02c731f8fda493ced5f3ef64348de2c001d9a4a545053d9b7535ac89d607b32",
+      "size": 2134
     },
     {
       "id": "breakbeat-alto",
       "name": "Breakbeat Alto",
       "style": "breakbeat",
       "file": "mastering/presets/breakbeat-alto.json",
-      "sha256": "584177a79ce3e405a6eb4097f5e5aa55191479db878a262c16e62c41fe2c70b1",
-      "size": 2010
+      "sha256": "c921c77efcb55f75618e0a973300504700235e45ff2d098103529d5be3d9bf9b",
+      "size": 2160
     },
     {
       "id": "deep-house-transparente",
       "name": "Deep House Transparente",
       "style": "deep-house",
       "file": "mastering/presets/deep-house-transparente.json",
-      "sha256": "6ecb088175c52bafe681e514ffa2c07af1b4a1f8bc3c63facec74794901fd29e",
-      "size": 2011
+      "sha256": "c08a2f3b00052619524552d7276c52a6125c431591c35d7b08812cffc816181b",
+      "size": 2159
     },
     {
       "id": "deep-house-quente",
       "name": "Deep House Quente",
       "style": "deep-house",
       "file": "mastering/presets/deep-house-quente.json",
-      "sha256": "0d3266ff45aad6e6f3d3134a5b668dc9cbad6d455690371be9b31cf01bf5455d",
-      "size": 1986
+      "sha256": "dc300f6b830a7da0e095f7e366ae946202c141e453a412a72f950f4c7b8f1360",
+      "size": 2135
     },
     {
       "id": "deep-house-alto",
       "name": "Deep House Alto",
       "style": "deep-house",
       "file": "mastering/presets/deep-house-alto.json",
-      "sha256": "4066f398a8ad1189b4aaa1e28cf453f2c184eb89a4ba972762e2b05950e30f94",
-      "size": 2011
+      "sha256": "818598a4cadac26471a02a7e48989d0541008ad274b5ced08fad9269f7590056",
+      "size": 2160
     },
     {
       "id": "dub-techno-transparente",
       "name": "Dub Techno Transparente",
       "style": "dub-techno",
       "file": "mastering/presets/dub-techno-transparente.json",
-      "sha256": "215a99790c7d307c9d119b55b76b86c5ab1b7849d6f49b6bbbdeaa7f4b69a1da",
-      "size": 2016
+      "sha256": "aed16291ea9dc8a02fbb8a12a269c5dec435852942048f55708049af8c7605e8",
+      "size": 2164
     },
     {
       "id": "dub-techno-quente",
       "name": "Dub Techno Quente",
       "style": "dub-techno",
       "file": "mastering/presets/dub-techno-quente.json",
-      "sha256": "8d5607ce16c69ad37727b432ca4d3e206730a94c2576d4e68687682af9563286",
-      "size": 1992
+      "sha256": "a168789f36025b2bb4e3be9703762207fad7ef7a42db3e5a53f4f9aa4ff66373",
+      "size": 2141
     },
     {
       "id": "dub-techno-alto",
       "name": "Dub Techno Alto",
       "style": "dub-techno",
       "file": "mastering/presets/dub-techno-alto.json",
-      "sha256": "53944c2da554dfc029ddac9ea119dc7b8ee20f108456e9730c42dc9505963a40",
-      "size": 2017
+      "sha256": "8b91476c8795f53dbc26eb09283ec9dbf204e38ae19e57e24bea314f81f863a4",
+      "size": 2166
     },
     {
       "id": "dubstep-transparente",
       "name": "Dubstep Transparente",
       "style": "dubstep",
       "file": "mastering/presets/dubstep-transparente.json",
-      "sha256": "5ec420e0aa18e8ec6c5fbf4dca0b35d20113b2f88d01b9b3189775b7659991d4",
-      "size": 2003
+      "sha256": "dbd6b82eeffe1efca1099048ec358b1376c849c2a22324a1ebe32e69f57210de",
+      "size": 2151
     },
     {
       "id": "dubstep-quente",
       "name": "Dubstep Quente",
       "style": "dubstep",
       "file": "mastering/presets/dubstep-quente.json",
-      "sha256": "f0717263e928611789ddecc8fb330026917e162348fec5661cc1280d392512bd",
-      "size": 1979
+      "sha256": "83ed2bf78cf89491af4101a51d797e3a2474fde5fcaae6920605615d7be59421",
+      "size": 2127
     },
     {
       "id": "dubstep-alto",
       "name": "Dubstep Alto",
       "style": "dubstep",
       "file": "mastering/presets/dubstep-alto.json",
-      "sha256": "02ec0819a984c4a8d5869d2e5cbba5f6473d502f20336f40085a7daac9473616",
-      "size": 2004
+      "sha256": "5b9c732d6b49a043c193e9bec976e4b8b59943045ff62d89af0f6f8b96b195df",
+      "size": 2152
     },
     {
       "id": "halftime-transparente",
       "name": "Halftime Transparente",
       "style": "halftime",
       "file": "mastering/presets/halftime-transparente.json",
-      "sha256": "5173e8c99720ebd16f4114eccdf2fab0ce90a004c863795159e7ea2e13a465e3",
-      "size": 2005
+      "sha256": "b0c29e2648adb45c05467933332d2de84dca89038681d984cdcda2f82d777c39",
+      "size": 2153
     },
     {
       "id": "halftime-quente",
       "name": "Halftime Quente",
       "style": "halftime",
       "file": "mastering/presets/halftime-quente.json",
-      "sha256": "0f10fd134f02b56aca35722c783ba6946fab91b29fb8f1bb586726688c47a7c0",
-      "size": 1981
+      "sha256": "5d860fdc084b57574f9be14b47305505bf08f977bc4e1b6e10b3d113243fa2f5",
+      "size": 2129
     },
     {
       "id": "halftime-alto",
       "name": "Halftime Alto",
       "style": "halftime",
       "file": "mastering/presets/halftime-alto.json",
-      "sha256": "2dda8554057b66e9fa5c5b52e7bce1145b4484e2da30f8a13236bfa2d3b257e7",
-      "size": 2007
+      "sha256": "2f166d3817bc9d7079a23805002f0afe80c0d5e9b2df1054a9d52cd0d3c35227",
+      "size": 2155
     },
     {
       "id": "hard-techno-schranz-transparente",
       "name": "Hard Techno Transparente",
       "style": "hard-techno-schranz",
       "file": "mastering/presets/hard-techno-schranz-transparente.json",
-      "sha256": "6574b8ae3e007c14eb62cf706c0be1a822dd191b1a1ab6bba490bf2f2d34c242",
-      "size": 2033
+      "sha256": "3ade4e82e63f40ccb42e35abde6d8b17654c33883b5935a9de6a673c1ccb3b8f",
+      "size": 2182
     },
     {
       "id": "hard-techno-schranz-quente",
       "name": "Hard Techno Quente",
       "style": "hard-techno-schranz",
       "file": "mastering/presets/hard-techno-schranz-quente.json",
-      "sha256": "25090f4c40647fc20788511f62edfe8ee574be778eedf522b618024016861686",
-      "size": 2009
+      "sha256": "8de112348956ecc0f2e7c9b0a9cc15ca23f21d0ad5ea99e33a2344cb37d5a7e4",
+      "size": 2158
     },
     {
       "id": "hard-techno-schranz-alto",
       "name": "Hard Techno Alto",
       "style": "hard-techno-schranz",
       "file": "mastering/presets/hard-techno-schranz-alto.json",
-      "sha256": "0c47734a7b92200740c26c12ec9f1e09cf5f17be18011e0a12537f32663ed05d",
-      "size": 2035
+      "sha256": "d2bee6e36d7ff9a91cb043590e434d1ae67de85c4e8908cb02e91387e6708426",
+      "size": 2184
     },
     {
       "id": "hardcore-gabber-transparente",
       "name": "Hardcore / Gabber Transparente",
       "style": "hardcore-gabber",
       "file": "mastering/presets/hardcore-gabber-transparente.json",
-      "sha256": "5e893e49774193f4a6c611edaa6a65b8cea5cc5e65b814747579256f9f88914b",
-      "size": 2030
+      "sha256": "9711bf871d9d7de3bc502f448791f16b8059db42fd4d70b4937a15dd2a7e0a6d",
+      "size": 2179
     },
     {
       "id": "hardcore-gabber-quente",
       "name": "Hardcore / Gabber Quente",
       "style": "hardcore-gabber",
       "file": "mastering/presets/hardcore-gabber-quente.json",
-      "sha256": "104f7133ae2322d8cefe9b30798cd7c6b8552c4ca513a79934657793fb8c0628",
-      "size": 2006
+      "sha256": "fc64f35f212dbca1436b643bd4cb3ae23bfffb46ec81a7d7da3b516f17a39cfb",
+      "size": 2155
     },
     {
       "id": "hardcore-gabber-alto",
       "name": "Hardcore / Gabber Alto",
       "style": "hardcore-gabber",
       "file": "mastering/presets/hardcore-gabber-alto.json",
-      "sha256": "7244c33c4b59a12f0b51a36a27eb13120338c253bc7d466fbd851e863c3cc77d",
-      "size": 2032
+      "sha256": "73406170f854ce26b5fec7f59594d867c0637ba8f8052a4c8c85c7435452fcea",
+      "size": 2181
     },
     {
       "id": "hardgroove-transparente",
       "name": "Hardgroove Transparente",
       "style": "hardgroove",
       "file": "mastering/presets/hardgroove-transparente.json",
-      "sha256": "a902163ad75dae4ef90f282cdca2c4bdc7f978527a88964b00227f342d9063e1",
-      "size": 2010
+      "sha256": "5e501960e6657665f4d64e3d733620088769c1497cfe995d11b28ce8f4763e5b",
+      "size": 2159
     },
     {
       "id": "hardgroove-quente",
       "name": "Hardgroove Quente",
       "style": "hardgroove",
       "file": "mastering/presets/hardgroove-quente.json",
-      "sha256": "3fa0590269c0cfac1844d13af3c0c41137c1d5824f7696fa33e6d18327021cdb",
-      "size": 1986
+      "sha256": "da6ff74537725ea111295146e83f48ee728048854823e1c197fb939ae40621f5",
+      "size": 2135
     },
     {
       "id": "hardgroove-alto",
       "name": "Hardgroove Alto",
       "style": "hardgroove",
       "file": "mastering/presets/hardgroove-alto.json",
-      "sha256": "55855c8e960425feb4863dec857f939b1a8316c2cd77aad7a644176f199ae19d",
-      "size": 2012
+      "sha256": "0b1d5867e619a897c2a63d3641a21dfeff4ca52b3363faed2df5a93e62b13fd8",
+      "size": 2161
     },
     {
       "id": "hardstyle-transparente",
       "name": "Hardstyle Transparente",
       "style": "hardstyle",
       "file": "mastering/presets/hardstyle-transparente.json",
-      "sha256": "f054a18fa166a417fe9a7373fe249a6555401fb61f11412c7676bb0c79d58573",
-      "size": 2010
+      "sha256": "ebb3dd648647819160f11edfaab7751a315c4c9722edcc16d8a22123da20b02a",
+      "size": 2159
     },
     {
       "id": "hardstyle-quente",
       "name": "Hardstyle Quente",
       "style": "hardstyle",
       "file": "mastering/presets/hardstyle-quente.json",
-      "sha256": "66c4897d29821565746dec5dca698c2830a7db8fd2480771ba1ef16f54b9b4c0",
-      "size": 1986
+      "sha256": "0205c2fe059c019a5d03aa728eba82f9cad8cdf80e2bd09d3f4ff9c2bb6b2dd9",
+      "size": 2135
     },
     {
       "id": "hardstyle-alto",
       "name": "Hardstyle Alto",
       "style": "hardstyle",
       "file": "mastering/presets/hardstyle-alto.json",
-      "sha256": "392a41fcb642db5d4df3355a01e82f354b7f22b0d7105d0efc427e46dedc7b48",
-      "size": 2012
+      "sha256": "3fc81178007ca914ae530e83ef03a2601d2c7687d447562311e851885c18a9f7",
+      "size": 2161
     },
     {
       "id": "idm-glitch-transparente",
       "name": "IDM / Glitch Transparente",
       "style": "idm-glitch",
       "file": "mastering/presets/idm-glitch-transparente.json",
-      "sha256": "5718ac50b6de55fa36c18f38dfa67912a9d5bc26410b5980e8d50960876b98dd",
-      "size": 2015
+      "sha256": "df1d4ef275393269115189c1617efc32850c6a7531047237b9bb376df0c5236a",
+      "size": 2163
     },
     {
       "id": "idm-glitch-quente",
       "name": "IDM / Glitch Quente",
       "style": "idm-glitch",
       "file": "mastering/presets/idm-glitch-quente.json",
-      "sha256": "ae0f19d822e83adc2f31c16acb1ace3f9467e9e0e629bc8408c3ed1e419787c2",
-      "size": 1991
+      "sha256": "215303094aa9e8b442e3a901a24a808ef32058ff266ec4989b9a36c32518e169",
+      "size": 2140
     },
     {
       "id": "idm-glitch-alto",
       "name": "IDM / Glitch Alto",
       "style": "idm-glitch",
       "file": "mastering/presets/idm-glitch-alto.json",
-      "sha256": "0ac7952054bb4a96a0e432b811454adaba1e62a483c5c5be83a5f5d44ef12a7b",
-      "size": 2015
+      "sha256": "caacb553266f2314c6ae293e6916b2c0d05b659b96bdb9037269c6147cddd54c",
+      "size": 2164
     },
     {
       "id": "industrial-transparente",
       "name": "Industrial Transparente",
       "style": "industrial",
       "file": "mastering/presets/industrial-transparente.json",
-      "sha256": "c35899346dbc8cb10a91d8fcc7284761bb6b4901524953a21ca6e55ef47b6c29",
-      "size": 2014
+      "sha256": "b053da459df936fb3db2428d83c94311178c9ca54f189cef2ae6a2f1c221c594",
+      "size": 2163
     },
     {
       "id": "industrial-quente",
       "name": "Industrial Quente",
       "style": "industrial",
       "file": "mastering/presets/industrial-quente.json",
-      "sha256": "e0f29d825e6df84ced4a186ed737b4cfe440c6a7c1e2110c83b9d47197908357",
-      "size": 1990
+      "sha256": "98e4c2b6dd211cf8cba44446c0391f24f326371a3f891f22ab444c9b063ad8cf",
+      "size": 2139
     },
     {
       "id": "industrial-alto",
       "name": "Industrial Alto",
       "style": "industrial",
       "file": "mastering/presets/industrial-alto.json",
-      "sha256": "18fffbe97209663275c7a8994b3aff8d001964bce6119650fb95c0d1ae2f362d",
-      "size": 2016
+      "sha256": "c475cda89003b5850a954bd59dffe9b8f8195f1fd7b611f8c100e56d63e496b1",
+      "size": 2165
     },
     {
       "id": "jump-up-rollers-transparente",
       "name": "Jump Up / Rollers Transparente",
       "style": "jump-up-rollers",
       "file": "mastering/presets/jump-up-rollers-transparente.json",
-      "sha256": "68c2b8f07d1a35f5bedbfd595d9e6b89a49cca068ecdfced87b2b9ac42327f80",
-      "size": 2033
+      "sha256": "ee62d41d08eac014d25080f213ebaa4de30ce4b1a02cf87c56603a7ec9bed133",
+      "size": 2181
     },
     {
       "id": "jump-up-rollers-quente",
       "name": "Jump Up / Rollers Quente",
       "style": "jump-up-rollers",
       "file": "mastering/presets/jump-up-rollers-quente.json",
-      "sha256": "abdf4535c11b53900889ade414e2572f4079881718dc318915397fbcb81f7ab5",
-      "size": 2009
+      "sha256": "d0db85d0588f9cd342ba5b38e1ebd44a64374e07a2ba9a02b17c0d656d2acdb9",
+      "size": 2157
     },
     {
       "id": "jump-up-rollers-alto",
       "name": "Jump Up / Rollers Alto",
       "style": "jump-up-rollers",
       "file": "mastering/presets/jump-up-rollers-alto.json",
-      "sha256": "6471d042f58494670e79dafdf248195a2e03740aa977089c8a3fbbed4cc832c4",
-      "size": 2035
+      "sha256": "49043050dc940fab041f8c2c1418e3f2e36b2ac729279513006b0b2ed0a3b4fa",
+      "size": 2183
     },
     {
       "id": "latin-afro-transparente",
       "name": "Latin / Afro Transparente",
       "style": "latin-afro",
       "file": "mastering/presets/latin-afro-transparente.json",
-      "sha256": "14cad3eff16a76399023dfe26462161acc69e4e3c216f9bf506c217bf61edad4",
-      "size": 2012
+      "sha256": "2b63a417ba59f7813b165d532a77c7af930b51a99bfd9dc08d30671a03237e74",
+      "size": 2162
     },
     {
       "id": "latin-afro-quente",
       "name": "Latin / Afro Quente",
       "style": "latin-afro",
       "file": "mastering/presets/latin-afro-quente.json",
-      "sha256": "5535bb60a3d1ee497166d7cf52754dacf5a70e300c77fbeeb209e781d8284618",
-      "size": 1987
+      "sha256": "3afed08af1a7d80ed217e271139f87f9cd2c9ed051acc60af1d3acb052d3ec3d",
+      "size": 2137
     },
     {
       "id": "latin-afro-alto",
       "name": "Latin / Afro Alto",
       "style": "latin-afro",
       "file": "mastering/presets/latin-afro-alto.json",
-      "sha256": "8be091d4ca77911ca0f2587e0456c88af9e4cee14caa56d0db5460e747f437d2",
-      "size": 2013
+      "sha256": "b992091247037dc8b7c0f8f6164ae26635fddf93b491a842b08897b8880a8cf9",
+      "size": 2163
     },
     {
       "id": "liquid-dnb-transparente",
       "name": "Liquid DnB Transparente",
       "style": "liquid-dnb",
       "file": "mastering/presets/liquid-dnb-transparente.json",
-      "sha256": "aaf2e78e2511dfd92471c5260c35cdcc1ddbfaaec173a5a316f0a85850546a97",
-      "size": 2014
+      "sha256": "7c15aa68678b3affaf1bdbcac5efd86850dc5fad5645107bfed70e0286199e59",
+      "size": 2162
     },
     {
       "id": "liquid-dnb-quente",
       "name": "Liquid DnB Quente",
       "style": "liquid-dnb",
       "file": "mastering/presets/liquid-dnb-quente.json",
-      "sha256": "fb30427857bf7e81c50991d689b3afd69754e592e4f9f2848cda1a92c0560eb8",
-      "size": 1989
+      "sha256": "f07d914f4d589b114df65063120a1498cc564dee7f405d451c56efc1b9277b05",
+      "size": 2137
     },
     {
       "id": "liquid-dnb-alto",
       "name": "Liquid DnB Alto",
       "style": "liquid-dnb",
       "file": "mastering/presets/liquid-dnb-alto.json",
-      "sha256": "5c60005c069748545b59871892a94c137e064a8fc0355ffc1ac1a3f13b06931a",
-      "size": 2015
+      "sha256": "2a30561571236814675b0e7ea42115f9c2004308c15e70efba3afa3b76c1b2d0",
+      "size": 2163
     },
     {
       "id": "lo-fi-transparente",
       "name": "Lo-Fi Transparente",
       "style": "lo-fi",
       "file": "mastering/presets/lo-fi-transparente.json",
-      "sha256": "33224050aa5bd2e95afc81320c3e103b27ad58fa0ccb1e562353d407b521f571",
-      "size": 2003
+      "sha256": "dbb70ce52cef2094b9d6939ec27af12841caa2af330341160036aebb6d4d69fd",
+      "size": 2151
     },
     {
       "id": "lo-fi-quente",
       "name": "Lo-Fi Quente",
       "style": "lo-fi",
       "file": "mastering/presets/lo-fi-quente.json",
-      "sha256": "1a754044b12707429799c46243d32279696e1bb2f6c49b137698b4e9aa2a74af",
-      "size": 1979
+      "sha256": "d197792d21186c4950cf7415505e86ad076791e08fd7debd6bdd69e0eaf5dfdb",
+      "size": 2128
     },
     {
       "id": "lo-fi-alto",
       "name": "Lo-Fi Alto",
       "style": "lo-fi",
       "file": "mastering/presets/lo-fi-alto.json",
-      "sha256": "042551ad4e11c7fc1845d3c7580a3bbfdec723baf657b189a94ab46def7ec071",
-      "size": 2004
+      "sha256": "923a379e0d7282c06015c81c0a9a9a93c1b54e58086cb62459d9af91da68710a",
+      "size": 2153
     },
     {
       "id": "melodic-techno-prog-house-transparente",
       "name": "Melodic Techno Transparente",
       "style": "melodic-techno-prog-house",
       "file": "mastering/presets/melodic-techno-prog-house-transparente.json",
-      "sha256": "174d027dd608847825b81faeffc06867e50541b2bcbda7795d7202a1a89399ec",
-      "size": 2053
+      "sha256": "2764e5593cf991660041c212f3fe0f9e21228b59bf2b5501dda192b86bd4e5a4",
+      "size": 2201
     },
     {
       "id": "melodic-techno-prog-house-quente",
       "name": "Melodic Techno Quente",
       "style": "melodic-techno-prog-house",
       "file": "mastering/presets/melodic-techno-prog-house-quente.json",
-      "sha256": "8f8ec065544dae3498db7021bd1112aa6db14201b931f995e8e0748d14d6ec0e",
-      "size": 2029
+      "sha256": "a60ff2bcbb1c2c3ba5fdf78653058daa4182324e84e8a2df87415e96729cc768",
+      "size": 2178
     },
     {
       "id": "melodic-techno-prog-house-alto",
       "name": "Melodic Techno Alto",
       "style": "melodic-techno-prog-house",
       "file": "mastering/presets/melodic-techno-prog-house-alto.json",
-      "sha256": "d7a57a4d1917880efd38ab8aa68b7aa99d292b2b51789e9c676579839c665247",
-      "size": 2053
+      "sha256": "410213d4d4b0e0c75a84807dac0dcc21915da39c3889972423bcb66062899b8a",
+      "size": 2202
     },
     {
       "id": "minimal-deep-transparente",
       "name": "Minimal Deep Transparente",
       "style": "minimal-deep",
       "file": "mastering/presets/minimal-deep-transparente.json",
-      "sha256": "9f29a80f804aa688c5e68804dba7a5af49068c66d1b9eea3e1e1412f5e518617",
-      "size": 2023
+      "sha256": "9d2bdb7631252bb498ee789eeef19810d1a33b99a91fd75562b2f3c6e539ab64",
+      "size": 2171
     },
     {
       "id": "minimal-deep-quente",
       "name": "Minimal Deep Quente",
       "style": "minimal-deep",
       "file": "mastering/presets/minimal-deep-quente.json",
-      "sha256": "7a56602139fcbd0c4bb5ad3d61b4b022e74c29ecca208790bfef153cab503a55",
-      "size": 1999
+      "sha256": "bcfacb41e3299dda99f3688172023eca0fb641271fec37f683ae63b8386b43a5",
+      "size": 2148
     },
     {
       "id": "minimal-deep-alto",
       "name": "Minimal Deep Alto",
       "style": "minimal-deep",
       "file": "mastering/presets/minimal-deep-alto.json",
-      "sha256": "65a85e5fadcc4a0748e5c9b19d96af0a76d4ed1e8fc74dae68c91d03c181dd61",
-      "size": 2023
+      "sha256": "7565f75de5673d26d19834eba8bb7598ba821a617dffc4c8eebaa1f9fcce0386",
+      "size": 2172
     },
     {
       "id": "neurofunk-transparente",
       "name": "Neurofunk Transparente",
       "style": "neurofunk",
       "file": "mastering/presets/neurofunk-transparente.json",
-      "sha256": "e6336f15ea0238189fd43661083a181a7a6d7201ea703ccd788623a539b16abc",
-      "size": 2010
+      "sha256": "3d35d9cdcc671bbd052f943f33dd67e3c53ece312bebce807f90299e00bfa72a",
+      "size": 2158
     },
     {
       "id": "neurofunk-quente",
       "name": "Neurofunk Quente",
       "style": "neurofunk",
       "file": "mastering/presets/neurofunk-quente.json",
-      "sha256": "ffa17ead193ee2abc699dfd44ef5f5d4c35d074a0fb5df0f63ddf85e352409db",
-      "size": 1986
+      "sha256": "dce399337da358af0a3a199e568a0b5046d8877645fe15fe06d6bfc877f8241c",
+      "size": 2134
     },
     {
       "id": "neurofunk-alto",
       "name": "Neurofunk Alto",
       "style": "neurofunk",
       "file": "mastering/presets/neurofunk-alto.json",
-      "sha256": "122877c3ba7eebc5ede562e35e2a565c63406ccc96900133a4443d8e99e55987",
-      "size": 2012
+      "sha256": "2d7bff5e4bc05b1fe1dc038190aee9a336676e42372bd7a645a7698bee682a07",
+      "size": 2160
     },
     {
       "id": "prog-psy-transparente",
       "name": "Prog Psy Transparente",
       "style": "prog-psy",
       "file": "mastering/presets/prog-psy-transparente.json",
-      "sha256": "0ce5a7bc37340109284a1f2414917e83813dcb17a750d4e6b905518dea82c92f",
-      "size": 2008
+      "sha256": "ceebf577c358da27949e47465d165e3378d87f5a136912ce35107866f412e49b",
+      "size": 2158
     },
     {
       "id": "prog-psy-quente",
       "name": "Prog Psy Quente",
       "style": "prog-psy",
       "file": "mastering/presets/prog-psy-quente.json",
-      "sha256": "1a246dae46ff7fb37107209626077a7cb67a62b62b6316bce12917074a11735f",
-      "size": 1983
+      "sha256": "b33eaf150d67796ef00b93bf4d1595f541165108f9669331ea8113b55a4800e9",
+      "size": 2133
     },
     {
       "id": "prog-psy-alto",
       "name": "Prog Psy Alto",
       "style": "prog-psy",
       "file": "mastering/presets/prog-psy-alto.json",
-      "sha256": "785da8f2dc56985c2f3a6400eb0260c515513db5a271d6176edb8f92c83c5289",
-      "size": 2009
+      "sha256": "99b93fb77e53960400c314e8409501853582a3cb8589917fa27347856b597070",
+      "size": 2159
     },
     {
       "id": "psytrance-transparente",
       "name": "Psytrance Transparente",
       "style": "psytrance",
       "file": "mastering/presets/psytrance-transparente.json",
-      "sha256": "7b37ba477bfc832813b9cd9c710985c885bb54f47b3359245e4217f0e7be0836",
-      "size": 2010
+      "sha256": "029953dbc8a7de0a8888b24bd484a0dfa42866710b8dcd7de711ea8addca01df",
+      "size": 2160
     },
     {
       "id": "psytrance-quente",
       "name": "Psytrance Quente",
       "style": "psytrance",
       "file": "mastering/presets/psytrance-quente.json",
-      "sha256": "f4001c9110d606761488de5626252f4f3a4f852f6e582f3d5bff6214e01d83ff",
-      "size": 1986
+      "sha256": "cc266c11107b43977788938a4a4dee11f193286b89bb23539fe39be5a9ff17fa",
+      "size": 2136
     },
     {
       "id": "psytrance-alto",
       "name": "Psytrance Alto",
       "style": "psytrance",
       "file": "mastering/presets/psytrance-alto.json",
-      "sha256": "7c271d9de5c5bd9be73f12558110cc12dd1322b38a26dc4400e06eeb688d9292",
-      "size": 2012
+      "sha256": "261a6c81dcfa2dc667e11bc1e602219abfeaed7a7caf7cc3f4c6de610a47351b",
+      "size": 2162
     },
     {
       "id": "synthwave-transparente",
       "name": "Synthwave Transparente",
       "style": "synthwave",
       "file": "mastering/presets/synthwave-transparente.json",
-      "sha256": "b6d17608c14bd693446e0f3189fb11015b390a54830124a9c4856a4c647d971b",
-      "size": 2010
+      "sha256": "2df3f6e5a92d98be789d82e853754ba41ae64dd61e4c7d0b78752afbc887120d",
+      "size": 2160
     },
     {
       "id": "synthwave-quente",
       "name": "Synthwave Quente",
       "style": "synthwave",
       "file": "mastering/presets/synthwave-quente.json",
-      "sha256": "481761b7cb0d6e54c160f2278ad52eb3556aef154b9f25df6076efd813f212ab",
-      "size": 1984
+      "sha256": "9372d66cc95d28aefa78a76d3f05862773f19f1800d15671b0c1c37b233ba36f",
+      "size": 2134
     },
     {
       "id": "synthwave-alto",
       "name": "Synthwave Alto",
       "style": "synthwave",
       "file": "mastering/presets/synthwave-alto.json",
-      "sha256": "14a2024aba825fa6cd6603dc01183f7df6b291d720d25528880c8e423a9b0310",
-      "size": 2010
+      "sha256": "6173efc52e0f9babef6afb6c4e373fd85f923473d747a2b0a1c56c142e819652",
+      "size": 2160
     },
     {
       "id": "tech-house-transparente",
       "name": "Tech House Transparente",
       "style": "tech-house",
       "file": "mastering/presets/tech-house-transparente.json",
-      "sha256": "543832923765fa48f495ba706087a652aee45b7f66420e0ec380983c13e3928f",
-      "size": 2009
+      "sha256": "009be5c9dbdb0a3dddfbd7bf2a3f121c1e9b0d5ee7e73b70215ebcb349cd7dc0",
+      "size": 2159
     },
     {
       "id": "tech-house-quente",
       "name": "Tech House Quente",
       "style": "tech-house",
       "file": "mastering/presets/tech-house-quente.json",
-      "sha256": "54b538b4a9a339e37444086335946e9e47d40c432fb6cf517b8e8ecd6a201a54",
-      "size": 1985
+      "sha256": "6965956133bc168984fe5b2ec4545c4bf4c30827e506aade3e7817e94fef0fba",
+      "size": 2135
     },
     {
       "id": "tech-house-alto",
       "name": "Tech House Alto",
       "style": "tech-house",
       "file": "mastering/presets/tech-house-alto.json",
-      "sha256": "49b35c118e417d3a454a70da52c53d5ddc73d4c81942a8d98ac85e2d092db5f7",
-      "size": 2011
+      "sha256": "6c34c6cedc7b5d36dc113b3c9881c7d844b5006dc578000ad8a37850db917830",
+      "size": 2161
     },
     {
       "id": "techstep-transparente",
       "name": "Techstep / Darkstep Transparente",
       "style": "techstep",
       "file": "mastering/presets/techstep-transparente.json",
-      "sha256": "9508ea42347451cd954344818e06c1b7eca617afe10520678dfd5db91223ef37",
-      "size": 2018
+      "sha256": "dd2325a196a33bf1ca3a8f02a8dedc237e8a4695bd0c0e3b53f967d8fae70aca",
+      "size": 2166
     },
     {
       "id": "techstep-quente",
       "name": "Techstep / Darkstep Quente",
       "style": "techstep",
       "file": "mastering/presets/techstep-quente.json",
-      "sha256": "bbe27c8cf46bcde05d974aa9eb3e26361bf9594b52b0af1a95b39c34732155be",
-      "size": 1994
+      "sha256": "84ffe67c76e3427ff38c814a63f54a49cee5b1e8844834c7c38ba30c2d2bfb2b",
+      "size": 2142
     },
     {
       "id": "techstep-alto",
       "name": "Techstep / Darkstep Alto",
       "style": "techstep",
       "file": "mastering/presets/techstep-alto.json",
-      "sha256": "2363968dd5f361a1d83028589c8bae2ec2249ba7f50df37d34ef09f09085438d",
-      "size": 2020
+      "sha256": "9a2ef4b53a3c54705ea4ada80c609ee700c07b5d1b5b390104b4fa9c2ca40b7b",
+      "size": 2168
     },
     {
       "id": "trap-transparente",
       "name": "Trap Transparente",
       "style": "trap",
       "file": "mastering/presets/trap-transparente.json",
-      "sha256": "8e893fc1a07060f72fc080d1e7a3cc35ed109c485354a9bd90ad04638dde152b",
-      "size": 1993
+      "sha256": "7fb5a00983cf49c4f82f12dcaaaff6e063909eba2a30c1c699425d67b7843252",
+      "size": 2143
     },
     {
       "id": "trap-quente",
       "name": "Trap Quente",
       "style": "trap",
       "file": "mastering/presets/trap-quente.json",
-      "sha256": "34f8882f1f6b8a9b4869f069285b2efbdaf69e00761a4faf3c7d7e8bf8c2c2cd",
-      "size": 1969
+      "sha256": "e75e5935f53db265409f098cd20bd5c4c304405b5b0b0a25c8677bf4b0d40e0a",
+      "size": 2119
     },
     {
       "id": "trap-alto",
       "name": "Trap Alto",
       "style": "trap",
       "file": "mastering/presets/trap-alto.json",
-      "sha256": "549ebabe97acc4ae2b9a314cf0b43fe09d2fc44d895aa0201ca2745813cd68ad",
-      "size": 1995
+      "sha256": "32582426e97a480eec544940eac7c99c9197ca65c4731aa8831e51fff28946f8",
+      "size": 2145
     },
     {
       "id": "uk-garage-transparente",
       "name": "UK Garage Transparente",
       "style": "uk-garage",
       "file": "mastering/presets/uk-garage-transparente.json",
-      "sha256": "9e27fed1e48c1727dd16d08238e79c38dca638b6f8c8fd4cd37fd4cfd2d4d55a",
-      "size": 2008
+      "sha256": "e7a1adb1b80b19af866fa1ef0e59d7222c5cf1911a38d61a4fd1e2eaf1f0684c",
+      "size": 2158
     },
     {
       "id": "uk-garage-quente",
       "name": "UK Garage Quente",
       "style": "uk-garage",
       "file": "mastering/presets/uk-garage-quente.json",
-      "sha256": "aae7a2c9efe92858f6e26c2e1e02dc24c678deeca6bb369a08fd54437876a969",
-      "size": 1982
+      "sha256": "b7e78ef541b0dec7ad678d20a6883e822fdda9859d69e2a532998074d7e90121",
+      "size": 2132
     },
     {
       "id": "uk-garage-alto",
       "name": "UK Garage Alto",
       "style": "uk-garage",
       "file": "mastering/presets/uk-garage-alto.json",
-      "sha256": "4b2b316fef247fea1155aadfd52305a78dff1850eaf8e040433903b51747b195",
-      "size": 2008
+      "sha256": "c56c205f173888efb5b4735ca08ab58c9a80ff3639112a4f4d09df2422e52beb",
+      "size": 2158
     }
   ]
 }
