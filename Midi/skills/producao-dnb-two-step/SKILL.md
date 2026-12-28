@@ -203,10 +203,10 @@ compassos ≈7:00, kit Especial Eb@ss Circuito 808/909):**
 - 707 só se couber no chassis; no modelo não entrou (chassis JSON/orb
   sem 707) — declarado, não forçado.
 
-### Reel 3 — tabela de mix / gain staging (@freakaholics, 23/12/2026)
+### Reel 3 — tabela de mix / gain staging (23/12/2026; transversal em `producao-tecnicas` §8b)
 
-Não é pattern, é hierarquia de níveis ("Tabela de Mix Fácil"; funil
-"comenta TABELA" descartado — CTA proibido): **kick −10, baixo −12,
+Não é pattern, é hierarquia de níveis (funil da tabela grátis
+descartado): **kick −10, baixo −12,
 snare/lead/vocal −14, hi-hat −18, pad −20, FX −22, master −6 a −3**
 (dB relativos). Tradução para o rack Reborn 338, nesta ordem de
 prioridade audível:

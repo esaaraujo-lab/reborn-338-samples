@@ -188,6 +188,58 @@ substituída pela equivalente possível, dita como equivalente.
 - **Link**: stems `drums-*`/`bass-produtor` por seção; kits
   Especiais por ramo para a camada do clímax.
 
+## 8b. Pré-mix referenciada no kick (gain staging, 28/12/2026)
+
+- **Quando**: antes de qualquer masterização, para a faixa nascer
+  com hierarquia e folga — master sem ar (tudo no topo, clipando)
+  não se conserta no limiter, se conserta aqui. Ponto de partida
+  medido, não receita: ouvido e estilo mandam no ajuste final.
+- **Referência**: o kick dono do grave (lane 909 ou 808, §2) é o
+  zero relativo. Com ele em **−10 dBFS de pico**, os demais nascem
+  abaixo, em dB relativos ao kick:
+  | Elemento no Reborn | Pico alvo | Relativo |
+  |---|---|---|
+  | Kick (909/808 dona do grave) | −10 dBFS | 0 |
+  | Baixo/pedal (303-2, sub da outra bateria) | −12 | −2 |
+  | Snare/clap (909/808) | −14 | −4 |
+  | Lead/acid (303-1) | −14 | −4 |
+  | Hi-hat, percussão, ride (808/909/707) | −16 a −18 | −6 a −8 |
+  | Pad/textura (sampler/707, FX longo) | −20 | −10 |
+  | Retornos de FX (delay/reverb dedicados) | −22 | −12 |
+- **Master da pré-mix**: com tudo tocando no clímax, pico entre
+  **−6 e −3 dBFS**. Essa folga é o espaço que a masterização por
+  voz/bus/Master (§9) usa; pré-mix batendo 0 não tem o que
+  masterizar, só o que achatar.
+- **Mudou o kick, muda tudo junto**: kick em −8 em vez de −10
+  sobe a tabela inteira +2 (baixo −10, snare/lead −12, hats −14
+  a −16, pad −18, FX −20) e o master da pré-mix sobe junto —
+  conferir se ainda sobra folga. Nunca subir um elemento isolado
+  para "aparecer": lead sumido se resolve tirando médio do resto
+  (§4, corte antes de boost), não empurrando o lead para cima do
+  snare.
+- **Baixo colado no kick**: em four-on-floor/psy o baixo mora no
+  contratempo e anda colado no kick — os −2 dB relativos só
+  funcionam porque os dois não batem juntos (§2, um dono do
+  grave; §3, ducking por pattern). Baixo sobreposto ao kick no
+  mesmo step pede mais distância ou ducking, não a tabela cega.
+- **Como medir no Reborn**: render/mute por máquina e por lane
+  (solo do kick, depois cada elemento), pico em dBFS por elemento
+  no clímax; ajustar nível de voz/mixer da máquina, nunca o
+  volume master para compensar. Registrar antes/depois junto do
+  LUFS/TP final (§9). Pico ≠ loudness: sample com crest alto
+  (snare estalado) pode bater −14 e soar menor que hat sustentado
+  em −18 — conferir de ouvido e no espectro, tabela é largada.
+- **Por ramo**: hard/schranz aceita kick mais dominante (baixo
+  −3/−4 relativos, parede de hats mais baixa); DnB two-step pede
+  snare mais perto do kick (−2/−3, snare é metade do groove);
+  minimal/hipnótico vive de hats/percussão — subir −6 relativos
+  no máximo, sem passar do lead. Desvio consciente se declara no
+  QC da faixa; desvio por descuido é defeito.
+- **Link**: §2 (dono do grave), §3 (ducking), §4 (médio do
+  resto), §9 (masterização usa a folga); kits `listed:true` já
+  masterizados por voz partem desta hierarquia — kit novo se
+  confere contra ela antes de publicar.
+
 ## 9. Masterização por voz e por bus
 
 - **Quando**: faixa pronta que não traduz fora do rack, kit
@@ -234,6 +286,8 @@ substituída pela equivalente possível, dita como equivalente.
 - [ ] Delay sincronizado, sem embolar slide nem brigar com sub?
 - [ ] Automação assimétrica 1–3 compassos, dessincronizada (§7)?
 - [ ] Mapa de arranjo com clímax único escalonado (§8)?
+- [ ] Pré-mix referenciada no kick: hierarquia −2/−4/−8/−10/−12
+      relativos e master −6 a −3 dBFS antes de masterizar (§8b)?
 - [ ] Master por voz→bus→Master, kit intencional preservado,
       export = reprodução (§9)?
 - [ ] Efeito de pista nomeável para cada técnica usada (§10)?

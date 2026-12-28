@@ -456,7 +456,7 @@ de produção e fusão em `producao-dnb-two-step` §7, modelo "Club Loop
   no 909 + assinatura club 6/9/15 como ghost/camada no 808 e seção
   club dedicada + hats offbeat constantes 175 + ghost/ride/velocity
   do two-step. Clímax junta os dois snares (4/6/9/12/15).
-- **Tabela de mix / gain staging** (@freakaholics): não é estilo de
+- **Tabela de mix / gain staging**: não é estilo de
   pattern, é hierarquia de mix que atravessa estilos — kick −10 >
   baixo −12 > snare/lead −14 > hats −18 > pad −20 > FX −22, master
   −6/−3. No rack: 909 topo, 303-2 baixo um plano abaixo, 303-1 lead
@@ -708,3 +708,15 @@ Mindscape, Dose). Banco Midi: 1666 .mid, stems-midi 1448,
 314 produtores. Detalhe/receitas: `ia-hard-techno-produtores`,
 `producao-hard-150-158`, `producao-four-floor-melodico`,
 `ia-dnb-artistas-djs`, `producao-dnb-pesado`.
+
+## Transversal 28/12/2026 — pré-mix referenciada no kick
+
+Gain staging de largada para todos os ramos (detalhe e tabela em
+`producao-tecnicas` §8b): kick dono do grave em −10 dBFS de pico é
+a referência; baixo/pedal −2 relativos, snare/clap e lead/acid −4,
+hats/percussão/ride −6 a −8, pad/textura −10, retornos de FX −12;
+master da pré-mix entre −6 e −3 dBFS no clímax, folga para a
+masterização. Mudou o kick, a tabela inteira muda junto; lead
+sumido se resolve tirando médio do resto, não subindo o lead.
+Desvios por ramo (hard kick mais dominante, DnB snare mais perto,
+minimal hats mais altos) declarados no QC da faixa.
