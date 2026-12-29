@@ -148,3 +148,18 @@ os medidos; não extrapolar para fora dessa faixa sem medir de novo.
   rolling nunca para, gancho entra por cima.
 - 40 stems novos (8 compassos, parse validado), vertente peak-time em
   `Midi/stems-midi.json`.
+
+## Autoalimentação — madrugada 29/12/2026
+- **Peak-time driving (Enrico Sangiuliano, Reinier Zonneveld,
+  Joyhauser, T78, ANNA, Umek, Wehbba, Victor Ruiz; 132–150):**
+  303-2 rolling offbeat 2/6/10/14 (cutoff 52/reso 70), 303-1 stab
+  resposta oitava acima, 909 four-floor + open hat offbeat, 808 camada
+  esparsa, 707 offbeat. Variações: acid travado no kick (Reinier
+  Zonneveld, 135–138, kick 60–80 Hz, monosynth em interlock, open hat
+  8avos com velocity variada); rumbling cinematico (Enrico
+  Sangiuliano); breakdown grande + bassline gorda offbeat, borda hard/
+  hard-trance a ~150 (T78); driving funcional brasileiro/europeu
+  (ANNA, Umek, Wehbba, Victor Ruiz, Joyhauser) = groove antes da
+  melodia. Assinatura: rolling nunca para, gancho entra por cima.
+- 40 stems novos (8 compassos, parse validado), vertente peak-time em
+  `Midi/stems-midi.json`.

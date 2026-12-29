@@ -228,3 +228,18 @@ stems e cataloga aqui e em `ia-dnb-artistas-djs`.
   volume. Nunca dobrar o baixo com a 303-1.
 - 40 stems novos (8 compassos, parse validado); banco em
   `Midi/stems-midi.json`, vertente dnb.
+
+## Rodada madrugada 29/12/2026 — neuro pesado × roller técnico
+- **Neuro/roller (Burr Oak, Icicle, Rockwell, Halogenix, SpectraSoul,
+  Break, Levela, Koven; 174):** 303-2 pedal/reese grave casando
+  kick/snare (steps 1/7/11), notas longas, 303-1 blip/stab em resposta;
+  drums two-step 909 kick 1/11 + snare 5/13 + hats 16avos, 808 ghost
+  sem bd, 707 hats ímpares. Variações: neuro cinematico brutal (Burr
+  Oak = design ruthless + energia rock, narrativa de álbum); técnico/
+  experimental (Icicle, Rockwell, Break = espaço techno, design
+  quebrado, drums de engenharia); roller musical (Halogenix,
+  SpectraSoul, Koven = bass cantante, groove soulful sem perder peso);
+  jump-up frontal (Levela = foghorn, impacto cedo). Nunca dobrar o
+  baixo com a 303-1.
+- 40 stems novos (8 compassos, parse validado); banco em
+  `Midi/stems-midi.json`, vertente dnb.

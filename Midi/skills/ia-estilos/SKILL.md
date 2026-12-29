@@ -720,3 +720,15 @@ masterização. Mudou o kick, a tabela inteira muda junto; lead
 sumido se resolve tirando médio do resto, não subindo o lead.
 Desvios por ramo (hard kick mais dominante, DnB snare mais perto,
 minimal hats mais altos) declarados no QC da faixa.
+
+## Rodada madrugada 29/12/2026 — autoalimentação
+24 atos novos catalogados com stems por máquina (120 arquivos):
+hard-atual industrial/rave 150–160 (6EJOU, Onlynumbers, Lee Ann
+Roberts, JAZZY, SLVL, USH, Nikolina, RHYME), peak-time driving
+132–150 (Enrico Sangiuliano, Reinier Zonneveld, Joyhauser, T78,
+ANNA, Umek, Wehbba, Victor Ruiz) e DnB neuro/roller 174 (Burr Oak,
+Icicle, Rockwell, Halogenix, SpectraSoul, Break, Levela, Koven).
+Banco Midi: 1786 .mid, stems-midi 1568, 338 produtores.
+Detalhe/receitas: `ia-hard-techno-produtores`,
+`producao-hard-150-158`, `producao-four-floor-melodico`,
+`ia-dnb-artistas-djs`, `producao-dnb-pesado`.

@@ -203,3 +203,17 @@ Servant, Tommy Four Seven, Shifted (132–150, kick quebrado, metal
   bounce duro com stab de rave. Euforia nunca troca o dono do bumbo.
 - 40 stems novos (8 compassos, parse validado), vertente hard-atual em
   `Midi/stems-midi.json`.
+
+## Autoalimentação — madrugada 29/12/2026
+- **Hard-atual industrial/rave (6EJOU, Onlynumbers, Lee Ann Roberts,
+  JAZZY, SLVL, USH, Nikolina, RHYME; 150–160):** kick saturado dono,
+  303-2 rolling offbeat 2/6/10/14 (cutoff 48/reso 72), 303-1 stab/blip
+  eufórico em resposta, 909 hats 16avos parede, 808 ghost/tom, 707 open
+  hat offbeat. Variações: industrial live/hardware (6EJOU, 160) = loop
+  hipnótico old-school, kick físico, percussão mid-heavy; cinematico/
+  euforico (Onlynumbers, Nikolina, Lee Ann Roberts) = gancho luminoso
+  sobre percussão industrial pesada; parede crua (JAZZY, SLVL, USH,
+  RHYME) = loop metálico, pressão contínua, melodia mínima. Euforia
+  nunca troca o dono do bumbo.
+- 40 stems novos (8 compassos, parse validado), vertente hard-atual em
+  `Midi/stems-midi.json`.
