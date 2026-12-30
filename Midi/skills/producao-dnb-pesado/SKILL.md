@@ -243,3 +243,18 @@ stems e cataloga aqui e em `ia-dnb-artistas-djs`.
   baixo com a 303-1.
 - 40 stems novos (8 compassos, parse validado); banco em
   `Midi/stems-midi.json`, vertente dnb.
+
+## Autoalimentação — madrugada 30/12/2026
+- **Techstep/neuro fundacional + dancefloor pesado (Ed Rush,
+  Optical, Matrix, Futurebound, DC Breaks, Tantrum Desire,
+  Loadstar, Source Direct; 172–174):** 909 kick dono + snare
+  5/13, 808 ghost sem bd, 707 hats 16avos; 303-2 pedal/reese
+  grave com notas longas (cutoff 42/reso 78), 303-1 blip/stab
+  em resposta. Variações: fundacional frio (Ed Rush, Optical,
+  Matrix, Source Direct) = rigidez mecânica, reese desafinado,
+  atmosfera sci-fi, espaço entre hits; dancefloor pesado
+  (Futurebound, DC Breaks, Tantrum Desire, Loadstar) = foghorn/
+  bass cantante, impacto frontal, drop grande sem perder o
+  chassi two-step. Nunca dobrar o baixo com a 303-1.
+- 40 stems novos (8 compassos, parse validado); banco em
+  `Midi/stems-midi.json`, vertente dnb.

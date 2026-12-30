@@ -290,3 +290,23 @@ fricção, pedal antecipado 3/7/11/15, melodia mínima). Receitas em
   nunca troca o dono do bumbo.
 - 40 stems novos (8 compassos, parse validado), vertente hard-atual em
   `Midi/stems-midi.json`.
+
+## Autoalimentação — madrugada 30/12/2026
+- **Schranz atual/clássico (O.B.I., Matt M. Maddox, Pappenheimer,
+  Buchecha, Teknovore, Sebastian Groth, Cancel, Ornella;
+  150–158):** loop comprimido/metálico como bloco de fricção,
+  kick parede dono, 303-2 pedal denso com antecipação 3/7/11/15
+  (cutoff 50/reso 70), 303-1 só stab/blip curto, hats 16avos 909
+  sem respiro, 808 ghost/tom, 707 open hat offbeat. Variações:
+  veterano sem concessão (O.B.I., Teknovore) = melodia mínima;
+  atual com brilho (Buchecha, Cancel, Ornella) = gancho curto
+  sobre a mesma parede; túnel/festival (Sebastian Groth,
+  Pappenheimer) = tensão longa, stab seco.
+- **Industrial/Berlim hipnótico (Truncate, Marcel Dettmann,
+  Rødhåd, Matrixxman, Headless Horseman, VSK, Len Faki, Luke
+  Slater; 130–138):** kick dono seco, 303-2 pedal esparso
+  (cutoff 46/reso 66), 303-1 blip metálico raro, 909 hats pares
+  baixos, 808 cowbell/rim como metal, 707 hats ímpares vivos.
+  Evolução por filtro/textura em frases longas, nunca por drop.
+- 80 stems novos (8 compassos, parse validado), vertentes
+  schranz/industrial em `Midi/stems-midi.json`.

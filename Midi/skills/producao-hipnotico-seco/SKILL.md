@@ -151,3 +151,17 @@ O defeito do modelo é o estático total: 9/9 eventos de knob e pattern
 2. MIDI stems por máquina: reborn-338-samples `Midi/midi/` (bass/blip/drums + bass-produtor/blip-produtor/drums-808/909/707), índices `Midi/index.json`, `Midi/produtores-midi.json`, `Midi/stems-midi.json`.
 3. Patterns: `ia-patterns` + receitas `producao-*` do corpus medido. Árvore: `producao-techno-arvore` (A hard `ia-hard-techno`, B `producao-techno-vertentes`, C `ia-drum-and-bass`).
 
+## Autoalimentação — madrugada 30/12/2026
+- **Industrial/Berlim hipnótico (Truncate, Marcel Dettmann,
+  Rødhåd, Matrixxman, Headless Horseman, VSK, Len Faki, Luke
+  Slater; 130–138):** kick dono seco e frontal, 303-2 pedal
+  esparso com antecipação 3/7/11/15 (cutoff 46/reso 66), 303-1
+  blip metálico raro em resposta, 909 hats pares baixos, 808
+  cowbell/rim como camada de metal, 707 hats ímpares vivos.
+  Variações: Berlim esquelético/hipnótico (Dettmann, Rødhåd,
+  Len Faki) = rumble controlado, evolução longa por filtro;
+  industrial de armazém (Headless Horseman, VSK, Matrixxman,
+  Luke Slater) = textura distorcida e sequência fria; cru
+  (Truncate) = groove por acento/ghost, pouca reverb.
+- 40 stems novos (8 compassos, parse validado), vertente
+  industrial em `Midi/stems-midi.json`.

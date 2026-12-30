@@ -732,3 +732,17 @@ Banco Midi: 1786 .mid, stems-midi 1568, 338 produtores.
 Detalhe/receitas: `ia-hard-techno-produtores`,
 `producao-hard-150-158`, `producao-four-floor-melodico`,
 `ia-dnb-artistas-djs`, `producao-dnb-pesado`.
+
+## Rodada madrugada 30/12/2026 — autoalimentação
+24 atos catalogados com stems por máquina (120 arquivos):
+schranz atual/clássico 150–158 (O.B.I., Matt M. Maddox,
+Pappenheimer, Buchecha, Teknovore, Sebastian Groth, Cancel,
+Ornella), techno industrial/Berlim hipnótico 130–138 (Truncate,
+Marcel Dettmann, Rødhåd, Matrixxman, Headless Horseman, VSK,
+Len Faki, Luke Slater) e DnB techstep/neuro fundacional +
+dancefloor pesado 172–174 (Ed Rush, Optical, Matrix,
+Futurebound, DC Breaks, Tantrum Desire, Loadstar, Source
+Direct). Banco Midi: 1906 .mid, stems-midi 1688, 362 produtores.
+Detalhe/receitas: `ia-hard-techno-produtores`, `producao-schranz`,
+`producao-hipnotico-seco`, `ia-dnb-artistas-djs`,
+`producao-dnb-pesado`.

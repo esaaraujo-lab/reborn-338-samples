@@ -173,3 +173,16 @@ pedal 303-2 denso com antecipação 3/7/11/15 (cutoff 50/reso 70), 303-1
 só stab/blip curto, hats 16avos 909 sem respiro, 808 ghost/tom, 707
 open hat offbeat; melodia mínima — a parede é o tema. É a raiz que o
 hard atual de festival herdou sem citar.
+
+## Autoalimentação — madrugada 30/12/2026
+Novos atos schranz catalogados (stems por máquina no banco):
+O.B.I., Matt M. Maddox, Pappenheimer, Buchecha, Teknovore,
+Sebastian Groth, Cancel, Ornella (150–158). Assinatura
+confirmada: loop comprimido/metálico como bloco de fricção —
+sem baixo separado clássico, o grupo do kick ocupa o grave e
+os loops distorcidos vivem nos médios-graves (100–300 Hz)
+cortados para não brigar com o bumbo; pedal 303-2 denso com
+antecipação 3/7/11/15 (cutoff 50/reso 70), 303-1 só stab/blip
+curto, hats 16avos 909 sem respiro, 808 ghost/tom, 707 open
+hat offbeat. Revival atual (Buchecha, Cancel, Ornella) mantém
+a parede e só adiciona brilho/gancho curto por cima.
