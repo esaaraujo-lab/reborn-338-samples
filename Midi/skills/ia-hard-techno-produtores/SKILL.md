@@ -310,3 +310,19 @@ fricção, pedal antecipado 3/7/11/15, melodia mínima). Receitas em
   Evolução por filtro/textura em frases longas, nunca por drop.
 - 80 stems novos (8 compassos, parse validado), vertentes
   schranz/industrial em `Midi/stems-midi.json`.
+
+## Autoalimentação 31/12/2026 — hard atual + industrial/EBM
+- **Hard atual/rave pesado (Schrotthagen, Charlie Sparks, Maddix,
+  SPFDJ, VTSS, Stan Christ, Carv, Oguz; 150–155):** kick saturado
+  dono, 303-2 rolling offbeat 2/6/10/14 (cutoff 48/reso 72),
+  303-1 stab/blip eufórico (cutoff 88/reso 94), 909 hats 16avos
+  parede + clap 5/13, 808 ghost/tom, 707 open hat offbeat.
+  Gancho rave grande nunca troca o dono do bumbo.
+- **Industrial/EBM analógico (Helena Hauff, Blush Response, Sarin,
+  Gesaffelstein, Peder Mannerfelt, The Hacker, Kris Baha, Marco
+  Shuttle; 130–140):** kick dono seco, 303-2 pedal esparso
+  (cutoff 46/reso 66), 303-1 blip metálico raro, 909 hats pares
+  baixos, 808 cowbell/rim como metal, 707 hats ímpares vivos.
+  Sequência EBM fria e evolução por textura, nunca por drop.
+- 80 stems novos (8 compassos, parse validado), vertentes
+  hard-atual/industrial em `Midi/stems-midi.json`.

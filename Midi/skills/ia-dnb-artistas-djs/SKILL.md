@@ -190,3 +190,16 @@ dancefloor técnico de Newcastle (skantia). Receita e gates em
   chassi two-step. Nunca dobrar o baixo com a 303-1.
 - 40 stems novos (8 compassos, parse validado); banco em
   `Midi/stems-midi.json`, vertente dnb.
+
+## Autoalimentação 31/12/2026
+DnB dancefloor/jungle/neuro pesado (Basstripper, Crossy,
+Unglued, Donny, Cooh, Workforce, Ekko & Sidetrack, Andromedik):
+dancefloor/festival (Basstripper, Ekko & Sidetrack, Andromedik)
+= foghorn/bass cantante, drop grande, chassi two-step intacto;
+jungle rolando (Crossy, Unglued) = break tumbling, baixo pesado
+de festa, drums com swing; neuro/hardcore sombrio (Donny, Cooh)
+= reese brutal, groove mecânico; precisão britânica (Workforce)
+= sub limpo e break cirúrgico. 303-2 pedal/foghorn grave,
+303-1 resposta uma oitava acima, nunca dobrar o baixo.
+- 40 stems novos (8 compassos, parse validado); banco em
+  `Midi/stems-midi.json`, vertente dnb.

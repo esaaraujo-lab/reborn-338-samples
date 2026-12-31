@@ -746,3 +746,16 @@ Direct). Banco Midi: 1906 .mid, stems-midi 1688, 362 produtores.
 Detalhe/receitas: `ia-hard-techno-produtores`, `producao-schranz`,
 `producao-hipnotico-seco`, `ia-dnb-artistas-djs`,
 `producao-dnb-pesado`.
+
+## Autoalimentação 31/12/2026
+24 atos novos: hard atual/rave pesado 150–155 (Schrotthagen,
+Charlie Sparks, Maddix, SPFDJ, VTSS, Stan Christ, Carv, Oguz);
+industrial/EBM analógico 130–140 (Helena Hauff, Blush Response,
+Sarin, Gesaffelstein, Peder Mannerfelt, The Hacker, Kris Baha,
+Marco Shuttle); DnB dancefloor/jungle/neuro pesado 174–176
+(Basstripper, Crossy, Unglued, Donny, Cooh, Workforce,
+Ekko & Sidetrack, Andromedik). Banco Midi: 2026 .mid,
+stems-midi 1808, 386 produtores. Detalhe/receitas:
+`ia-hard-techno-produtores`, `producao-hard-150-158`,
+`producao-hipnotico-seco`, `ia-dnb-artistas-djs`,
+`producao-dnb-pesado`.

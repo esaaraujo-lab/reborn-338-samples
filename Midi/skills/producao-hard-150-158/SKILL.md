@@ -217,3 +217,15 @@ Servant, Tommy Four Seven, Shifted (132–150, kick quebrado, metal
   nunca troca o dono do bumbo.
 - 40 stems novos (8 compassos, parse validado), vertente hard-atual em
   `Midi/stems-midi.json`.
+
+## Autoalimentação 31/12/2026
+Hard atual/rave pesado (Schrotthagen, Charlie Sparks, Maddix,
+SPFDJ, VTSS, Stan Christ, Carv, Oguz): parede escura alemã
+(Schrotthagen, Stan Christ) = drive contínuo, melodia mínima;
+acid/industrial britânico (Charlie Sparks) = 303 protagonista
+sobre kick parede; festival/rave (Maddix, VTSS, Carv) = stab
+grande e gancho direto; pressão sem respiro (SPFDJ, Oguz) =
+loop curto e hats 16avos densos. Euforia nunca troca o dono
+do bumbo; 303-2 rolling offbeat, 303-1 resposta eufórica.
+- 40 stems novos (8 compassos, parse validado), vertente
+  hard-atual em `Midi/stems-midi.json`.

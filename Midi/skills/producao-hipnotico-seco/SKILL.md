@@ -165,3 +165,16 @@ O defeito do modelo é o estático total: 9/9 eventos de knob e pattern
   (Truncate) = groove por acento/ghost, pouca reverb.
 - 40 stems novos (8 compassos, parse validado), vertente
   industrial em `Midi/stems-midi.json`.
+
+## Autoalimentação 31/12/2026
+Industrial/EBM analógico (Helena Hauff, Blush Response, Sarin,
+Gesaffelstein, Peder Mannerfelt, The Hacker, Kris Baha, Marco
+Shuttle): analógico cru (Helena Hauff) = acid/EBM de máquina,
+percussão metálica sem polimento; EBM pesado (Sarin, The
+Hacker, Kris Baha) = sequência fria, caixa militar, baixo
+sequenciado; cinematográfico escuro (Gesaffelstein) = impacto
+seco e espaço; torto/hipnótico (Peder Mannerfelt, Marco
+Shuttle, Blush Response) = loop deformado e evolução por
+textura em frases longas, nunca por drop.
+- 40 stems novos (8 compassos, parse validado), vertente
+  industrial em `Midi/stems-midi.json`.

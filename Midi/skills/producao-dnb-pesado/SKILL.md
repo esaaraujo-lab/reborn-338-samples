@@ -258,3 +258,14 @@ stems e cataloga aqui e em `ia-dnb-artistas-djs`.
   chassi two-step. Nunca dobrar o baixo com a 303-1.
 - 40 stems novos (8 compassos, parse validado); banco em
   `Midi/stems-midi.json`, vertente dnb.
+
+## Autoalimentação 31/12/2026
+DnB dancefloor/jungle/neuro pesado (Basstripper, Crossy,
+Unglued, Donny, Cooh, Workforce, Ekko & Sidetrack, Andromedik):
+dancefloor/festival = foghorn sustentado + resposta esparsa da
+303-1; jungle = break rolando sobre kick/snare donos (909),
+808 ghost sem bd, 707 hats vivos; neuro/hardcore = reese
+desafinado longo, notas graves sustentadas; precisão = sub
+limpo, espaço entre hits. Nunca dobrar o baixo com a 303-1.
+- 40 stems novos (8 compassos, parse validado); banco em
+  `Midi/stems-midi.json`, vertente dnb.
