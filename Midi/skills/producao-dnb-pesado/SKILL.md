@@ -269,3 +269,14 @@ desafinado longo, notas graves sustentadas; precisão = sub
 limpo, espaço entre hits. Nunca dobrar o baixo com a 303-1.
 - 40 stems novos (8 compassos, parse validado); banco em
   `Midi/stems-midi.json`, vertente dnb.
+
+## Autoalimentação 01/01/2027 — jump-up/neuro pesado
+- Majistrate, Logan D, Sub Zero, DJ Guv, Jayline (jump-up
+  174–175) = foghorn sustentado, notas graves longas, drop
+  frontal; Telekinesis, Akov (neuro) = reese desafinado
+  serrilhado, groove mecânico; Fox Stevenson (dancefloor) =
+  gancho melódico grande com peso. 909 kick dono + snare 5/13,
+  808 ghost sem bd, 707 hats vivos. Nunca dobrar o baixo
+  com a 303-1.
+- 40 stems novos (8 compassos, parse validado); banco em
+  `Midi/stems-midi.json`, vertente dnb.

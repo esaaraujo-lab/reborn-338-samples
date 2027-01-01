@@ -759,3 +759,15 @@ stems-midi 1808, 386 produtores. Detalhe/receitas:
 `ia-hard-techno-produtores`, `producao-hard-150-158`,
 `producao-hipnotico-seco`, `ia-dnb-artistas-djs`,
 `producao-dnb-pesado`.
+
+## Autoalimentação 01/01/2027
+24 atos novos: peak-time driving pesado 130–134 (Lilly Palmer,
+Deborah De Luca, Marco Bailey, Jonas Kopp, Reeko, Drumcell,
+Antigone, François X); hardgroove de toms 134–140 (Alarico,
+Kwartz, Tensal, JakoJako, Joel Mull, Pär Grindvik, Samuli
+Kemppi, Shed); DnB jump-up/neuro pesado 174–175 (Majistrate,
+Logan D, Sub Zero, DJ Guv, Jayline, Telekinesis, Akov, Fox
+Stevenson). Banco Midi: 2146 .mid, stems-midi 1928, 410
+produtores. Detalhe/receitas: `ia-hard-techno-produtores`,
+`producao-four-floor-melodico`, `producao-drums-808-909`,
+`ia-dnb-artistas-djs`, `producao-dnb-pesado`.

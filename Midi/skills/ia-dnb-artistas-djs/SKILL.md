@@ -203,3 +203,15 @@ de festa, drums com swing; neuro/hardcore sombrio (Donny, Cooh)
 303-1 resposta uma oitava acima, nunca dobrar o baixo.
 - 40 stems novos (8 compassos, parse validado); banco em
   `Midi/stems-midi.json`, vertente dnb.
+
+## Autoalimentação 01/01/2027
+- **Jump-up pesado (Majistrate, Logan D, Sub Zero, DJ Guv,
+  Jayline; 174–175):** foghorn sustentado na 303-2, resposta
+  esparsa da 303-1, drop frontal de pista cheia.
+- **Neuro/dancefloor (Telekinesis, Akov, Fox Stevenson; 174):**
+  reese serrilhado longo, groove mecânico; dancefloor melódico
+  com gancho grande sem perder peso.
+- 303-2 pedal/foghorn grave, 303-1 resposta uma oitava acima,
+  nunca dobrar o baixo.
+- 40 stems novos (8 compassos, parse validado); banco em
+  `Midi/stems-midi.json`, vertente dnb.

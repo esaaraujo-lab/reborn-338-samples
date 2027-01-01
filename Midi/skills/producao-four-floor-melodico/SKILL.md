@@ -163,3 +163,13 @@ os medidos; não extrapolar para fora dessa faixa sem medir de novo.
   melodia. Assinatura: rolling nunca para, gancho entra por cima.
 - 40 stems novos (8 compassos, parse validado), vertente peak-time em
   `Midi/stems-midi.json`.
+
+## Autoalimentação 01/01/2027 — peak-time driving
+- Lilly Palmer, Deborah De Luca, Marco Bailey, Jonas Kopp, Reeko,
+  Drumcell, Antigone, François X (130–134): rolling offbeat
+  2/6/10/14 na 303-2 nunca para, stab da 303-1 responde uma
+  oitava acima, 909 dono + open hat offbeat, 808 esparsa,
+  707 offbeat. Melodia entra por cima do groove, nunca troca
+  o dono do bumbo.
+- 40 stems novos (8 compassos, parse validado), vertente
+  peak-time em `Midi/stems-midi.json`.

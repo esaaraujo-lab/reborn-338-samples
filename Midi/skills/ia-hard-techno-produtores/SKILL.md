@@ -326,3 +326,20 @@ fricção, pedal antecipado 3/7/11/15, melodia mínima). Receitas em
   Sequência EBM fria e evolução por textura, nunca por drop.
 - 80 stems novos (8 compassos, parse validado), vertentes
   hard-atual/industrial em `Midi/stems-midi.json`.
+
+## Autoalimentação 01/01/2027 — peak-time driving + hardgroove
+- **Peak-time driving pesado (Lilly Palmer, Deborah De Luca, Marco
+  Bailey, Jonas Kopp, Reeko, Drumcell, Antigone, François X;
+  130–134):** kick dono, 303-2 rolling offbeat 2/6/10/14
+  (cutoff 52/reso 70), 303-1 stab resposta oitava acima
+  (cutoff 86/reso 92), 909 four-floor + open hat offbeat,
+  808 camada esparsa, 707 offbeat. Gancho grande por cima,
+  rolling nunca para.
+- **Hardgroove de toms (Alarico, Kwartz, Tensal, JakoJako,
+  Joel Mull, Pär Grindvik, Samuli Kemppi, Shed; 134–140):**
+  kick dono, 303-2 pedal funky antecipado 3/7/11/15
+  (cutoff 50/reso 68), 303-1 blip percussivo (cutoff 84/reso 90),
+  909 clap 5/13, 808 toms rolando como tema + rim,
+  707 ride baixo + hats ímpares. Percussão é o tema, não enfeite.
+- 80 stems novos (8 compassos, parse validado), vertentes
+  peak-time/hardgroove em `Midi/stems-midi.json`.

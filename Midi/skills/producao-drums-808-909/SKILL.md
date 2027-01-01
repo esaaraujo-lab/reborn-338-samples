@@ -181,3 +181,12 @@ buscar CC0 → medir/ouvir → encaixar/masterizar por voz → publicar no
 continua proibido como donor; fonte identificada sem sample lícito =
 elemento recriado por medição e declarado, como no caso v3 acima.
 Cruzado com `ia-estilos` e `skill-master-reborn`.
+
+## Autoalimentação 01/01/2027 — hardgroove de toms
+- Alarico, Kwartz, Tensal, JakoJako, Joel Mull, Pär Grindvik,
+  Samuli Kemppi, Shed (134–140): 909 kick dono + clap 5/13,
+  808 toms rolando nos ímpares como tema + rim/conga,
+  707 ride baixo nos tempos + hats ímpares vivos. Tom afinado
+  na raiz/frígio, nunca dobrando o kick.
+- 40 stems novos (8 compassos, parse validado), vertente
+  hardgroove em `Midi/stems-midi.json`.
