@@ -771,3 +771,16 @@ Stevenson). Banco Midi: 2146 .mid, stems-midi 1928, 410
 produtores. Detalhe/receitas: `ia-hard-techno-produtores`,
 `producao-four-floor-melodico`, `producao-drums-808-909`,
 `ia-dnb-artistas-djs`, `producao-dnb-pesado`.
+
+## Autoalimentação 02/01/2027
+24 atos novos: hard-atual industrial/rave 150–158 (Kruelty,
+Creeds, MXGN, Kill The Void, NZGÛL, Davyboi, KARAH, Cera
+Khin); peak-time driving 132–138 (Indira Paganotto, Salome,
+Ellen Allien, Dave Clarke, Luca Agnelli, Marie Vaunt,
+MarAxe, Modular Phaze); DnB neuro/dancefloor/jungle pesado
+173–175 (Xeonz, NickBee, Invadhertz, MEL, Chase & Status,
+Danny Byrd, Grooverider, Mampi Swift). Banco Midi: 2266 .mid,
+stems-midi 2048, 434 produtores. Detalhe/receitas:
+`ia-hard-techno-produtores`, `producao-hard-150-158`,
+`producao-four-floor-melodico`, `ia-dnb-artistas-djs`,
+`producao-dnb-pesado`.

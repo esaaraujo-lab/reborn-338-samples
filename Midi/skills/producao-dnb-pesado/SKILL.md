@@ -280,3 +280,15 @@ limpo, espaço entre hits. Nunca dobrar o baixo com a 303-1.
   com a 303-1.
 - 40 stems novos (8 compassos, parse validado); banco em
   `Midi/stems-midi.json`, vertente dnb.
+
+## Autoalimentação 02/01/2027 — neuro/dancefloor pesado
+- Xeonz, NickBee, Invadhertz, MEL (neuro 174–175) = reese
+  desafinado serrilhado, notas graves longas casando com
+  kick/snare; Chase & Status, Danny Byrd (dancefloor) =
+  baixo cantante sustentado e gancho grande; Grooverider
+  (jungle/techstep fundacional) e Mampi Swift (tearout) =
+  baixo escuro/elástico, drop seco. 909 kick dono + snare
+  5/13, 808 ghost sem bd, 707 hats vivos. Nunca dobrar o
+  baixo com a 303-1.
+- 40 stems novos (8 compassos, parse validado); banco em
+  `Midi/stems-midi.json`, vertente dnb.

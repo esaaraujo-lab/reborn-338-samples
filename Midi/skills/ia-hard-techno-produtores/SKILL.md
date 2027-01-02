@@ -343,3 +343,20 @@ fricção, pedal antecipado 3/7/11/15, melodia mínima). Receitas em
   707 ride baixo + hats ímpares. Percussão é o tema, não enfeite.
 - 80 stems novos (8 compassos, parse validado), vertentes
   peak-time/hardgroove em `Midi/stems-midi.json`.
+
+## Autoalimentação 02/01/2027
+- **Hard-atual industrial/rave (Kruelty, Creeds, MXGN, Kill
+  The Void, NZGÛL, Davyboi, KARAH, Cera Khin; 150–158):**
+  kick parede saturado dono, 303-2 rolling offbeat 2/6/10/14
+  (cutoff 48/reso 72), 303-1 stab/blip eufórico (cutoff
+  88/reso 94), 909 clap 5/13 + hats 16avos, 808 ghost/tom,
+  707 open hat offbeat. Acid (MXGN) e melodia (NZGÛL) por
+  cima, nunca trocam o dono do bumbo.
+- **Peak-time driving (Indira Paganotto, Salome, Ellen
+  Allien, Dave Clarke, Luca Agnelli, Marie Vaunt, MarAxe,
+  Modular Phaze; 132–138):** rolling offbeat contínuo na
+  303-2 (cutoff 52/reso 70), 303-1 stab resposta oitava
+  acima (cutoff 86/reso 92), 909 four-floor + open hat
+  offbeat, 808 esparsa, 707 offbeat.
+- 80 stems novos (8 compassos, parse validado), vertentes
+  hard-atual/peak-time em `Midi/stems-midi.json`.

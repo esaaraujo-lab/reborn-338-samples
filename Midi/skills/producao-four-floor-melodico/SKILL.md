@@ -173,3 +173,14 @@ os medidos; não extrapolar para fora dessa faixa sem medir de novo.
   o dono do bumbo.
 - 40 stems novos (8 compassos, parse validado), vertente
   peak-time em `Midi/stems-midi.json`.
+
+## Autoalimentação 02/01/2027 — peak-time driving
+- Indira Paganotto, Salome, Ellen Allien, Dave Clarke, Luca
+  Agnelli, Marie Vaunt, MarAxe, Modular Phaze (132–138):
+  rolling offbeat 2/6/10/14 na 303-2 nunca para, stab da
+  303-1 responde uma oitava acima, 909 dono + open hat
+  offbeat, 808 esparsa, 707 offbeat. Psy-techno (Indira) e
+  clássico berlinense/britânico (Ellen Allien, Dave Clarke)
+  diferem no timbre do stab, não no dono do bumbo.
+- 40 stems novos (8 compassos, parse validado), vertente
+  peak-time em `Midi/stems-midi.json`.

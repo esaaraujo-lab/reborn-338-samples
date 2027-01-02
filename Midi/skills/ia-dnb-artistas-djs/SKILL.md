@@ -215,3 +215,14 @@ de festa, drums com swing; neuro/hardcore sombrio (Donny, Cooh)
   nunca dobrar o baixo.
 - 40 stems novos (8 compassos, parse validado); banco em
   `Midi/stems-midi.json`, vertente dnb.
+
+## Autoalimentação 02/01/2027
+- **Neuro pesado (Xeonz, NickBee, Invadhertz, MEL; 174–175):**
+  reese serrilhado longo na 303-2, groove mecânico, atmosfera
+  cinematográfica sem perder o drop.
+- **Dancefloor/jungle pesado (Chase & Status, Danny Byrd,
+  Grooverider, Mampi Swift; 173–174):** baixo cantante/
+  elástico sustentado, gancho grande, break cortado no
+  fundacional; resposta esparsa da 303-1, nunca dobrar o baixo.
+- 40 stems novos (8 compassos, parse validado); banco em
+  `Midi/stems-midi.json`, vertente dnb.

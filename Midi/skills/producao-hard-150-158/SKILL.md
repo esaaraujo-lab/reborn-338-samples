@@ -229,3 +229,16 @@ loop curto e hats 16avos densos. Euforia nunca troca o dono
 do bumbo; 303-2 rolling offbeat, 303-1 resposta eufórica.
 - 40 stems novos (8 compassos, parse validado), vertente
   hard-atual em `Midi/stems-midi.json`.
+
+## Autoalimentação 02/01/2027
+Hard-atual industrial/rave (Kruelty, Creeds, MXGN, Kill The
+Void, NZGÛL, Davyboi, KARAH, Cera Khin; 150–158): industrial
+x hardstyle (Kruelty) e frenchcore crossover (Creeds) =
+kick parede com cauda saturada como baixo; acid neo-rave
+(MXGN) = 303 protagonista sobre kick dono; melódico
+holandês (NZGÛL, Davyboi, KARAH) = gancho grande sem
+amolecer hats 16avos; cru/veloz (Kill The Void, Cera Khin)
+= loop curto, vocal/textura como percussão. 303-2 rolling
+offbeat, 303-1 resposta eufórica.
+- 40 stems novos (8 compassos, parse validado), vertente
+  hard-atual em `Midi/stems-midi.json`.
